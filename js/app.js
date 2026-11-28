@@ -47,7 +47,7 @@ function pick(obj, plKey, enKey, trKey) {
 }
 function clipBtn(url, label) {
   if (!url) return "";
-  const lab = label || (LANG === "en" ? "Match highlights" : LANG === "tr" ? "Maç özeti" : "Skrót meczu");
+  const lab = label || (LANG === "en" ? "Match highlights" : LANG === "tr" ? "Ma\u00e7 \u00f6zeti" : "Skr\u00f3t meczu");
   return `<p class=\"clip-wrap\"><a class=\"clip-btn\" href=\"${url}\" target=\"_blank\" rel=\"noopener\">${lab}</a></p>`;
 }
 function setLine(m) {
@@ -58,7 +58,7 @@ function setLine(m) {
 }
 function confLabel(c) {
   if (LANG === "en") return ({ wysoka: "high", "\u015brednia": "medium", "\u015brednia+": "medium+", niska: "low" }[c]) || c || "";
-  if (LANG === "tr") return ({ wysoka: "yüksek", "\u015brednia": "orta", "\u015brednia+": "orta+", niska: "düşük" }[c]) || c || "";
+  if (LANG === "tr") return ({ wysoka: "y\u00fcksek", "\u015brednia": "orta", "\u015brednia+": "orta+", niska: "d\u00fc\u015f\u00fck" }[c]) || c || "";
   return c || "";
 }
 function topList(arr) {
@@ -89,7 +89,7 @@ function renderScorers() {
     return;
   }
   const setsLab = LANG === "en" ? "Sets" : LANG === "tr" ? "Set" : "Sety";
-  const nLab = LANG === "en" ? "Recv" : LANG === "tr" ? "Karş." : "Liczba";
+  const nLab = LANG === "en" ? "Recv" : LANG === "tr" ? "Kar\u015f." : "Liczba";
   const digLab = LANG === "en" ? "Digs" : LANG === "tr" ? "Savunma" : "Obrony";
   wrap.innerHTML = `<div class=\"note\">${note}</div>` + rankings.map((r) => {
     const title = pick(r, "title", "titleEn", "titleTr");
@@ -145,7 +145,7 @@ function renderRound(roundObj) {
 }
 function newsSource(n) {
   if (!n.u) return "";
-  const label = LANG === "tr" ? "Kaynak" : (LANG === "en" ? "Source" : "Źródło");
+  const label = LANG === "tr" ? "Kaynak" : (LANG === "en" ? "Source" : "\u0179r\u00f3d\u0142o");
   const name = n.un || n.u;
   return `<p class=\"news-src\"><a href=\"${n.u}\" target=\"_blank\" rel=\"noopener\">${label}: ${name}</a></p>`;
 }
@@ -250,13 +250,13 @@ async function init() {
   LANG = detectLang();
   const bust = { cache: "no-store" };
   const [s, m, sc, nw, an, r3, cev] = await Promise.all([
-    fetch("./data/season.json?v=121", bust).then((r) => r.json()),
-    fetch("./data/matches.json?v=121", bust).then((r) => r.json()),
-    fetch("./data/scorers.json?v=121", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
-    fetch("./data/news.json?v=121", bust).then((r) => r.json()).catch(() => ({ items: [] })),
-    fetch("./data/analysis.json?v=121", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
-    fetch("./data/r3.json?v=121", bust).then((r) => r.json()).catch(() => null),
-    fetch("./data/cev.json?v=121", bust).then((r) => r.json()).catch(() => null)
+    fetch("./data/season.json?v=122", bust).then((r) => r.json()),
+    fetch("./data/matches.json?v=122", bust).then((r) => r.json()),
+    fetch("./data/scorers.json?v=122", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
+    fetch("./data/news.json?v=122", bust).then((r) => r.json()).catch(() => ({ items: [] })),
+    fetch("./data/analysis.json?v=122", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
+    fetch("./data/r3.json?v=122", bust).then((r) => r.json()).catch(() => null),
+    fetch("./data/cev.json?v=122", bust).then((r) => r.json()).catch(() => null)
   ]);
   SEASON = s; MATCHES = m; SCORERS = sc; NEWS = nw;
   if (r3 && r3.round && !(m.rounds || []).some((x) => x.round === r3.round)) m.rounds.push(r3);
@@ -276,7 +276,7 @@ async function init() {
   if (typeof trackVisit === "function") trackVisit();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.update()));
-    navigator.serviceWorker.register("./sw.js?v=121");
+    navigator.serviceWorker.register("./sw.js?v=122");
   }
 }
 init().catch((e) => { document.getElementById("table-wrap").innerHTML = "<p>" + t("loadErr") + e.message + "</p>"; });
