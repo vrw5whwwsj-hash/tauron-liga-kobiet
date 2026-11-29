@@ -3676,7 +3676,8 @@
           "recap": {
             "title": "Stal 3:1 z Kaliszem",
             "text": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3:1 (19:25, 28:26, 25:18, 25:20). Pierwsze zwycięstwo Stali w 9. kolejce."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r9m3",
@@ -3685,12 +3686,38 @@
           "home": "mog",
           "away": "bud",
           "venue": "Mogilno",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              15,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "Sokół — PGE",
             "text": "Sokół & Hagric Mogilno — PGE Budowlani Łódź, 28.11.2026, godzina do potwierdzenia."
-          }
+          },
+          "mvp": "Rodica Buterez",
+          "recap": {
+            "title": "Budowlani 3:0 w Mogilnie",
+            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). MVP: Rodica Buterez (15 pkt). Mogilno Sport, 970 widzów.",
+            "titleEn": "Budowlani win 3:0 in Mogilno",
+            "titleTr": "Budowlani Mogilno'da 3:0",
+            "textEn": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). MVP: Rodica Buterez (15 pts). 970 spectators.",
+            "textTr": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). MVP: Rodica Buterez (15 sayı). 970 seyirci."
+          },
+          "tv": "Polsat Sport Extra 4"
         },
         {
           "id": "r9m4",
@@ -3704,7 +3731,8 @@
           "preview": {
             "headline": "KS — Metalkas",
             "text": "KS DevelopRes Rzeszów — Metalkas Pałac Bydgoszcz, 29.11.2026, godzina do potwierdzenia."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r9m5",
@@ -3718,7 +3746,8 @@
           "preview": {
             "headline": "MOYA — UNI",
             "text": "MOYA Radomka Radom — UNI Opole, 29.11.2026, godzina do potwierdzenia."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r9m6",
