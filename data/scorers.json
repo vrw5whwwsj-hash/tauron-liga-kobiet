@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-11-24. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-11-24",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-11-29. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-11-29",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -82,10 +82,10 @@
           "rank": "2",
           "name": "Karolina Drużkowska",
           "team": "Mogilno",
-          "matches": 8,
-          "sets": 30,
-          "pts": 136,
-          "perSet": "4,53"
+          "matches": 9,
+          "sets": 33,
+          "pts": 144,
+          "perSet": "4,36"
         },
         {
           "rank": "3",
@@ -134,13 +134,13 @@
         },
         {
           "rank": "2",
-          "name": "Elles Dambrink",
-          "team": "ŁKS",
-          "matches": 8,
-          "sets": 32,
-          "att": 294,
-          "attack": 121,
-          "eff": "28,57%"
+          "name": "Karolina Drużkowska",
+          "team": "Mogilno",
+          "matches": 9,
+          "sets": 33,
+          "att": 336,
+          "attack": 123,
+          "eff": "21,43%"
         },
         {
           "rank": "3",
@@ -184,10 +184,10 @@
           "rank": "1",
           "name": "Saša Planinšec",
           "team": "Budowlani",
-          "matches": 8,
-          "sets": 27,
-          "block": 33,
-          "perSet": "1,22"
+          "matches": 9,
+          "sets": 30,
+          "block": 36,
+          "perSet": "1,20"
         },
         {
           "rank": "2",

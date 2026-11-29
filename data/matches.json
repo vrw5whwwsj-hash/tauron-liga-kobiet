@@ -3685,11 +3685,33 @@
           "home": "mog",
           "away": "bud",
           "venue": "Mogilno",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              15,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "Sokół — PGE",
             "text": "Sokół & Hagric Mogilno — PGE Budowlani Łódź, 28.11.2026, godzina do potwierdzenia."
+          },
+          "mvp": "Rodica Buterez",
+          "recap": {
+            "title": "Budowlani 3:0 z Sokołem",
+            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). MVP: Rodica Buterez.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105038/tour/54.html"
           }
         },
         {
