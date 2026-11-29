@@ -3674,8 +3674,49 @@
             "text": "ITA TOOLS Stal Mielec — NETLAND MKS Kalisz, 27.11.2026, godzina do potwierdzenia."
           },
           "recap": {
-            "title": "Stal 3:1 z Kaliszem",
-            "text": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3:1 (19:25, 28:26, 25:18, 25:20). Pierwsze zwycięstwo Stali w 9. kolejce."
+            "title": "Stal 3:1 z Kaliszem. Pierwsze domowe zwycięstwo",
+            "text": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3:1 (19:25, 28:26, 25:18, 25:20). MOSiR Mielec, 660 widzów. MVP: Aleksandra Adamczyk (28 pkt). Skuteczność ataku 39%:33%, blok 9:5, asy 4:8. Stal: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14. Kalisz: Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10. Trenerzy: Jakub Głuszak / Radosław Wodziński.",
+            "titleEn": "Stal beat Kalisz 3–1. First home win",
+            "titleTr": "Stal, Kalisz'i 3-1 yendi. İlk ev galibiyeti",
+            "textEn": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3–1 (19:25, 28:26, 25:18, 25:20). MOSiR Mielec, 660 spectators. MVP: Aleksandra Adamczyk (28 pts). Attack 39% to 33%, blocks 9–5, aces 4–8. Stal: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14. Kalisz: Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10. Coaches: Jakub Głuszak / Radosław Wodziński.",
+            "textTr": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3-1 (19:25, 28:26, 25:18, 25:20). MOSiR Mielec, 660 seyirci. MVP: Aleksandra Adamczyk (28 sayı). Hücum %39-%33, blok 9-5, servis ası 4-8. Stal: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14. Kalisz: Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10. Antrenörler: Jakub Głuszak / Radosław Wodziński.",
+            "homeTop": [
+              {
+                "n": "Aleksandra Adamczyk",
+                "p": 28
+              },
+              {
+                "n": "Linda Andersson",
+                "p": 15
+              },
+              {
+                "n": "Weronika Sobiczewska",
+                "p": 15
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Jelena Vulin",
+                "p": 21
+              },
+              {
+                "n": "Isidora Rodić",
+                "p": 16
+              },
+              {
+                "n": "Zuzanna Kuligowska",
+                "p": 10
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105042.html"
+          },
+          "mvp": "Aleksandra Adamczyk",
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-29T17:21:10Z"
           }
         },
         {
@@ -3685,11 +3726,72 @@
           "home": "mog",
           "away": "bud",
           "venue": "Mogilno",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              15,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "Sokół — PGE",
             "text": "Sokół & Hagric Mogilno — PGE Budowlani Łódź, 28.11.2026, godzina do potwierdzenia."
+          },
+          "recap": {
+            "title": "Budowlani 3:0 w Mogilnie",
+            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). Mogilno Sport, 970 widzów. MVP: Rodica Buterez (15 pkt). Skuteczność ataku 29%:40%, blok 8:12, asy 2:7. Mogilno: Drużkowska 9, Durul 9, Ejsmont 7. Budowlani: Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10. Trenerzy: Dawid Michor / Maciej Biernat.",
+            "titleEn": "Budowlani beat Mogilno 3–0",
+            "titleTr": "Budowlani, Mogilno karşısında 3-0 kazandı",
+            "textEn": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0–3 (22:25, 19:25, 15:25). Mogilno Sport, 970 spectators. MVP: Rodica Buterez (15 pts). Attack 29% to 40%, blocks 8–12, aces 2–7. Mogilno: Drużkowska 9, Durul 9, Ejsmont 7. Budowlani: Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10. Coaches: Dawid Michor / Maciej Biernat.",
+            "textTr": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0-3 (22:25, 19:25, 15:25). Mogilno Sport, 970 seyirci. MVP: Rodica Buterez (15 sayı). Hücum %29-%40, blok 8-12, servis ası 2-7. Mogilno: Drużkowska 9, Durul 9, Ejsmont 7. Budowlani: Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10. Antrenörler: Dawid Michor / Maciej Biernat.",
+            "homeTop": [
+              {
+                "n": "Karolina Drużkowska",
+                "p": 9
+              },
+              {
+                "n": "Melis Durul",
+                "p": 9
+              },
+              {
+                "n": "Zofia Ejsmont",
+                "p": 7
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Rodica Buterez",
+                "p": 15
+              },
+              {
+                "n": "Martyna Grajber-Nowakowska",
+                "p": 13
+              },
+              {
+                "n": "Iuna Zadorojnai",
+                "p": 10
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105038.html"
+          },
+          "mvp": "Rodica Buterez",
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-29T17:21:10Z"
           }
         },
         {
