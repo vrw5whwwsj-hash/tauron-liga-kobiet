@@ -2,85 +2,1165 @@
   "updated": "2026-11-30",
   "items": [
     {
-      "date": "2026-11",
-      "player": "Kate Ferguson",
-      "from": "RC Europe Přerov (CZE)",
-      "to": "Metalkas Pałac Bydgoszcz",
+      "player": "Iga Wasilewska",
       "pos": "środkowa",
-      "bio": "Środkowa, dołączyła z czeskiego RC Europe Přerov.",
-      "source": "women.volleybox.net"
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "Atlanta Vibe",
+      "date": "2026-11-30",
+      "bio": "Polska środkowa. Podpisała kontrakt z Atlanta Vibe (MLV) 29.05.2026, obowiązujący od 1.12.2026. Wcześniej krótkoterminowo w BKS ZGO Bielsko-Biała (do końca listopada).",
+      "source": "https://www.radiobielsko.pl/sport/ostatni-mecz-przed-wylotem-do-usa-wasilewska-zagra-przeciwko-bylej-druzynie/106808/"
     },
     {
-      "date": "2026-11",
+      "player": "Katherine Ferguson",
+      "pos": "środkowa",
+      "from": "RC Europe Přerov",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-11-29",
+      "bio": "Kanadyjska środkowa, poprzednio RC Europe Přerov. Zadebiutowała w Pałacu 29.11.2026 w meczu z DevelopResem.",
+      "source": "https://metropoliabydgoska.pl/nowa-siatkarka-w-palacu-bydgoszczanki-bez-szans-w-meczu-z-wicemistrzem-polski/"
+    },
+    {
+      "player": "Gabriela Jędrzejczak",
+      "pos": "rozgrywająca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "GCV / Vierominho",
+      "date": "2026-11-25",
+      "bio": null,
+      "source": "https://fpv-web.dataproject.com/CompetitionTeamDetails.aspx?TeamID=1911&ID=145"
+    },
+    {
       "player": "Nadia Grochowska",
+      "pos": "rozgrywająca",
       "from": "Enea Energetyk Poznań",
       "to": "Sokół & Hagric Mogilno",
-      "pos": "rozgrywająca",
-      "bio": "Rozgrywająca z Energetyka Poznań.",
-      "source": "women.volleybox.net"
+      "date": "2026-11-15",
+      "bio": "Rozgrywająca, rocznik 2009. Grała w GKS Wieżyca Stężyca, UKS SMS Police i Enea Energetyk Poznań. Z reprezentacją Polski U19 zdobyła złoto EEVZA w październiku 2026.",
+      "source": "https://www.polsatsport.pl/wiadomosc/2026-11-15/zdobyla-zloto-z-reprezentacja-a-teraz-zmienia-klub-polska-siatkarka-w-nowej-druzynie/"
     },
     {
-      "date": "2026-11",
       "player": "Wiktoria Kowalska",
+      "pos": "atakująca",
       "from": "Sokół & Hagric Mogilno",
       "to": "BKS ZGO Bielsko-Biała",
-      "pos": "atakująca",
-      "bio": "Atakująca, transfer wewnątrz ligi z Mogilna.",
-      "source": "women.volleybox.net"
+      "date": "2026-11-10",
+      "bio": "27-letnia atakująca. Wicemistrzyni Polski 2024 z PGE Rysicami Rzeszów. W sezonie 2025/26 liderka Sokoła Mogilno (308 pkt w 20 meczach). W BKS zastąpiła kontuzjowaną Kertu Laak.",
+      "source": "https://bkssa.pl/wiktoria-kowalska-dolacza-do-bks-zgo-bielsko-biala/"
     },
     {
-      "date": "2026-11",
       "player": "Nina Stojiljković",
-      "from": "Paniónios GSS (GRE)",
-      "to": "NETLAND MKS Kalisz",
       "pos": "rozgrywająca",
-      "bio": "Rozgrywająca z greckiego Paniónios.",
-      "source": "women.volleybox.net"
+      "from": "Paniónios GSS",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-11-09",
+      "bio": "Rozgrywająca reprezentacji Francji, rocznik 1996. Uczestniczka IO Paryż 2024, złoto Ligi Europejskiej 2022 i Challenger Cup 2023, mistrzyni Francji 2022 i Słowenii 2023.",
+      "source": "https://www.polsatsport.pl/wiadomosc/2026-11-09/nowa-siatkarka-w-klubie-tauron-ligi-grala-na-igrzyskach-olimpijskich/"
     },
     {
-      "date": "2026-11",
       "player": "Ana Bjelica",
-      "from": "OK Tent (SRB)",
-      "to": "#VolleyWrocław",
       "pos": "atakująca",
-      "bio": "Atakująca z serbskiego OK Tent.",
-      "source": "women.volleybox.net"
+      "from": "OK Tent",
+      "to": "#VolleyWrocław",
+      "date": "2026-11-08",
+      "bio": "34-letnia serbska atakująca. Dwukrotna mistrzyni świata (2018, 2022), dwukrotna mistrzyni Europy (2017, 2019), brąz IO Tokio 2021. W Polsce grała w Chemiku Police (mistrzostwo 2014 i 2015), Radomce i Budowlanych Łódź.",
+      "source": "https://www.polsatsport.pl/wiadomosc/2026-11-08/polski-klub-skorzystal-z-klauzuli-w-kontrakcie-gwiazda-wraca-do-tauron-ligi/"
     },
     {
-      "date": "2026-10",
-      "player": "Mariia Kaplanska",
-      "from": "Sakarya Voleybol SK (TUR)",
-      "to": "#VolleyWrocław",
-      "pos": "przyjmująca",
-      "bio": "Ukraińska przyjmująca z tureckiego Sakarya.",
-      "source": "women.volleybox.net / tauronligakobiet.pl"
-    },
-    {
-      "date": "2026-09",
-      "player": "Dominika Sobolska-Tarasova",
-      "from": "FC Porto (POR)",
-      "to": "#VolleyWrocław",
+      "player": "Monika Ptak",
       "pos": "środkowa",
-      "bio": "Środkowa z portugalskiego FC Porto.",
-      "source": "women.volleybox.net"
+      "from": "NETLAND MKS Kalisz",
+      "to": "SPS Hydropex Sparta Złotów",
+      "date": "2026-11",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/18rfvLsweZ/?mibextid=wwXIfr"
     },
     {
-      "date": "2026-09",
-      "player": "Antonia Stautz",
-      "from": "Allianz MTV Stuttgart (GER)",
-      "to": "#VolleyWrocław",
+      "player": "María Tsitsigiánni",
       "pos": "przyjmująca",
-      "bio": "Przyjmująca z niemieckiego Stuttgartu.",
-      "source": "women.volleybox.net"
+      "from": "Sokół & Hagric Mogilno",
+      "to": "Henan Shuanghui",
+      "date": "2026-11",
+      "bio": null,
+      "source": "https://league.volleyballchina.com/2026-2027/teamDetail?teamId=8"
     },
     {
+      "player": "Mariia Kaplanska",
+      "pos": "przyjmująca",
+      "from": "Sakarya Voleybol SK",
+      "to": "#VolleyWrocław",
+      "date": "2026-10-16",
+      "bio": "23-letnia ukraińska przyjmująca. W CV: Sportlitsey, Quimper Volley 29, VK Slovan Bratislava, Volley Modena. Sezon 2026/27 zaczynała w Sakarya Voleybol.",
+      "source": "https://siatka.org/pokaz/tauron-liga-kobiet-volleywroclaw-mariia-kaplanska-transfer/"
+    },
+    {
+      "player": "Barbara Đapić",
+      "pos": "atakująca",
+      "from": "#VolleyWrocław",
+      "to": "OK Brda",
+      "date": "2026-10",
+      "bio": null,
+      "source": "https://hos-web.dataproject.com/CompetitionTeamDetails.aspx?TeamID=1153&ID=135"
+    },
+    {
+      "player": "Nina Nesimović",
+      "pos": "środkowa",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "Aris Thessaloniki",
       "date": "2026-09",
+      "bio": null,
+      "source": "https://aris.gr/volei-gynaikon-epistrefei-ston-ari-i-nina-nesimovic/"
+    },
+    {
+      "player": "Martyna Dulska",
+      "pos": "przyjmująca",
+      "from": "KS Pałac II Bydgoszcz",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-09",
+      "bio": null,
+      "source": "https://www.tauronligakobiet.pl/zawodnicy/id/3190/tour/54.html"
+    },
+    {
+      "player": "Judyta Gawlak",
+      "pos": "środkowa",
+      "from": "#VolleyWrocław",
+      "to": "MAPEI BARYCZ Janków Przygodzki",
+      "date": "2026-09",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1Jhtn74CRo/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Hanna Hellvig",
+      "pos": "przyjmująca",
+      "from": "UNI Opole",
+      "to": "LOVB Houston",
+      "date": "2026-09",
+      "bio": "Szwedzka przyjmująca. Odeszła z UNI Opole do LOVB Houston.",
+      "source": "https://www.instagram.com/p/DdB7O7oxDS6/?stkn=Z3V0d2J3ZzlqM3o2"
+    },
+    {
       "player": "Aleksandra Gryka",
+      "pos": "środkowa",
       "from": "BKS ZGO Bielsko-Biała",
       "to": "KS DevelopRes Rzeszów",
+      "date": "2026-09",
+      "bio": "Polska środkowa, ur. 2000. Przeszła z BKS ZGO Bielsko-Biała do DevelopResu. Po zerwaniu ACL (kwiecień 2026) w trakcie rehabilitacji.",
+      "source": "https://www.instagram.com/p/DdGwvmjoKek/?stkn=MXdnajJkdnZsNXV3bQ=="
+    },
+    {
+      "player": "Iga Wasilewska",
       "pos": "środkowa",
-      "bio": "Środkowa, transfer z BKS do DevelopRes.",
-      "source": "women.volleybox.net"
+      "from": "LOVB Nebraska",
+      "to": "BKS ZGO Bielsko-Biała",
+      "date": "2026-08-21",
+      "bio": "Polska środkowa. Krótkoterminowy kontrakt z BKS do końca listopada 2026, w przerwie między sezonami w USA. Poprzednio LOVB Nebraska; od 1.12.2026 Atlanta Vibe (MLV). W karierze m.in. Chemik Police (sześć sezonów).",
+      "source": "https://bkssa.pl/iga-wasilewska-dolacza-do-bks-zgo-bielsko-biala/"
+    },
+    {
+      "player": "Wiktoria Szumera",
+      "pos": "przyjmująca",
+      "from": "MOYA Radomka Radom",
+      "to": "KS Częstochowianka Politechnika Częstochowa",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1DiwScZAif/"
+    },
+    {
+      "player": "Paulina Jędrzejczak",
+      "pos": "środkowa",
+      "from": "Metalkas Pałac Bydgoszcz",
+      "to": "TRIO MOLO UKS OPP Powiat Kołobrzeski",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1GRHj452YH/"
+    },
+    {
+      "player": "Karolina Hochołowska",
+      "pos": "rozgrywająca",
+      "from": "Nike Węgrów",
+      "to": "#VolleyWrocław",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.instagram.com/p/Dbir9PfEpmB/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Gabriela Ponikowska",
+      "pos": "środkowa",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "BESKID MEDIA MKS Imielin",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DbvTs8-sKAD/?igsh=YjQ5MnQyd2EyZDli"
+    },
+    {
+      "player": "Dominika Sobolska-Tarasova",
+      "pos": "środkowa",
+      "from": "FC Porto",
+      "to": "#VolleyWrocław",
+      "date": "2026-08",
+      "bio": "Środkowa (Belgia/Polska), ur. 1991. Przyszła z FC Porto.",
+      "source": "https://www.instagram.com/p/DcGvalFlYme/?igsh=aXJ1YWMyMWNmbXJn"
+    },
+    {
+      "player": "Daria Szczyrba",
+      "pos": "przyjmująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "#VolleyWrocław",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.instagram.com/p/Dbn2PO0DK_U/"
+    },
+    {
+      "player": "Antonia Stautz",
+      "pos": "przyjmująca",
+      "from": "Allianz MTV Stuttgart",
+      "to": "#VolleyWrocław",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DcBleHOjRWY/?igsh=NHM0a2VxNnY3bHJ4"
+    },
+    {
+      "player": "Anastazja Hryszczuk",
+      "pos": "atakująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "#VolleyWrocław",
+      "date": "2026-08",
+      "bio": "Ukraińska atakująca, ur. 2004. Przeszła z ŁKS Commercecon Łódź do #VolleyWrocław.",
+      "source": "https://www.facebook.com/photo/?fbid=1581178314022328&set=a.482751103865060"
+    },
+    {
+      "player": "Aleksandra Deptuch",
+      "pos": "przyjmująca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "Gedania Politechnika Gdańsk",
+      "date": "2026-08",
+      "bio": null,
+      "source": "https://www.facebook.com/share/r/1Lx4TfkQLJ/"
+    },
+    {
+      "player": "Zofia Ejsmont",
+      "pos": "środkowa",
+      "from": "NOWEL LOS Nowy Dwór Mazowiecki",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaQhyoJkrvv/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Wiktoria Kowalczyk",
+      "pos": "rozgrywająca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "KSG Warszawa",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DbTS7PStD4f/?igsh=MTE4dThvcjNmdHdjag=="
+    },
+    {
+      "player": "Vasja Filipović",
+      "pos": "środkowa",
+      "from": "OK Železničar",
+      "to": "UNI Opole",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1aw4r1rvRt/"
+    },
+    {
+      "player": "Uxue Guereca Parra",
+      "pos": "przyjmująca",
+      "from": "UNI Opole",
+      "to": "LOVB Miami",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.lovb.com/teams/lovb-miami-volleyball/athletes/uxue-guereca"
+    },
+    {
+      "player": "Thana Fayad",
+      "pos": "przyjmująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "AO Thíras",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/100063474803711/photos/%CE%B7-%CE%B4%CE%B9%CE%BF%CE%AF%CE%BA%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CE%B1%CE%BF-%CE%B8%CE%AE%CF%81%CE%B1%CF%82-%CE%B2%CF%81%CE%AF%CF%83%CE%BA%CE%B5%CF%84%CE%B1%CE%B9-%CF%83%CF%84%CE%B7%CE%BD-%CE%B5%CF%85%CF%87%CE%AC%CF%81%CE%B9%CF%83%CF%84%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7-%CE%BD%CE%B1-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CF%83%CE%B5%CE%B9-%CF%84%CE%B7%CE%BD-%CE%AD%CE%BD%CE%B1%CF%81%CE%BE%CE%B7-/1658340889625055/"
+    },
+    {
+      "player": "Suvi Kokkonen",
+      "pos": "przyjmująca",
+      "from": "Vietinbank",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/r/1EnQXovrxk/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Sandra Mikołajewska",
+      "pos": "libero",
+      "from": "KSZO SMS Ostrowiec Świętokrzyski",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/v/18wmFoAFrw/"
+    },
+    {
+      "player": "Pola Nowakowska",
+      "pos": "przyjmująca",
+      "from": "Metalkas Pałac Bydgoszcz",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DaVUOwVAo3W/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Oliwia Sieradzka",
+      "pos": "atakująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": "Polska atakująca, ur. 1997. Przeszła z DevelopResu do LOTTO Chemika Police.",
+      "source": "https://www.instagram.com/reel/Dak2FsIoo7C/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Oleksandra Milenko",
+      "pos": "przyjmująca",
+      "from": "Dinamo București",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DbdxHyIDHmM/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Nikola Witkowska",
+      "pos": "środkowa",
+      "from": "NTSK PANS Komunalnik Nysa",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaSpU8MDPDa/?igsh=b3RtcTZ1Y2gzdzB2"
+    },
+    {
+      "player": "Natalia Pustelnik",
+      "pos": "atakująca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "NTSK PANS Komunalnik Nysa",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/ntsk_pans_nysa/p/DalIvJNOrVa/"
+    },
+    {
+      "player": "Martyna Piotrowska",
+      "pos": "środkowa",
+      "from": "Sinnada Hotels Afyon Belediye Yüntaş Spor Kulübü",
+      "to": "BKS ZGO Bielsko-Biała",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/reel/1499219788915800"
+    },
+    {
+      "player": "Martyna Grysak",
+      "pos": "rozgrywająca",
+      "from": "#VolleyWrocław",
+      "to": "VC Kanti Schaffhausen",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DbayQhwFdNs/"
+    },
+    {
+      "player": "Marlena Kowalewska",
+      "pos": "rozgrywająca",
+      "from": "ZAON Kifisiás",
+      "to": "#VolleyWrocław",
+      "date": "2026-07",
+      "bio": "Polska rozgrywająca, ur. 1992. Wróciła do Polski z ZAON Kifisias.",
+      "source": "https://www.instagram.com/p/Da5fQcxlY0e/?igsh=MTA5N2RyN2lzcm03NA=="
+    },
+    {
+      "player": "Mariana Brambilla",
+      "pos": "przyjmująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "Osasco/São Cristóvão Saúde",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/Da3IAlpxroR/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Maja Szymańska",
+      "pos": "atakująca",
+      "from": "BESKID MEDIA MKS Imielin",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/14jnDrzwpBm/"
+    },
+    {
+      "player": "Magdalena Jurczyk",
+      "pos": "środkowa",
+      "from": "LOVB Austin",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": "Polska środkowa, ur. 1995. Wróciła z LOVB Austin do ŁKS Commercecon Łódź.",
+      "source": "https://www.instagram.com/reel/DbYnfsnAM4I/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Magdalena Bagniak",
+      "pos": "atakująca",
+      "from": "NTSK PANS Komunalnik Nysa",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/Da2vBfaD-SC/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Liliana Wójcik",
+      "pos": "przyjmująca",
+      "from": "IŁ Capital Legionovia Legionowo",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1CH7HcnTxv/"
+    },
+    {
+      "player": "Karla Antunović",
+      "pos": "rozgrywająca",
+      "from": "Reale Mutua Fenera Chieri '76",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": "Chorwacka rozgrywająca, ur. 2002. Przyszła z Reale Mutua Fenera Chieri '76.",
+      "source": "https://www.instagram.com/p/Daa6SZFDRVi/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Julia Sobalska",
+      "pos": "rozgrywająca",
+      "from": "Metalkas Pałac Bydgoszcz",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/Da5t9EogdIm/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Julia Mazur",
+      "pos": "libero",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "#VolleyWrocław",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DbTQgrsDM7E/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Julia Bogucka",
+      "pos": "libero",
+      "from": "SMS Police U20",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://x.com/kpschemikpolice/status/2074122818602574065?s=46"
+    },
+    {
+      "player": "Jelena Vulin",
+      "pos": "atakująca",
+      "from": "Beijing Arctic Ocean",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/Dakq5YCDB4s/?igsh=MXMycG1hcDJ3aGZ2Zg=="
+    },
+    {
+      "player": "Jaidyn Blanchfield",
+      "pos": "przyjmująca",
+      "from": "CSM Corona Brașov",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaaXybWjAJ-/?igsh=MW9wajQzbnhyYWMyYg=="
+    },
+    {
+      "player": "Isidora Rodić",
+      "pos": "przyjmująca",
+      "from": "ZOK Ub",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/v/1D2Yh2yf3d/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Iris Vos",
+      "pos": "przyjmująca",
+      "from": "SSC Palmberg Schwerin",
+      "to": "BKS ZGO Bielsko-Biała",
+      "date": "2026-07",
+      "bio": "Holenderska przyjmująca, ur. 2002. Przyszła z SSC Palmberg Schwerin.",
+      "source": "https://www.instagram.com/reel/DaxNlIrszp3/?igsh=d2o0emQ2a2hoZ2J6"
+    },
+    {
+      "player": "Ewelina Mieszała",
+      "pos": "środkowa",
+      "from": "SMS Police U20",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://x.com/kpschemikpolice/status/2074122818602574065?s=46"
+    },
+    {
+      "player": "Elles Dambrink",
+      "pos": "atakująca",
+      "from": "Reale Mutua Fenera Chieri '76",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": "Holenderska atakująca, ur. 2003. Przyszła z Reale Mutua Fenera Chieri '76.",
+      "source": "https://www.instagram.com/p/DbRC4dpiGpR/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Dominika Ziołnowska",
+      "pos": "środkowa",
+      "from": "Metalkas Pałac Bydgoszcz",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DaSomGLo0gV/?igsh=MTBmNmI4ZDRyN2F4Yg=="
+    },
+    {
+      "player": "Diana Dąbrowska",
+      "pos": "rozgrywająca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "NTSK PANS Komunalnik Nysa",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/1DJDd1q5Sk/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Daria Boris",
+      "pos": "przyjmująca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "Iskra",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaxR_2RuT01/?igsh=cHVqc2EyN3JhcXE="
+    },
+    {
+      "player": "Alina Bartkowska-Kluza",
+      "pos": "atakująca",
+      "from": "Enea Klub Siatkarski Piła",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DahyjW_IIa4/?igsh=Z3J3aDJyMnBwcmZ6"
+    },
+    {
+      "player": "Aleksandra Walczak",
+      "pos": "rozgrywająca",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "KS Marba Sędziszów Małopolski",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/196bUzWWq9/"
+    },
+    {
+      "player": "Aleksandra Staniaszek",
+      "pos": "środkowa",
+      "from": "ŁKS AZS UMED Łódź",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/Dax_chrjxg7/?igsh=Z3Nyc3dmcXlzcDJy"
+    },
+    {
+      "player": "Agata Milewska",
+      "pos": "środkowa",
+      "from": "PGE Budowlani Łódź",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-07",
+      "bio": null,
+      "source": "https://www.facebook.com/share/r/1BnbZsziob/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Zuzanna Suska",
+      "pos": "libero",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZkaK9riEF4/?igsh=MWMyN2JtZGEydG52bA=="
+    },
+    {
+      "player": "Zofia Sobanty",
+      "pos": "przyjmująca",
+      "from": "KSG Warszawa",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/v/14fcVHdPDhv/"
+    },
+    {
+      "player": "Weronika Gierszewska",
+      "pos": "atakująca",
+      "from": "LOTTO Chemik Police",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://radomka.com/posts/weronika-gierszewska-w-moya-radomce-radom/65"
+    },
+    {
+      "player": "Weronika Centka-Tietianiec",
+      "pos": "środkowa",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": "Polska środkowa, ur. 2000. Przeszła z ŁKS Commercecon Łódź do DevelopResu.",
+      "source": "https://www.instagram.com/p/DZaGYMuIBYX/?igsh=MW96NGE1ZjdiNWcyaw=="
+    },
+    {
+      "player": "Victoria Foucher",
+      "pos": "atakująca",
+      "from": "Metalkas Pałac Bydgoszcz",
+      "to": "Volley-Ball Club Chamalières",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://volley-ball-chamalieres.fr/actu-saforelle-power-6/chamalieres-officialise-larrivee-de-victoria-foucher/"
+    },
+    {
+      "player": "Uliana Kotar",
+      "pos": "środkowa",
+      "from": "Volley Mulhouse Alsace",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1EDWeETy4E/"
+    },
+    {
+      "player": "Taylor Mims",
+      "pos": "atakująca",
+      "from": "Igor Gorgonzola Novara",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": "Amerykańska atakująca, ur. 1997. Przyszła z Igor Gorgonzola Novara.",
+      "source": "https://www.instagram.com/p/DZfQj7DCOP5/?igsh=OXlyY2JvOGY0bHFm"
+    },
+    {
+      "player": "Taylor Bannister",
+      "pos": "atakująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Olympiacos Piraeus",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DYRjRWaMbYw/"
+    },
+    {
+      "player": "Sydney Palazzolo",
+      "pos": "przyjmująca",
+      "from": "OTP banka Branik",
+      "to": "UNI Opole",
+      "date": "2026-06",
+      "bio": "Amerykańska przyjmująca, ur. 2003. Mistrzyni i zdobywczyni Pucharu Słowenii z OTP banka Branik, dwukrotnie MVP CEV.",
+      "source": "https://www.facebook.com/share/1HLBDvAHDt/"
+    },
+    {
+      "player": "Svitlana Dorsman",
+      "pos": "środkowa",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "LOVB Houston",
+      "date": "2026-06",
+      "bio": "Ukraińska środkowa. Odeszła z DevelopResu do LOVB Houston.",
+      "source": "https://www.lovb.com/news/lovb-houston-announces-2026-27-roster"
+    },
+    {
+      "player": "Sarina Wieland",
+      "pos": "przyjmująca",
+      "from": "Volley Düdingen",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZfJZM-l3JI/?igsh=MWN4bWprYXAzcmVqZg=="
+    },
+    {
+      "player": "Saana Lindgren",
+      "pos": "atakująca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "Cosedil Akademia Messina",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZnmR04tKqE/?igsh=ZW5sczg2M3J4Mmoy"
+    },
+    {
+      "player": "Regla Martínez",
+      "pos": "przyjmująca",
+      "from": "VTV Bình Điền Long An",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaLUbCGFYYO/?igsh=MXJsYzVmeW52YnNlag=="
+    },
+    {
+      "player": "Polina Herasymchuk",
+      "pos": "środkowa",
+      "from": "VK Bukovynka",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DZXg_XcNb0_/?igsh=MWRrYTNzOGdmaGs5NQ=="
+    },
+    {
+      "player": "Pola Janicka",
+      "pos": "rozgrywająca",
+      "from": "WTS Solna Wieliczka",
+      "to": "LOTTO Chemik Police",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/chemik_police/reel/DZ7cEZdj2I9/"
+    },
+    {
+      "player": "Paulina Zaborowska",
+      "pos": "rozgrywająca",
+      "from": "AONS Milon Nea Smyrni",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaIWPZ-jBNr/?igsh=MXRubDA3cWpsdjNiaA=="
+    },
+    {
+      "player": "Patrycja Wróbel",
+      "pos": "środkowa",
+      "from": "BESKID MEDIA MKS Imielin",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1a7DQ1MnZB/"
+    },
+    {
+      "player": "Nelly Adamczewska",
+      "pos": "przyjmująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Sigel-Seap Marsala",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZeX36_s1Uc/?igsh=N3Y3anpiNnptM2F0"
+    },
+    {
+      "player": "Natasha Calkins",
+      "pos": "atakująca",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "Caldaie Melgari VBC Cremonese",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.baloovolley.it/index.php?option=com_content&view=article&id=38576:serie-a2-f-vbc-cremonese-presentate-chiara-muzi-irene-mescoli-e-natasha-calkins&catid=4&Itemid=225"
+    },
+    {
+      "player": "Mika Grbavica",
+      "pos": "atakująca",
+      "from": "FC Porto",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZPzvd5iKQN/?igsh=MWc3dmZwMGlxcjJoMQ=="
+    },
+    {
+      "player": "Melis Durul",
+      "pos": "atakująca",
+      "from": "Türk Hava Yolları SK",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": "Turecka atakująca, ur. 1993. W sezonie 2024/25 grała w Türk Hava Yolları.",
+      "source": "https://www.instagram.com/p/DZ75mc4kjqU/?igsh=NW1rNnlsNGZ1eG5x"
+    },
+    {
+      "player": "Matylda Grabowska",
+      "pos": "rozgrywająca",
+      "from": "LOTTO Chemik Police",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZred-jF-eg/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Martyna Łazowska",
+      "pos": "rozgrywająca",
+      "from": "#VolleyWrocław",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZpjM9LoqbO/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Martyna Grajber-Nowakowska",
+      "pos": "przyjmująca",
+      "from": "Aydın Büyükşehir Belediyespor",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": "Polska przyjmująca, ur. 1996. Wróciła do Polski z Aydın Büyükşehir Belediyespor.",
+      "source": "https://www.facebook.com/share/r/1CrWKM4HtW/"
+    },
+    {
+      "player": "Marta Twardoch",
+      "pos": "przyjmująca",
+      "from": "Credo Płomień Sosnowiec",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZxEvt7F12q/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Marta Fedyk",
+      "pos": "przyjmująca",
+      "from": "KHG KNRC",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://radomka.com/posts/reprezentantka-ukrainy-marta-fedyk-zagra-w-radomce-w-sezonie-202627/67"
+    },
+    {
+      "player": "Margaret Speaks",
+      "pos": "rozgrywająca",
+      "from": "UNI Opole",
+      "to": "Dallas Pulse",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZ5cAc1CcZ-/?igsh=MnRzeWR0cXFmeG9v"
+    },
+    {
+      "player": "Magdalena Bukovská",
+      "pos": "przyjmująca",
+      "from": "Levallois Paris Saint-Cloud",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": "Czeska przyjmująca, ur. 2003. Przyszła z Levallois Paris Saint-Cloud.",
+      "source": "https://www.facebook.com/share/p/18BGLqGpZD/?mibextid=wwXIfr"
+    },
+    {
+      "player": "Magda Kubas",
+      "pos": "libero",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/1EpP1rLHYe/"
+    },
+    {
+      "player": "Ljubica Kecman",
+      "pos": "przyjmująca",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "Crvena Zvezda",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/okczv/p/DZfohitl3yN/?hl=es"
+    },
+    {
+      "player": "Linda Andersson",
+      "pos": "środkowa",
+      "from": "Saint-Dié-des-Vosges Volley-Ball",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/17nc5MWS7V/"
+    },
+    {
+      "player": "Kinga Stronias",
+      "pos": "przyjmująca",
+      "from": "Sokół & Hagric Mogilno",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/v/1HLFLGquez/"
+    },
+    {
+      "player": "Katarzyna Wenerska",
+      "pos": "rozgrywająca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": "Polska rozgrywająca, ur. 1993. Przeszła z DevelopResu do PGE Budowlanych Łódź.",
+      "source": "https://www.instagram.com/reel/DZC6LBSt524/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Karolina Pancewicz",
+      "pos": "libero",
+      "from": "Sokół & Hagric Mogilno",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZU9VpJCC1w/?utm_source=ig_web_copy_link"
+    },
+    {
+      "player": "Karolina Drużkowska",
+      "pos": "przyjmująca",
+      "from": "PGE Budowlani Łódź",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/photo/?fbid=1885380162378600&set=a.576999193216710"
+    },
+    {
+      "player": "Karina Chmielewska",
+      "pos": "rozgrywająca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Atlanta Vibe",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZH-gn4jTNo/?igsh=empqcjN1cTgzdnZ5"
+    },
+    {
+      "player": "Julita Molenda",
+      "pos": "przyjmująca",
+      "from": "Enea Klub Siatkarski Piła",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZb8nsPNte7/"
+    },
+    {
+      "player": "Julia Hewelt",
+      "pos": "atakująca",
+      "from": "LOTTO Chemik Police",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/1BMYvfBpJ6/"
+    },
+    {
+      "player": "Iuna Zadorojnai",
+      "pos": "atakująca",
+      "from": "Aris Thessaloniki",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://x.com/siatawpl/status/2062805472516636725?s=46"
+    },
+    {
+      "player": "Giulia Gennari",
+      "pos": "rozgrywająca",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "Numia Vero Volley Milano",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZZ8Pbyq6a4/?igsh=YTVmenNwbHgxMGU2"
+    },
+    {
+      "player": "Gabriela Jędrzejczak",
+      "pos": "rozgrywająca",
+      "from": "Eckerd College",
+      "to": "NETLAND MKS Kalisz",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaAuUYPCEGW/?igsh=MXE2cnJhc25zc3V2ZQ=="
+    },
+    {
+      "player": "Ewelina Wilińska",
+      "pos": "rozgrywająca",
+      "from": "LOTTO Chemik Police",
+      "to": "ABEL Moda Vôlei Brusque",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZFqgb7TfH1/?igsh=MTAzYnozc3dqdHN2MQ=="
+    },
+    {
+      "player": "Eliza Ropela-Puzdrowska",
+      "pos": "libero",
+      "from": "LOTTO Chemik Police",
+      "to": "Gedania Politechnika Gdańsk",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/1Cz1qn5YYH/"
+    },
+    {
+      "player": "Daria Wieczorek",
+      "pos": "przyjmująca",
+      "from": "SMS PZPS Szczyrk",
+      "to": "UNI Opole",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/p/1JAQvYt9pD/"
+    },
+    {
+      "player": "Charlotte Krenicky",
+      "pos": "rozgrywająca",
+      "from": "CS Volei Alba-Blaj",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": "Belgijska rozgrywająca, ur. 2000. Przyszła z CS Volei Alba-Blaj.",
+      "source": "https://www.instagram.com/sokolmogilno/p/DZRtItfjIzN/"
+    },
+    {
+      "player": "Barbara Zakościelna",
+      "pos": "przyjmująca",
+      "from": "NOWEL LOS Nowy Dwór Mazowiecki",
+      "to": "Sokół & Hagric Mogilno",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DaGNsbRG0eO/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Atena Kołakowska",
+      "pos": "rozgrywająca",
+      "from": "KS Pałac II Bydgoszcz",
+      "to": "Metalkas Pałac Bydgoszcz",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1BNjfo2NfC/"
+    },
+    {
+      "player": "Ariadna Priante",
+      "pos": "rozgrywająca",
+      "from": "Sokół & Hagric Mogilno",
+      "to": "SSC Palmberg Schwerin",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.schweriner-sc.com/2026/06/05/spanische-zuspielerin-ariadna-priante-wechselt-nach-schwerin/"
+    },
+    {
+      "player": "Anija Jurdža",
+      "pos": "przyjmująca",
+      "from": "#VolleyWrocław",
+      "to": "Volley Club Marcq-en-Barœul",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZsdK-amyC8/?igsh=dGZyMXJhaDVwaGxz"
+    },
+    {
+      "player": "Angelika Gajer",
+      "pos": "rozgrywająca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "BKS ZGO Bielsko-Biała",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/r/193TJUQ3xX/"
+    },
+    {
+      "player": "Andriana Pavlyk",
+      "pos": "przyjmująca",
+      "from": "VK Bukovynka",
+      "to": "UNI Opole",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1BdqVHCfkL/"
+    },
+    {
+      "player": "Andjela Jovanović",
+      "pos": "atakująca",
+      "from": "TJ Sokol Šternberk",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DZmSkH4F6la/?igsh=MW5sMTFpaTF2MzhseQ=="
+    },
+    {
+      "player": "Alika Lutsenko",
+      "pos": "libero",
+      "from": "#VolleyWrocław",
+      "to": "ITA TOOLS Stal Mielec",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1Cty4HxJmi/"
+    },
+    {
+      "player": "Alicja Grabka",
+      "pos": "rozgrywająca",
+      "from": "PGE Budowlani Łódź",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-06",
+      "bio": "Polska rozgrywająca, ur. 1998. Przeszła z PGE Budowlanych Łódź do DevelopResu, gdzie została kapitanem.",
+      "source": "https://www.instagram.com/p/DZFgNscIKjy/?igsh=a3E3MHVpZnU1dGV6"
+    },
+    {
+      "player": "Aleksandra Szczygłowska",
+      "pos": "libero",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "LOVB Minnesota",
+      "date": "2026-06",
+      "bio": "Polska libero. Odeszła z DevelopResu do LOVB Minnesota.",
+      "source": "https://www.lovb.com/news/lovb-minnesota-inaugural-season-roster-featuring-minnesota-standouts-international-talent"
+    },
+    {
+      "player": "Aleksandra Kazała",
+      "pos": "przyjmująca",
+      "from": "ITA TOOLS Stal Mielec",
+      "to": "PGE Budowlani Łódź",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DZSWwuetsuM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "player": "Aleksandra Dudek",
+      "pos": "przyjmująca",
+      "from": "PTT Spor",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.facebook.com/share/v/1BMyTQbXMA/"
+    },
+    {
+      "player": "Agnieszka Cur-Słomka",
+      "pos": "atakująca",
+      "from": "Sokół & Hagric Mogilno",
+      "to": "MOYA Radomka Radom",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DZe8g0fFfDg/?igsh=MTl6ZDI2ZjlodmJoOA=="
+    },
+    {
+      "player": "Agata Plaga",
+      "pos": "przyjmująca",
+      "from": "MOYA Radomka Radom",
+      "to": "KSG Warszawa",
+      "date": "2026-06",
+      "bio": null,
+      "source": "https://www.instagram.com/reel/DZXuqIttsiK/?igsh=MWN1M3BwaWN1aGZuOQ=="
+    },
+    {
+      "player": "Veronica Allasia",
+      "pos": "rozgrywająca",
+      "from": "NETLAND MKS Kalisz",
+      "to": "Sigel-Seap Marsala",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DX7IRBLDFxo/?igsh=d29zZWxic3B1MmMw"
+    },
+    {
+      "player": "Réka Bozóki-Szedmák",
+      "pos": "przyjmująca",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "Vasas Óbuda",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.facebook.com/share/r/1CcfpyVjKj/"
+    },
+    {
+      "player": "Paulina Damaske",
+      "pos": "przyjmująca",
+      "from": "PGE Budowlani Łódź",
+      "to": "Il Bisonte Firenze",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DYUXCyEqc7W/?igsh=ejNudDZlZHZtbXE0"
+    },
+    {
+      "player": "Nathalie Lemmens",
+      "pos": "środkowa",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Omaha Supernovas",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DY2Yar3jliH/?igsh=YWp2ODF6bnNoNm01"
+    },
+    {
+      "player": "Daniela Cechetto",
+      "pos": "atakująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "Sancor Seguros Vôlei Londrina",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.instagram.com/p/DYm54_Nuxk5/?igsh=MXdxYzNodWgwOGQ1MQ=="
+    },
+    {
+      "player": "Aimée Lemire",
+      "pos": "przyjmująca",
+      "from": "#VolleyWrocław",
+      "to": "Bordeaux Mérignac Volley",
+      "date": "2026-05",
+      "bio": null,
+      "source": "https://www.facebook.com/share/1N5k2QeCGG/"
+    },
+    {
+      "player": "Agata Michalewicz",
+      "pos": "rozgrywająca",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "AO Markópoulo Revoil",
+      "date": "2026-04",
+      "bio": null,
+      "source": "https://www.facebook.com/photo/?fbid=4078528335617026&set=pcb.10165291123556340"
     }
   ]
 }
