@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-11-24. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-11-24",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-11-30. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-11-30",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -14,52 +14,37 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Pałac",
+          "team": "",
           "mvp": 4,
-          "pts": 4,
-          "matches": "—",
-          "sets": "—",
-          "perSet": "—"
+          "pts": 4
         },
         {
           "rank": "2",
           "name": "Iris Vos",
-          "team": "BKS",
+          "team": "",
           "mvp": 3,
-          "pts": 3,
-          "matches": "—",
-          "sets": "—",
-          "perSet": "—"
+          "pts": 3
         },
         {
           "rank": "2",
           "name": "Karla Antunović",
-          "team": "ŁKS",
+          "team": "",
           "mvp": 3,
-          "pts": 3,
-          "matches": "—",
-          "sets": "—",
-          "perSet": "—"
+          "pts": 3
         },
         {
           "rank": "4",
           "name": "Maja Storck",
-          "team": "Budowlani",
+          "team": "",
           "mvp": 2,
-          "pts": 2,
-          "matches": "—",
-          "sets": "—",
-          "perSet": "—"
+          "pts": 2
         },
         {
           "rank": "4",
           "name": "Oliwia Sieradzka",
-          "team": "Chemik",
+          "team": "",
           "mvp": 2,
-          "pts": 2,
-          "matches": "—",
-          "sets": "—",
-          "perSet": "—"
+          "pts": 2
         }
       ]
     },
@@ -72,47 +57,47 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Pałac",
-          "matches": 8,
-          "sets": 28,
-          "pts": 152,
-          "perSet": "5,43"
+          "team": "",
+          "matches": 9,
+          "sets": 31,
+          "pts": 163,
+          "perSet": "5,26"
         },
         {
           "rank": "2",
-          "name": "Karolina Drużkowska",
-          "team": "Mogilno",
-          "matches": 8,
-          "sets": 30,
-          "pts": 136,
-          "perSet": "4,53"
+          "name": "Iris Vos",
+          "team": "",
+          "matches": 9,
+          "sets": 34,
+          "pts": 155,
+          "perSet": "4,56"
         },
         {
           "rank": "3",
-          "name": "Iris Vos",
-          "team": "BKS",
-          "matches": 8,
-          "sets": 29,
-          "pts": 135,
-          "perSet": "4,66"
+          "name": "Karolina Drużkowska",
+          "team": "",
+          "matches": 9,
+          "sets": 33,
+          "pts": 144,
+          "perSet": "4,36"
         },
         {
           "rank": "4",
-          "name": "Antonia Stautz",
-          "team": "Wrocław",
+          "name": "Oliwia Sieradzka",
+          "team": "",
           "matches": 8,
-          "sets": 34,
-          "pts": 133,
-          "perSet": "3,91"
+          "sets": 33,
+          "pts": 142,
+          "perSet": "4,30"
         },
         {
-          "rank": "4",
-          "name": "Elles Dambrink",
-          "team": "ŁKS",
+          "rank": "5",
+          "name": "Natalia Mędrzyk",
+          "team": "",
           "matches": 8,
-          "sets": 32,
-          "pts": 133,
-          "perSet": "4,16"
+          "sets": 33,
+          "pts": 138,
+          "perSet": "4,18"
         }
       ]
     },
@@ -125,52 +110,52 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Pałac",
-          "matches": 8,
-          "sets": 28,
-          "att": 297,
-          "attack": 133,
-          "eff": "32,32%"
+          "team": "",
+          "matches": 9,
+          "sets": 31,
+          "att": 319,
+          "attack": 143,
+          "eff": "31,66%"
         },
         {
           "rank": "2",
+          "name": "Iris Vos",
+          "team": "",
+          "matches": 9,
+          "sets": 34,
+          "att": 319,
+          "attack": 129,
+          "eff": "27,27%"
+        },
+        {
+          "rank": "3",
+          "name": "Oliwia Sieradzka",
+          "team": "",
+          "matches": 8,
+          "sets": 33,
+          "att": 275,
+          "attack": 126,
+          "eff": "31,64%"
+        },
+        {
+          "rank": "4",
+          "name": "Karolina Drużkowska",
+          "team": "",
+          "matches": 9,
+          "sets": 33,
+          "att": 336,
+          "attack": 123,
+          "eff": "21,43%"
+        },
+        {
+          "rank": "5",
           "name": "Elles Dambrink",
-          "team": "ŁKS",
+          "team": "",
           "matches": 8,
           "sets": 32,
           "att": 294,
           "attack": 121,
           "eff": "28,57%"
-        },
-        {
-          "rank": "3",
-          "name": "Suvi Kokkonen",
-          "team": "ŁKS",
-          "matches": 8,
-          "sets": 31,
-          "att": 260,
-          "attack": 118,
-          "eff": "34,23%"
-        },
-        {
-          "rank": "4",
-          "name": "Antonia Stautz",
-          "team": "Wrocław",
-          "matches": 8,
-          "sets": 34,
-          "att": 375,
-          "attack": 117,
-          "eff": "17,07%"
-        },
-        {
-          "rank": "5",
-          "name": "Karolina Drużkowska",
-          "team": "Mogilno",
-          "matches": 8,
-          "sets": 30,
-          "att": 313,
-          "attack": 116,
-          "eff": "22,36%"
         }
       ]
     },
@@ -183,47 +168,47 @@
         {
           "rank": "1",
           "name": "Saša Planinšec",
-          "team": "Budowlani",
-          "matches": 8,
-          "sets": 27,
-          "block": 33,
-          "perSet": "1,22"
+          "team": "",
+          "matches": 9,
+          "sets": 30,
+          "block": 36,
+          "perSet": "1,20"
         },
         {
           "rank": "2",
+          "name": "Kornelia Garita",
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "block": 33,
+          "perSet": "0,94"
+        },
+        {
+          "rank": "3",
+          "name": "Kateryna Zhylinska",
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "block": 32,
+          "perSet": "0,91"
+        },
+        {
+          "rank": "3",
           "name": "Natalia Dróżdż",
-          "team": "Chemik",
+          "team": "",
           "matches": 8,
           "sets": 34,
           "block": 32,
           "perSet": "0,94"
         },
         {
-          "rank": "3",
-          "name": "Kateryna Zhylinska",
-          "team": "Radomka",
-          "matches": 8,
-          "sets": 31,
-          "block": 31,
-          "perSet": "1,00"
-        },
-        {
-          "rank": "4",
+          "rank": "5",
           "name": "Natalia Kecher",
-          "team": "Opole",
-          "matches": 8,
-          "sets": 32,
-          "block": 29,
-          "perSet": "0,91"
-        },
-        {
-          "rank": "4",
-          "name": "Weronika Centka-Tietianiec",
-          "team": "DevelopRes",
-          "matches": 8,
-          "sets": 30,
-          "block": 29,
-          "perSet": "0,97"
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "block": 31,
+          "perSet": "0,89"
         }
       ]
     },
@@ -236,47 +221,47 @@
         {
           "rank": "1",
           "name": "Natalia Mędrzyk",
-          "team": "Chemik",
-          "matches": 7,
-          "sets": 28,
-          "ace": 13,
-          "perSet": "0,46"
+          "team": "",
+          "matches": 8,
+          "sets": 33,
+          "ace": 14,
+          "perSet": "0,42"
         },
         {
           "rank": "2",
           "name": "Brigitta Petrenkó",
-          "team": "Kalisz",
-          "matches": 8,
-          "sets": 31,
-          "ace": 12,
-          "perSet": "0,39"
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "ace": 13,
+          "perSet": "0,37"
         },
         {
           "rank": "3",
           "name": "Sandra Świętoń",
-          "team": "Mogilno",
-          "matches": 8,
-          "sets": 29,
-          "ace": 11,
+          "team": "",
+          "matches": 9,
+          "sets": 32,
+          "ace": 12,
           "perSet": "0,38"
         },
         {
           "rank": "3",
-          "name": "Andriana Pavlyk",
-          "team": "Opole",
-          "matches": 8,
-          "sets": 31,
-          "ace": 11,
-          "perSet": "0,35"
+          "name": "Kateryna Zhylinska",
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "ace": 12,
+          "perSet": "0,34"
         },
         {
-          "rank": "5",
-          "name": "Kateryna Zhylinska",
-          "team": "Radomka",
-          "matches": 8,
-          "sets": 31,
-          "ace": 10,
-          "perSet": "0,32"
+          "rank": "3",
+          "name": "Iris Vos",
+          "team": "",
+          "matches": 9,
+          "sets": 34,
+          "ace": 12,
+          "perSet": "0,35"
         }
       ]
     },
@@ -289,7 +274,7 @@
         {
           "rank": "1",
           "name": "Marrit Jasper",
-          "team": "DevelopRes",
+          "team": "",
           "matches": 7,
           "sets": 27,
           "n": "101",
@@ -298,8 +283,18 @@
         },
         {
           "rank": "2",
+          "name": "Justyna Łysiak",
+          "team": "",
+          "matches": 9,
+          "sets": 30,
+          "n": "100",
+          "posPct": "59,00%",
+          "perf": "45,00%"
+        },
+        {
+          "rank": "3",
           "name": "Anna Pawłowska",
-          "team": "DevelopRes",
+          "team": "",
           "matches": 8,
           "sets": 32,
           "n": "68",
@@ -307,34 +302,24 @@
           "perf": "30,88%"
         },
         {
-          "rank": "3",
-          "name": "Justyna Łysiak",
-          "team": "Budowlani",
-          "matches": 8,
-          "sets": 27,
-          "n": "84",
-          "posPct": "55,95%",
-          "perf": "44,05%"
+          "rank": "4",
+          "name": "Julita Molenda",
+          "team": "",
+          "matches": 3,
+          "sets": 5,
+          "n": "16",
+          "posPct": "56,25%",
+          "perf": "25,00%"
         },
         {
-          "rank": "4",
+          "rank": "5",
           "name": "Pola Nowakowska",
-          "team": "ŁKS",
+          "team": "",
           "matches": 7,
           "sets": 14,
           "n": "73",
           "posPct": "54,79%",
           "perf": "32,88%"
-        },
-        {
-          "rank": "5",
-          "name": "Marta Fedyk",
-          "team": "Radomka",
-          "matches": 8,
-          "sets": 26,
-          "n": "128",
-          "posPct": "52,34%",
-          "perf": "26,56%"
         }
       ]
     },
@@ -347,7 +332,7 @@
         {
           "rank": "1",
           "name": "Julia Mazur",
-          "team": "DevelopRes",
+          "team": "",
           "matches": 8,
           "sets": 34,
           "digs": 161,
@@ -356,38 +341,38 @@
         {
           "rank": "2",
           "name": "Agata Nowak",
-          "team": "Chemik",
-          "matches": 8,
-          "sets": 31,
-          "digs": 136,
-          "perSet": "4,39"
+          "team": "",
+          "matches": 9,
+          "sets": 36,
+          "digs": 152,
+          "perSet": "4,22"
         },
         {
           "rank": "3",
           "name": "Krystyna Niemtseva",
-          "team": "Wrocław",
-          "matches": 8,
-          "sets": 31,
-          "digs": 131,
-          "perSet": "4,23"
+          "team": "",
+          "matches": 9,
+          "sets": 35,
+          "digs": 147,
+          "perSet": "4,20"
         },
         {
           "rank": "4",
+          "name": "Alika Lutsenko",
+          "team": "",
+          "matches": 8,
+          "sets": 33,
+          "digs": 135,
+          "perSet": "4,09"
+        },
+        {
+          "rank": "5",
           "name": "Anna Pawłowska",
-          "team": "DevelopRes",
+          "team": "",
           "matches": 8,
           "sets": 32,
           "digs": 120,
           "perSet": "3,75"
-        },
-        {
-          "rank": "5",
-          "name": "Alika Lutsenko",
-          "team": "Stal",
-          "matches": 7,
-          "sets": 29,
-          "digs": 112,
-          "perSet": "3,86"
         }
       ]
     }
