@@ -3685,11 +3685,31 @@
           "home": "mog",
           "away": "bud",
           "venue": "Mogilno",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              15,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "Sokół — PGE",
             "text": "Sokół & Hagric Mogilno — PGE Budowlani Łódź, 28.11.2026, godzina do potwierdzenia."
+          },
+          "recap": {
+            "title": "Budowlani 3:0 z Mogilnem",
+            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). Siódme zwycięstwo Budowlanych."
           }
         },
         {
@@ -3699,11 +3719,31 @@
           "home": "dev",
           "away": "byd",
           "venue": "Rzeszów",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              8
+            ],
+            [
+              25,
+              18
+            ],
+            [
+              25,
+              13
+            ]
+          ],
+          "score": [
+            3,
+            0
+          ],
           "preview": {
             "headline": "KS — Metalkas",
             "text": "KS DevelopRes Rzeszów — Metalkas Pałac Bydgoszcz, 29.11.2026, godzina do potwierdzenia."
+          },
+          "recap": {
+            "title": "DevelopRes 3:0 z Pałacem",
+            "text": "KS DevelopRes Rzeszów – Metalkas Pałac Bydgoszcz 3:0 (25:8, 25:18, 25:13). Dziewiąte zwycięstwo z rzędu."
           }
         },
         {
@@ -3713,11 +3753,35 @@
           "home": "rad",
           "away": "opo",
           "venue": "Radom",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              16
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              25,
+              22
+            ],
+            [
+              25,
+              21
+            ]
+          ],
+          "score": [
+            3,
+            1
+          ],
           "preview": {
             "headline": "MOYA — UNI",
             "text": "MOYA Radomka Radom — UNI Opole, 29.11.2026, godzina do potwierdzenia."
+          },
+          "recap": {
+            "title": "Radomka 3:1 z Opolem",
+            "text": "MOYA Radomka Radom – UNI Opole 3:1 (25:16, 19:25, 25:22, 25:21)."
           }
         },
         {
