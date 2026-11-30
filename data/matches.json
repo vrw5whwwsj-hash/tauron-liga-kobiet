@@ -3394,7 +3394,7 @@
       "round": 8,
       "label": "8. kolejka",
       "window": "18.11–23.11.2026",
-      "status": "w trakcie",
+      "status": "zakończona",
       "matches": [
         {
           "id": "r8m1",
@@ -3429,7 +3429,34 @@
             "headline": "KS — UNI",
             "text": "KS DevelopRes Rzeszów — UNI Opole, 20.11.2026, godzina 20:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Taylor Mims",
+          "recap": {
+            "title": "DevelopRes 3:1 z Opolem. MVP Mims",
+            "text": "KS DevelopRes Rzeszów – UNI Opole 3:1 (22:25, 25:15, 25:19, 25:21). Hala Podpromie, 1820 widzów. MVP: Taylor Mims (22 pkt). Mecz trwał 1:39 (97:80). Rzeszowianki przegrały pierwszego seta, potem pewnie wygrały trzy kolejne i pozostały niepokonane. Najskuteczniejsze: Mims 22, Centka-Tietianiec 15.",
+            "titleEn": "DevelopRes beat Opole 3–1. MVP Mims",
+            "titleTr": "DevelopRes, Opole'yi 3-1 yendi. MVP Mims",
+            "textEn": "KS DevelopRes Rzeszów – UNI Opole 3–1 (22:25, 25:15, 25:19, 25:21). Hala Podpromie, 1820 spectators. MVP: Taylor Mims (22 pts). The match lasted 1:39 (97–80). DevelopRes dropped the first set, then took the next three and remain unbeaten. Top scorers: Mims 22, Centka-Tietianiec 15.",
+            "textTr": "KS DevelopRes Rzeszów – UNI Opole 3-1 (22:25, 25:15, 25:19, 25:21). Salon: Hala Podpromie, 1820 seyirci. MVP: Taylor Mims (22 sayı). Maç 1:39 sürdü (97-80). DevelopRes ilk seti kaybetti, sonraki üçü aldı ve yenilgisiz kaldı. En skorerler: Mims 22, Centka-Tietianiec 15.",
+            "homeTop": [
+              {
+                "n": "Taylor Mims",
+                "p": 22
+              },
+              {
+                "n": "Weronika Centka-Tietianiec",
+                "p": 15
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105035.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
+          }
         },
         {
           "id": "r8m2",
@@ -3468,7 +3495,30 @@
             "headline": "#VolleyWrocław — Sokół",
             "text": "#VolleyWrocław — Sokół & Hagric Mogilno, 20.11.2026, godzina 19:00."
           },
-          "tv": "Polsat Sport Extra 3"
+          "tv": "Polsat Sport Extra 3",
+          "mvp": "Sandra Świętoń",
+          "recap": {
+            "title": "Mogilno 3:2 we Wrocławiu. MVP Świętoń",
+            "text": "#VolleyWrocław – Sokół & Hagric Mogilno 2:3 (19:25, 25:21, 25:23, 19:25, 6:15). Hala Orbita, 330 widzów. MVP: Sandra Świętoń (19 pkt). Mecz trwał 2:06 (94:109). Wrocław prowadził 2:1, ale Mogilno wygrało czwartego seta i tie-break 15:6, zdobywając pierwsze zwycięstwo w sezonie. Wrocław nadal bez wygranej, z jednym punktem za 2:3.",
+            "titleEn": "Mogilno win 3–2 in Wrocław. MVP Świętoń",
+            "titleTr": "Mogilno, Wrocław'da 3-2 kazandı. MVP Świętoń",
+            "textEn": "#VolleyWrocław – Sokół & Hagric Mogilno 2–3 (19:25, 25:21, 25:23, 19:25, 6:15). Hala Orbita, 330 spectators. MVP: Sandra Świętoń (19 pts). The match lasted 2:06 (94–109). Wrocław led 2–1, but Mogilno took the fourth set and the tie-break 15–6 for their first win of the season. Wrocław remain winless, with one point for the 2–3 loss.",
+            "textTr": "#VolleyWrocław – Sokół & Hagric Mogilno 2-3 (19:25, 25:21, 25:23, 19:25, 6:15). Salon: Hala Orbita, 330 seyirci. MVP: Sandra Świętoń (19 sayı). Maç 2:06 sürdü (94-109). Wrocław 2-1 öndeydi, ancak Mogilno dördüncü seti ve 15-6'lık tie-break'i alarak sezondaki ilk galibiyetini kazandı. Wrocław hâlâ galibiyetsiz, 2-3 yenilgisi için bir puanı var.",
+            "awayTop": [
+              {
+                "n": "Sandra Świętoń",
+                "p": 19
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105037.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
+          }
         },
         {
           "id": "r8m3",
@@ -3502,9 +3552,26 @@
           "tv": "Polsat Sport 1",
           "mvp": "Aleksandra Kazała",
           "recap": {
-            "title": "Budowlani 3:0 z BKS",
-            "text": "PGE Budowlani Łódź – BKS ZGO Bielsko-Biała 3:0 (25:23, 26:24, 25:20). MVP: Aleksandra Kazała (19 pkt).",
-            "source": "https://www.polsatsport.pl/wiadomosc/2026-11-21/budowlani-bielsko-wynik-meczu/"
+            "title": "Budowlani 3:0 z BKS. MVP Kazała",
+            "text": "PGE Budowlani Łódź – BKS ZGO Bielsko-Biała 3:0 (25:23, 26:24, 25:20). Sport Arena, 1520 widzów. MVP: Aleksandra Kazała (19 pkt). Mecz trwał 1:29 (76:67). Dwa pierwsze sety rozstrzygnęły się w końcówkach, trzeciego Budowlani zamknęli pewniej.",
+            "titleEn": "Budowlani beat BKS 3–0. MVP Kazała",
+            "titleTr": "Budowlani, BKS'i 3-0 yendi. MVP Kazała",
+            "textEn": "PGE Budowlani Łódź – BKS ZGO Bielsko-Biała 3–0 (25:23, 26:24, 25:20). Sport Arena, 1520 spectators. MVP: Aleksandra Kazała (19 pts). The match lasted 1:29 (76–67). The first two sets were decided in the closing stages; Budowlani closed the third more comfortably.",
+            "textTr": "PGE Budowlani Łódź – BKS ZGO Bielsko-Biała 3-0 (25:23, 26:24, 25:20). Salon: Sport Arena, 1520 seyirci. MVP: Aleksandra Kazała (19 sayı). Maç 1:29 sürdü (76-67). İlk iki set son anda çözüldü, üçüncüyü Budowlani daha rahat kapattı.",
+            "homeTop": [
+              {
+                "n": "Aleksandra Kazała",
+                "p": 19
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105032.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         },
         {
@@ -3540,7 +3607,24 @@
             "headline": "NETLAND — MOYA",
             "text": "NETLAND MKS Kalisz — MOYA Radomka Radom, 22.11.2026, godzina 15:00."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Sonia Kubacka",
+          "recap": {
+            "title": "Kalisz 3:1 z Radomką. MVP Kubacka",
+            "text": "NETLAND MKS Kalisz – MOYA Radomka Radom 3:1 (19:25, 25:19, 25:22, 25:19). Arena Kalisz, 1416 widzów. MVP: Sonia Kubacka. Mecz trwał 1:54 (94:85). Beniaminek przegrał pierwszego seta, potem wygrał trzy kolejne i zdobył komplet punktów.",
+            "titleEn": "Kalisz beat Radomka 3–1. MVP Kubacka",
+            "titleTr": "Kalisz, Radomka'yı 3-1 yendi. MVP Kubacka",
+            "textEn": "NETLAND MKS Kalisz – MOYA Radomka Radom 3–1 (19:25, 25:19, 25:22, 25:19). Arena Kalisz, 1416 spectators. MVP: Sonia Kubacka. The match lasted 1:54 (94–85). The newcomers dropped the first set, then took the next three for the full three points.",
+            "textTr": "NETLAND MKS Kalisz – MOYA Radomka Radom 3-1 (19:25, 25:19, 25:22, 25:19). Salon: Arena Kalisz, 1416 seyirci. MVP: Sonia Kubacka. Maç 1:54 sürdü (94-85). Yeni yükselen takım ilk seti kaybetti, sonraki üçü alarak tam puana ulaştı.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105034.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
+          }
         },
         {
           "id": "r8m5",
@@ -3571,7 +3655,24 @@
             "headline": "Metalkas — ŁKS",
             "text": "Metalkas Pałac Bydgoszcz — ŁKS Commercecon Łódź, 21.11.2026, godzina 19:00."
           },
-          "tv": "Polsat Box Go"
+          "tv": "Polsat Box Go",
+          "mvp": "Karla Antunović",
+          "recap": {
+            "title": "ŁKS 3:0 w Bydgoszczy. MVP Antunović",
+            "text": "Metalkas Pałac Bydgoszcz – ŁKS Commercecon Łódź 0:3 (27:29, 21:25, 9:25). HSW Immobile Łuczniczka, 1000 widzów. MVP: Karla Antunović. Mecz trwał 1:22 (57:79). Pierwszy set padł po grze na przewagi 29:27 dla ŁKS, potem łodzianki podkręciły tempo i trzeciego wygrały 25:9.",
+            "titleEn": "ŁKS win 3–0 in Bydgoszcz. MVP Antunović",
+            "titleTr": "ŁKS, Bydgoszcz'da 3-0 kazandı. MVP Antunović",
+            "textEn": "Metalkas Pałac Bydgoszcz – ŁKS Commercecon Łódź 0–3 (27:29, 21:25, 9:25). HSW Immobile Łuczniczka, 1000 spectators. MVP: Karla Antunović. The match lasted 1:22 (57–79). ŁKS took the first set on advantages 29–27, then raised the tempo and won the third 25–9.",
+            "textTr": "Metalkas Pałac Bydgoszcz – ŁKS Commercecon Łódź 0-3 (27:29, 21:25, 9:25). Salon: HSW Immobile Łuczniczka, 1000 seyirci. MVP: Karla Antunović. Maç 1:22 sürdü (57-79). ŁKS ilk seti 29-27 avantajlarla aldı, temposunu yükseltti ve üçüncüyü 25-9 kazandı.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105036.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
+          }
         },
         {
           "id": "r8m6",
@@ -3614,8 +3715,19 @@
           "mvp": "Maja Koput",
           "recap": {
             "title": "Chemik 3:2 ze Stalą. Od 0:2",
-            "text": "LOTTO Chemik Police – ITA TOOLS Stal Mielec 3:2 (18:25, 20:25, 25:19, 25:15, 15:11). MVP: Maja Koput. Chemik odrobił straty z 0:2.",
-            "source": "https://www.polsatsport.pl/wiadomosc/2026-11-23/chemik-police-stal-mielec-siatkowka-wynik-meczu-kto-wygral/"
+            "text": "LOTTO Chemik Police – ITA TOOLS Stal Mielec 3:2 (18:25, 20:25, 25:19, 25:15, 15:11). Enea Arena Szczecin, 1747 widzów. MVP: Maja Koput. Mecz trwał 1:46 (103:95). Chemik przegrał dwa pierwsze sety, potem wygrał trzy kolejne i odrobił stratę z 0:2.",
+            "titleEn": "Chemik beat Stal 3–2 after trailing 0–2",
+            "titleTr": "Chemik, 0-2'den gelerek Stal'ı 3-2 yendi",
+            "textEn": "LOTTO Chemik Police – ITA TOOLS Stal Mielec 3–2 (18:25, 20:25, 25:19, 25:15, 15:11). Enea Arena Szczecin, 1747 spectators. MVP: Maja Koput. The match lasted 1:46 (103–95). Chemik lost the first two sets, then won the next three to come back from 0–2.",
+            "textTr": "LOTTO Chemik Police – ITA TOOLS Stal Mielec 3-2 (18:25, 20:25, 25:19, 25:15, 15:11). Salon: Enea Arena Szczecin, 1747 seyirci. MVP: Maja Koput. Maç 1:46 sürdü (103-95). Chemik ilk iki seti kaybetti, sonraki üçü alarak 0-2'den geri döndü.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105033.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         }
       ]
@@ -3637,7 +3749,7 @@
           "score": null,
           "preview": {
             "headline": "ŁKS — #VolleyWrocław",
-            "text": "ŁKS Commercecon Łódź — #VolleyWrocław, 27.11.2026, godzina do potwierdzenia."
+            "text": "ŁKS Commercecon Łódź — #VolleyWrocław, mecz przełożony na 6.01.2027, godzina 12:00."
           }
         },
         {
@@ -3673,9 +3785,58 @@
             "headline": "ITA — NETLAND",
             "text": "ITA TOOLS Stal Mielec — NETLAND MKS Kalisz, 27.11.2026, godzina do potwierdzenia."
           },
+          "mvp": "Aleksandra Adamczyk",
           "recap": {
-            "title": "Stal 3:1 z Kaliszem",
-            "text": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3:1 (19:25, 28:26, 25:18, 25:20). Pierwsze zwycięstwo Stali w 9. kolejce."
+            "title": "Stal 3:1 z Kaliszem. MVP Adamczyk",
+            "text": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3:1 (19:25, 28:26, 25:18, 25:20). MOSiR Mielec, 660 widzów. MVP: Aleksandra Adamczyk (28 pkt). Mecz trwał 1:50 (97:89). Stal przegrała pierwszego seta, w drugim obroniła się na przewagach 28:26 i potem przejęła kontrolę. Pierwsze zwycięstwo Stali we własnej hali w tym sezonie. Najskuteczniejsze: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14; Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10.",
+            "titleEn": "Stal beat Kalisz 3–1. MVP Adamczyk",
+            "titleTr": "Stal, Kalisz'i 3-1 yendi. MVP Adamczyk",
+            "textEn": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3–1 (19:25, 28:26, 25:18, 25:20). MOSiR Mielec, 660 spectators. MVP: Aleksandra Adamczyk (28 pts). The match lasted 1:50 (97–89). Stal dropped the first set, held on in the second 28–26, then took control. It was Stal’s first home win of the season. Top scorers: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14; Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10.",
+            "textTr": "ITA TOOLS Stal Mielec – NETLAND MKS Kalisz 3-1 (19:25, 28:26, 25:18, 25:20). Salon: MOSiR Mielec, 660 seyirci. MVP: Aleksandra Adamczyk (28 sayı). Maç 1:50 sürdü (97-89). Stal ilk seti kaybetti, ikinciyi 28-26 avantajlarla aldı ve kontrolü ele geçirdi. Stal'ın bu sezon evindeki ilk galibiyeti. En skorerler: Adamczyk 28, Andersson 15, Sobiczewska 15, Bączyńska 14; Vulin 21, Rodić 16, Kuligowska 10, Lewandowska 10.",
+            "homeTop": [
+              {
+                "n": "Aleksandra Adamczyk",
+                "p": 28
+              },
+              {
+                "n": "Linda Andersson",
+                "p": 15
+              },
+              {
+                "n": "Weronika Sobiczewska",
+                "p": 15
+              },
+              {
+                "n": "Anna Bączyńska",
+                "p": 14
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Jelena Vulin",
+                "p": 21
+              },
+              {
+                "n": "Isidora Rodić",
+                "p": 16
+              },
+              {
+                "n": "Zuzanna Kuligowska",
+                "p": 10
+              },
+              {
+                "n": "Anna Lewandowska",
+                "p": 10
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105042.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         },
         {
@@ -3707,9 +3868,50 @@
             "headline": "Sokół — PGE",
             "text": "Sokół & Hagric Mogilno — PGE Budowlani Łódź, 28.11.2026, godzina do potwierdzenia."
           },
+          "mvp": "Rodica Buterez",
           "recap": {
-            "title": "Budowlani 3:0 z Mogilnem",
-            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). Siódme zwycięstwo Budowlanych."
+            "title": "Budowlani 3:0 w Mogilnie. MVP Buterez",
+            "text": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0:3 (22:25, 19:25, 15:25). Mogilno Sport, 970 widzów. MVP: Rodica Buterez (15 pkt, 14/26 w ataku, 1 blok). Mecz trwał 1:10 (56:75). Siódme zwycięstwo Budowlanych. Najskuteczniejsze: Drużkowska 9, Durul 9; Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10, Lelonkiewicz 9, Planinšec 9.",
+            "titleEn": "Budowlani win 3–0 in Mogilno. MVP Buterez",
+            "titleTr": "Budowlani, Mogilno'da 3-0 kazandı. MVP Buterez",
+            "textEn": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0–3 (22:25, 19:25, 15:25). Mogilno Sport, 970 spectators. MVP: Rodica Buterez (15 pts, 14/26 in attack, 1 block). The match lasted 1:10 (56–75). Budowlani’s seventh win of the season. Top scorers: Drużkowska 9, Durul 9; Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10, Lelonkiewicz 9, Planinšec 9.",
+            "textTr": "Sokół & Hagric Mogilno – PGE Budowlani Łódź 0-3 (22:25, 19:25, 15:25). Salon: Mogilno Sport, 970 seyirci. MVP: Rodica Buterez (15 sayı, hücumda 14/26, 1 blok). Maç 1:10 sürdü (56-75). Budowlani'nin sezondaki yedinci galibiyeti. En skorerler: Drużkowska 9, Durul 9; Buterez 15, Grajber-Nowakowska 13, Zadorojnai 10, Lelonkiewicz 9, Planinšec 9.",
+            "homeTop": [
+              {
+                "n": "Karolina Drużkowska",
+                "p": 9
+              },
+              {
+                "n": "Melis Durul",
+                "p": 9
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Rodica Buterez",
+                "p": 15
+              },
+              {
+                "n": "Martyna Grajber-Nowakowska",
+                "p": 13
+              },
+              {
+                "n": "Iuna Zadorojnai",
+                "p": 10
+              },
+              {
+                "n": "Joanna Lelonkiewicz",
+                "p": 9
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105038.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         },
         {
@@ -3741,9 +3943,58 @@
             "headline": "KS — Metalkas",
             "text": "KS DevelopRes Rzeszów — Metalkas Pałac Bydgoszcz, 29.11.2026, godzina do potwierdzenia."
           },
+          "mvp": "Mika Grbavica",
           "recap": {
-            "title": "DevelopRes 3:0 z Pałacem",
-            "text": "KS DevelopRes Rzeszów – Metalkas Pałac Bydgoszcz 3:0 (25:8, 25:18, 25:13). Dziewiąte zwycięstwo z rzędu."
+            "title": "DevelopRes 3:0 z Pałacem. MVP Grbavica",
+            "text": "KS DevelopRes Rzeszów – Metalkas Pałac Bydgoszcz 3:0 (25:8, 25:18, 25:13). Hala Podpromie, 1360 widzów. MVP: Mika Grbavica (13 pkt, w tym 6 asów). Mecz trwał 1:04 (75:39). Dziewiąte zwycięstwo z rzędu lidera, bez Grabki i Mims. Najskuteczniejsze: Grbavica 13, Bukovska 11, Kotar 9, Piasecka 8, Centka-Tietianiec 8; Makarewicz 11, Pinczewska 6, Dębowska 4.",
+            "titleEn": "DevelopRes beat Pałac 3–0. MVP Grbavica",
+            "titleTr": "DevelopRes, Pałac'ı 3-0 yendi. MVP Grbavica",
+            "textEn": "KS DevelopRes Rzeszów – Metalkas Pałac Bydgoszcz 3–0 (25:8, 25:18, 25:13). Hala Podpromie, 1360 spectators. MVP: Mika Grbavica (13 pts, including 6 aces). The match lasted 1:04 (75–39). The leaders’ ninth straight win, without Grabka and Mims. Top scorers: Grbavica 13, Bukovska 11, Kotar 9, Piasecka 8, Centka-Tietianiec 8; Makarewicz 11, Pinczewska 6, Dębowska 4.",
+            "textTr": "KS DevelopRes Rzeszów – Metalkas Pałac Bydgoszcz 3-0 (25:8, 25:18, 25:13). Salon: Hala Podpromie, 1360 seyirci. MVP: Mika Grbavica (13 sayı, 6 servis ası dahil). Maç 1:04 sürdü (75-39). Liderin Grabka ve Mims olmadan dokuzuncu galibiyeti. En skorerler: Grbavica 13, Bukovska 11, Kotar 9, Piasecka 8, Centka-Tietianiec 8; Makarewicz 11, Pinczewska 6, Dębowska 4.",
+            "homeTop": [
+              {
+                "n": "Mika Grbavica",
+                "p": 13
+              },
+              {
+                "n": "Magdalena Bukovska",
+                "p": 11
+              },
+              {
+                "n": "Ulyana Kotar",
+                "p": 9
+              },
+              {
+                "n": "Julita Piasecka",
+                "p": 8
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Wiktoria Makarewicz",
+                "p": 11
+              },
+              {
+                "n": "Emilia Pinczewska",
+                "p": 6
+              },
+              {
+                "n": "Dębowska",
+                "p": 4
+              },
+              {
+                "n": "Alina Bartkowska-Kluza",
+                "p": 3
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105040.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         },
         {
@@ -3779,9 +4030,54 @@
             "headline": "MOYA — UNI",
             "text": "MOYA Radomka Radom — UNI Opole, 29.11.2026, godzina do potwierdzenia."
           },
+          "mvp": "Marta Fedyk",
           "recap": {
-            "title": "Radomka 3:1 z Opolem",
-            "text": "MOYA Radomka Radom – UNI Opole 3:1 (25:16, 19:25, 25:22, 25:21)."
+            "title": "Radomka 3:1 z Opolem. MVP Fedyk",
+            "text": "MOYA Radomka Radom – UNI Opole 3:1 (25:16, 19:25, 25:22, 25:21). ENEA RCS, 710 widzów. MVP: Marta Fedyk (16 pkt). Mecz trwał 1:47 (94:84). Radomka pewnie wygrała pierwszego seta, drugi oddała, a dwa kolejne rozstrzygnęła w końcówkach. Zespoły zamieniły się miejscami w tabeli. Najskuteczniejsze: Fedyk 16, Gierszewska 14, Garita 11, Zhylinska 9; Zaroślińska-Król 13, Filipović 12, Wieczorek 10.",
+            "titleEn": "Radomka beat Opole 3–1. MVP Fedyk",
+            "titleTr": "Radomka, Opole'yi 3-1 yendi. MVP Fedyk",
+            "textEn": "MOYA Radomka Radom – UNI Opole 3–1 (25:16, 19:25, 25:22, 25:21). ENEA RCS, 710 spectators. MVP: Marta Fedyk (16 pts). The match lasted 1:47 (94–84). Radomka took the first set comfortably, dropped the second and closed the next two in the dying stages. The sides swapped places in the table. Top scorers: Fedyk 16, Gierszewska 14, Garita 11, Zhylinska 9; Zaroślińska-Król 13, Filipović 12, Wieczorek 10.",
+            "textTr": "MOYA Radomka Radom – UNI Opole 3-1 (25:16, 19:25, 25:22, 25:21). Salon: ENEA RCS, 710 seyirci. MVP: Marta Fedyk (16 sayı). Maç 1:47 sürdü (94-84). Radomka ilk seti rahat aldı, ikinciyi verdi ve sonraki iki seti son anda çözdü. Takımlar tabloda yer değiştirdi. En skorerler: Fedyk 16, Gierszewska 14, Garita 11, Zhylinska 9; Zaroślińska-Król 13, Filipović 12, Wieczorek 10.",
+            "homeTop": [
+              {
+                "n": "Marta Fedyk",
+                "p": 16
+              },
+              {
+                "n": "Weronika Gierszewska",
+                "p": 14
+              },
+              {
+                "n": "Kornelia Garita",
+                "p": 11
+              },
+              {
+                "n": "Kateryna Zhylinska",
+                "p": 9
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Katarzyna Zaroślińska-Król",
+                "p": 13
+              },
+              {
+                "n": "Vasja Filipović",
+                "p": 12
+              },
+              {
+                "n": "Daria Wieczorek",
+                "p": 10
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105041.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         },
         {
@@ -3810,9 +4106,9 @@
           "verify": {
             "status": "confirmed",
             "pls": true,
-            "polsat": false,
+            "polsat": true,
             "by": "grok",
-            "checkedAt": "2026-11-30T20:35:00Z"
+            "checkedAt": "2026-11-30T21:16:00Z"
           }
         }
       ]
