@@ -3791,11 +3791,28 @@
           "home": "bks",
           "away": "che",
           "venue": "Bielsko-Biała",
-          "sets": null,
-          "score": null,
+          "sets": [[15, 25], [21, 25], [26, 24], [25, 21], [10, 15]],
+          "score": [2, 3],
           "preview": {
             "headline": "BKS — LOTTO",
             "text": "BKS ZGO Bielsko-Biała — LOTTO Chemik Police, 30.11.2026, godzina do potwierdzenia."
+          },
+          "mvp": "Natalia Mędrzyk",
+          "recap": {
+            "title": "Chemik 3:2 w Bielsku. MVP Mędrzyk",
+            "text": "BKS ZGO Bielsko-Biała – LOTTO Chemik Police 2:3 (15:25, 21:25, 26:24, 25:21, 10:15). HWS im. Z. Pietrzykowskiego, 1245 widzów. MVP: Natalia Mędrzyk. Mecz trwał 2:03 (97:110). Chemik pewnie wygrał dwa pierwsze sety, BKS odrobił do 2:2 po 26:24 i 25:21, ale tie-break padł łupem przyjezdnych 15:10. Chemik ma siódme zwycięstwo i 18 punktów, BKS zdobył jeden punkt.",
+            "titleEn": "Chemik beat BKS 3–2 in Bielsko. MVP Mędrzyk",
+            "titleTr": "Chemik, Bielsko'da BKS'i 3-2 yendi. MVP Mędrzyk",
+            "textEn": "BKS ZGO Bielsko-Biała – LOTTO Chemik Police 2–3 (15:25, 21:25, 26:24, 25:21, 10:15). HWS im. Z. Pietrzykowskiego, 1245 spectators. MVP: Natalia Mędrzyk. The match lasted 2:03 (97–110). Chemik took the first two sets comfortably, BKS levelled at 2–2 after 26:24 and 25:21, but Chemik won the tie-break 15–10. Chemik have a seventh win and 18 points; BKS take one point.",
+            "textTr": "BKS ZGO Bielsko-Biała – LOTTO Chemik Police 2-3 (15:25, 21:25, 26:24, 25:21, 10:15). Salon: HWS im. Z. Pietrzykowskiego, 1245 seyirci. MVP: Natalia Mędrzyk. Maç 2:03 sürdü (97-110). Chemik ilk iki seti rahat aldı, BKS 26:24 ve 25:21 ile 2-2 eşitledi, ancak tie-break'i deplasman ekibi 15-10 kazandı. Chemik'in yedinci galibiyeti ve 18 puanı var; BKS bir puan aldı.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105043.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-11-30T20:35:00Z"
           }
         }
       ]
