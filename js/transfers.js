@@ -9,6 +9,12 @@
     const lang = (typeof LANG !== "undefined" && POS[LANG]) ? LANG : "pl";
     return POS[lang][pos] || pos;
   }
+  function bioText(t){
+    const lang = (typeof LANG !== "undefined") ? LANG : "pl";
+    if(lang === "en" && t.bioEn) return t.bioEn;
+    if(lang === "tr" && t.bioTr) return t.bioTr;
+    return t.bio || "";
+  }
   function sourceLabel(){
     if(typeof t === "function") return t("sourceLabel") || "Źródło";
     return "Źródło";
@@ -20,13 +26,13 @@
       const wrap = document.getElementById("transfers-wrap");
       if(!wrap) return;
       if(!d.items || !d.items.length){ wrap.innerHTML = "<p>Brak wpisów.</p>"; return; }
-      wrap.innerHTML = d.items.map(t => `
+      wrap.innerHTML = d.items.map(item => `
         <div class="card" style="margin-bottom:12px">
-          <strong>${t.player}</strong> <span class="muted">(${posLabel(t.pos)})</span><br>
-          <span>${t.from||"?"} → <b>${t.to}</b></span>
-          ${t.date ? `<span class="muted"> · ${t.date}</span>` : ""}
-          <p style="margin:6px 0 0">${t.bio||""}</p>
-          ${t.source ? `<small class="muted">${sourceLabel()}: ${t.source}</small>` : ""}
+          <strong>${item.player}</strong> <span class="muted">(${posLabel(item.pos)})</span><br>
+          <span>${item.from||"?"} → <b>${item.to}</b></span>
+          ${item.date ? `<span class="muted"> · ${item.date}</span>` : ""}
+          <p style="margin:6px 0 0">${bioText(item)}</p>
+          ${item.source ? `<small class="muted">${sourceLabel()}: ${item.source}</small>` : ""}
         </div>`).join("");
     }catch(e){ console.error(e); }
   }
