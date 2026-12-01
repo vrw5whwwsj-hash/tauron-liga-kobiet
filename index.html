@@ -48,11 +48,11 @@
   <nav class="tabs">
     <button class="active" data-tab="sec-table" data-i18n="tabTable">Tabela</button>
     <button data-tab="sec-scorers" data-i18n="tabScorers">Rankingi indywidualne</button>
-    <button data-tab="sec-schedule">Terminarz Ligi</button>
-    <button data-tab="sec-cup">Puchar Polski</button>
+    <button data-tab="sec-schedule" data-i18n="tabSchedule">Terminarz Ligi</button>
+    <button data-tab="sec-cup" data-i18n="tabCup">Puchar Polski</button>
     <button data-tab="sec-cev" data-i18n="tabCev">LM CEV</button>
     <button data-tab="sec-news" data-i18n="tabNews">Newsy</button>
-    <button data-tab="sec-transfers">Transfery</button>
+    <button data-tab="sec-transfers" data-i18n="tabTransfers">Transfery</button>
     <button data-tab="sec-rules" data-i18n="tabRules">Regulamin</button>
     <button data-tab="sec-input" data-i18n="tabInput">Wynik</button>
   </nav>
@@ -66,16 +66,16 @@
     <div id="scorers-wrap"></div>
   </section>
   <section id="sec-schedule">
-    <div class="card"><h2>Terminarz rundy zasadniczej</h2><p class="muted">Wszystkie 22 kolejki, wyniki i krótkie relacje.</p><select id="round-select"></select></div>
+    <div class="card"><h2 data-i18n="scheduleH2">Terminarz rundy zasadniczej</h2><p class="muted" data-i18n="scheduleP">Wszystkie 22 kolejki, wyniki i krótkie relacje.</p><select id="round-select"></select></div>
     <div id="schedule-wrap"></div>
   </section>
         <section id="sec-cup">
-    <div class="card"><h2>TAURON Puchar Polski Kobiet 2027</h2>
+    <div class="card"><h2 data-i18n="cupH2">TAURON Puchar Polski Kobiet 2027</h2>
       <p>Finałowy turniej w Elblągu, 6–7 lutego 2027 (Hala MOSiR). Półfinały 6.02, finał 7.02. Trofeum bronią PGE Budowlani Łódź, które w finale 2026 pokonały BKS 3:0.</p>
       <p>Zespoły TAURON Ligi wchodzą od 1/8 finału. Rozstawione są cztery najlepsze drużyny sezonu 2025/26: PGE Budowlani Łódź, KS DevelopRes Rzeszów, UNI Opole i BKS ZGO Bielsko-Biała. W 1/8 grają też trzy zespoły z TAURON 1. Ligi (Enea KS Piła, KSG Warszawa, NOWEL LOS Nowy Dwór Mazowiecki) i jeden z II ligi (Klub Sportowy Pajęczno).</p>
       <p class="muted">Gospodarzami meczów są drużyny z niższych lig lub zespoły TAURON Ligi wyżej sklasyfikowane po sezonie 2025/26.</p>
     </div>
-    <div class="card"><h2>1/8 finału · listopad–grudzień 2026</h2>
+    <div class="card"><h2 data-i18n="cupR16H2">1/8 finału · listopad–grudzień 2026</h2>
       <p class="muted">Godziny potwierdzone według oficjalnego terminarza @TAURONLigaK (post z 11.11.2026).</p>
       <p class="muted">10.11, 18:00 · HSW Immobile Łuczniczka</p>
       <div class="match"><div class="side">020. Metalkas Pałac Bydgoszcz</div><div class="mid"><strong>3:2</strong></div><div class="side away">#VolleyWrocław</div></div>
@@ -97,7 +97,7 @@
       <p class="muted">23.12, 18:00</p>
       <div class="match"><div class="side">018. UNI Opole</div><div class="mid"><strong>– : –</strong></div><div class="side away">NETLAND MKS Kalisz</div></div>
     </div>
-    <div class="card"><h2>1/4 finału · 30 grudnia 2026</h2>
+    <div class="card"><h2 data-i18n="cupQFH2">1/4 finału · 30 grudnia 2026</h2>
       <div class="match"><div class="side">22. PGE Budowlani Łódź</div><div class="mid"><strong>– : –</strong></div><div class="side away">zw. mecz 015 (Piła/Radomka)</div></div>
       <div class="match"><div class="side">23. ŁKS Commercecon Łódź</div><div class="mid"><strong>– : –</strong></div><div class="side away">BKS ZGO Bielsko-Biała</div></div>
       <div class="match"><div class="side">24. zw. mecz 018 (Opole/Kalisz)</div><div class="mid"><strong>– : –</strong></div><div class="side away">zw. mecz 019 (Pajęczno/Chemik)</div></div>
@@ -217,8 +217,8 @@
     <div id="news"></div>
   </section>
 <section id="sec-transfers">
-    <div class="card"><h2>Transfery TAURON Liga Kobiet</h2>
-      <p class="muted">Oficjalne ruchy kadrowe. Ostatni klub przed przyjściem + krótka metryczka. Aktualizacja na bieżąco.</p>
+    <div class="card"><h2 data-i18n="transfersH2">Transfery TAURON Liga Kobiet</h2>
+      <p class="muted" data-i18n="transfersP">Oficjalne ruchy kadrowe. Ostatni klub przed przyjściem + krótka metryczka. Aktualizacja na bieżąco.</p>
       <div id="transfers-wrap"></div>
     </div>
   </section>
