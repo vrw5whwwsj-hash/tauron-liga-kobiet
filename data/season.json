@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-11-23T21:30:00Z",
-  "status": "8. kolejka zakończona. Chemik 3:2 Stal (MVP Koput). DevelopRes niepokonany.",
+  "updatedAt": "2026-12-01T19:03:05Z",
+  "status": "9. kolejka zakończona. DevelopRes niepokonany (9 wygranych). Chemik wraca do czołówki po 3:2 z BKS. Przed nami 10. kolejka (3–7 grudnia).",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -207,13 +207,13 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-11-08T20:10:37+01:00",
+    "lastChecked": "2026-12-01T19:03:05",
     "checkedBy": "grok",
     "sources": [
       "tauronligakobiet.pl",
       "polsatsport.pl",
       "siatka.org"
     ],
-    "notes": "r6m1–r6m5 potwierdzone na kartach ligi (wynik, sety, MVP) i raportach Volleystation (homeTop/awayTop). r6m6 Opole–Mogilno 9.11 20:30 Stegu Arena — nie rozegrany. Godziny 7. kolejki z kart ligi: 12.11 17:30 Radomka–Chemik, 14.11 12:00 ŁKS–Opole, 14.11 19:00 DevelopRes–Kalisz, 15.11 20:30 Wrocław–Budowlani, 16.11 17:30 Mogilno–Pałac, 16.11 20:30 Stal–BKS."
+    "notes": "9. kolejka zakończona (wyniki potwierdzone na tauronligakobiet.pl). 10. kolejka zaplanowana 3–7.12.2026, TV z kafelków/Polsat: 3.12 Pałac–Radomka PS2, pozostałe głównie PS1. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027."
   }
 }
