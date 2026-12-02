@@ -1,6 +1,6 @@
 {
   "season": "2026/27",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Faza grupowa. 2. kolejka: 1\u20133.12.2026. Transmisje Polsat Sport potwierdzone dla mecz\u00f3w polskich dru\u017cyn.",
   "sources": [
     {
@@ -959,6 +959,46 @@
         [
           25,
           22
+        ]
+      ]
+    },
+    "mulhouse-vakif": {
+      "score": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ]
+    },
+    "vasas-milano": {
+      "score": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          17,
+          25
         ]
       ]
     }
