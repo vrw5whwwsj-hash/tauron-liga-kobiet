@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "updated": "2026-12-02",
-  "note": "Faza grupowa 24.11.2026–03.02.2027. Wyniki po meczach do 2.12.2026 (stan 2.12, ok. 20:30): grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden (Novara–DevelopRes w toku); grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari.",
+  "note": "Faza grupowa 24.11.2026–03.02.2027. Wyniki po meczach do 2.12.2026 (stan 2.12, wieczór): grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden, Novara 3:2 DevelopRes; grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari.",
   "sources": [
     {
       "name": "CEV Champions League",
@@ -883,6 +883,34 @@
         [
           20,
           25
+        ]
+      ]
+    },
+    "novara-rzeszow": {
+      "score": [
+        3,
+        2
+      ],
+      "sets": [
+        [
+          25,
+          14
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          15,
+          13
         ]
       ]
     },
