@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
-  "updated": "2026-12-02",
-  "note": "Faza grupowa 24.11.2026–03.02.2027. Wyniki po meczach do 2.12.2026 (stan 2.12, wieczór): grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden, Novara 3:2 DevelopRes; grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari.",
+  "updated": "2026-12-03",
+  "note": "Faza grupowa 24.11.2026–03.02.2027. Wyniki po meczach do 3.12.2026 (stan 3.12, wieczór): grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden, Novara 3:2 DevelopRes; grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas, Fenerbahçe 3:0 Levallois; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan, Scandicci 3:0 Tent; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari, Galatasaray 3:1 Suhl, Budowlani 3:0 Voluntari.",
   "sources": [
     {
       "name": "CEV Champions League",
@@ -974,6 +974,26 @@
         ]
       ]
     },
+    "levallois-fener": {
+      "score": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          13,
+          25
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          20,
+          25
+        ]
+      ]
+    },
     "eczaci-tent": {
       "score": [
         3,
@@ -1038,6 +1058,26 @@
         ]
       ]
     },
+    "tent-scandicci": {
+      "score": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          18,
+          25
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          15,
+          25
+        ]
+      ]
+    },
     "budowlani-gala": {
       "score": [
         1,
@@ -1087,6 +1127,50 @@
         [
           15,
           12
+        ]
+      ]
+    },
+    "voluntari-budowlani": {
+      "score": [
+        0,
+        3
+      ],
+      "sets": [
+        [
+          22,
+          25
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          12,
+          25
+        ]
+      ]
+    },
+    "gala-suhl": {
+      "score": [
+        3,
+        1
+      ],
+      "sets": [
+        [
+          25,
+          20
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          25,
+          15
         ]
       ]
     }
