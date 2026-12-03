@@ -1,1 +1,38 @@
-$(cat /tmp/news.json)
+{
+  "updated": "2026-12-03",
+  "items": [
+    {
+      "d": "2026-12-03",
+      "t": "Hit kolejki w Łodzi i walka o punkty w środku tabeli. Zapraszamy na 10. kolejkę TAURON Ligi Kobiet",
+      "te": "Hit of the round in Łódź and fight for points in mid-table. Welcome to the 10th round of TAURON Liga Kobiet",
+      "tt": "Łódź'da haftanın hiti ve orta sıralarda puan mücadelesi. TAURON Liga Kobiet 10. haftasına hoş geldiniz",
+      "b": "Dopiero co zakończyła się 9. kolejka TAURON Ligi Kobiet, a już rozpoczynamy kolejną z wielkimi emocjami i walką o każdy punkt. Hit kolejki to PGE Budowlani Łódź – LOTTO Chemik Police. Terminy: 3.12 Pałac–Radomka 20:30 (PS2), 5.12 Sokół–ŁKS 12:00 i Opole–Stal 18:00 (PS1), 6.12 Wrocław–DevelopRes 18:00 (PS1), 7.12 Budowlani–Chemik 17:30 i Kalisz–BKS 20:30 (PS1).",
+      "be": "The 9th round of TAURON Liga Kobiet has just finished and we start the next one with big emotions and a fight for every point. The hit of the round is PGE Budowlani Łódź – LOTTO Chemik Police. Schedule: 3.12 Pałac–Radomka 20:30 (PS2), 5.12 Sokół–ŁKS 12:00 and Opole–Stal 18:00 (PS1), 6.12 Wrocław–DevelopRes 18:00 (PS1), 7.12 Budowlani–Chemik 17:30 and Kalisz–BKS 20:30 (PS1).",
+      "bt": "TAURON Liga Kobiet'in 9. haftası bitti ve büyük duygular ve her puan için mücadeleyle bir sonraki haftaya başlıyoruz. Haftanın hiti PGE Budowlani Łódź – LOTTO Chemik Police. Program: 3.12 Pałac–Radomka 20:30 (PS2), 5.12 Sokół–ŁKS 12:00 ve Opole–Stal 18:00 (PS1), 6.12 Wrocław–DevelopRes 18:00 (PS1), 7.12 Budowlani–Chemik 17:30 ve Kalisz–BKS 20:30 (PS1).",
+      "u": "https://www.tauronligakobiet.pl/news,hit-kolejki-w-lodzi-i-walka-o-wazne-punkty-w-srodku-tabeli-zapraszamy-na-10-kolejke-tauron-ligi-kobiet.html",
+      "un": "TAURON Liga Kobiet"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Iga Wasilewska znów podbiła TAURON Ligę Kobiet i… wróciła do USA. „Teraz muszę już oglądać mecze BKS” [WYWIAD]",
+      "te": "Iga Wasilewska conquered TAURON Liga Kobiet again and... returned to the USA. “Now I have to watch BKS matches” [INTERVIEW]",
+      "tt": "Iga Wasilewska yine TAURON Liga Kobiet'i fethetti ve... ABD'ye döndü. “Artık BKS maçlarını izlemeliyim” [RÖPORTAJ]",
+      "b": "Iga Wasilewska zamknęła krótki, ale intensywny rozdział w BKS ZGO Bielsko-Biała i wróciła za ocean, by zasilić szeregi Atlanta Vibes. W rozmowie opowiada o kulisach powrotu do TAURON Ligi Kobiet, emocjonalnym pożegnaniu z zespołem oraz przygotowaniach do startu w amerykańskiej Major League Volleyball.",
+      "be": "Iga Wasilewska closed a short but intense chapter at BKS ZGO Bielsko-Biała and returned overseas to join Atlanta Vibes. In the interview she talks about the behind-the-scenes of her return to TAURON Liga Kobiet, the emotional farewell with the team and preparations for the start in American Major League Volleyball.",
+      "bt": "Iga Wasilewska, BKS ZGO Bielsko-Biała'daki kısa ama yoğun bölümü kapattı ve Atlanta Vibes'a katılmak için okyanusun ötesine döndü. Röportajda TAURON Liga Kobiet'e dönüşünün kulislerini, takımla duygusal vedayı ve Amerikan Major League Volleyball'a başlangıç hazırlıklarını anlatıyor.",
+      "u": "https://www.tauronligakobiet.pl/news,iga-wasilewska-znow-podbila-tauron-lige-kobiet-i-wrocila-do-usa-teraz-musze-juz-ogladac-mecze-bks-wywiad.html",
+      "un": "TAURON Liga Kobiet"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Drużyna 9. kolejki TAURON Ligi Kobiet. Lider szybki jak błyskawica",
+      "te": "Team of the 9th round of TAURON Liga Kobiet. Leader as fast as lightning",
+      "tt": "TAURON Liga Kobiet 9. haftanın takımı. Lider şimşek hızında",
+      "b": "W 9. kolejce na razie rozegrano pięć spotkań. Najkrótszy mecz sezonu: DevelopRes rozbił Pałac Bydgoszcz 3:0 w 64 minuty. Mika Grbavica z sześcioma asami. Z Radomki: Kornelia Garita, Marta Fedyk, Weronika Gierszewska. Chemik: Natalia Mędrzyk. Budowlani: Rodica Buterez, Joanna Lelonkiewicz, Katarzyna Wenerska. Stal: Aleksandra Adamczyk (29 pkt), Linda Andersson.",
+      "be": "Five matches of round 9 have been played so far. The shortest match of the season: DevelopRes crushed Pałac Bydgoszcz 3:0 in 64 minutes. Mika Grbavica with six aces. From Radomka: Kornelia Garita, Marta Fedyk, Weronika Gierszewska. Chemik: Natalia Mędrzyk. Budowlani: Rodica Buterez, Joanna Lelonkiewicz, Katarzyna Wenerska. Stal: Aleksandra Adamczyk (29 pts), Linda Andersson.",
+      "bt": "9. haftanın beş maçı oynandı. Sezonun en kısa maçı: DevelopRes Pałac Bydgoszcz'i 64 dakikada 3:0 ezdi. Mika Grbavica altı as. Radomka'dan: Kornelia Garita, Marta Fedyk, Weronika Gierszewska. Chemik: Natalia Mędrzyk. Budowlani: Rodica Buterez, Joanna Lelonkiewicz, Katarzyna Wenerska. Stal: Aleksandra Adamczyk (29 sayı), Linda Andersson.",
+      "u": "https://www.tauronligakobiet.pl/news,druzyna-9-kolejki-tauron-ligi-kobiet-lider-szybki-jak-blyskawica.html",
+      "un": "TAURON Liga Kobiet"
+    }
+  ]
+}
