@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "d": "2026-12-02",
+      "t": "Liga Mistrzyń. Minimalna przegrana walecznego DevelopResu w Novarze",
+      "te": "Champions League. Narrow loss for fighting DevelopRes in Novara",
+      "tt": "Şampiyonlar Ligi. DevelopRes Novara'da savaşçı bir şekilde minimal kaybetti",
+      "b": "Siatkarki KS DevelopResu Rzeszów fatalnie rozpoczęły mecz z Igor Gorgonzola Novara, ale później mocno postraszyły faworytki, zmuszając je do największego wysiłku. Przegrały 2:3.",
+      "be": "DevelopRes Rzeszów started the match against Igor Gorgonzola Novara poorly, but then pushed the favourites hard. They lost 2:3.",
+      "bt": "DevelopRes Rzeszów, Igor Gorgonzola Novara maçına kötü başladı ama favorileri zorladı. 2:3 kaybetti.",
+      "u": "https://www.tauronligakobiet.pl/news,liga-mistrzyn-minimalna-przegrana-walecznego-developresu-w-novarze.html",
+      "un": "TAURON Liga Kobiet"
+    },
+    {
+      "d": "2026-12-02",
+      "t": "LOTTO Chemik Police w ćwierćfinale TAURON Pucharu Polski. Łatwo nie miał",
+      "te": "LOTTO Chemik Police in the TAURON Polish Cup quarter-finals. It was not easy",
+      "tt": "LOTTO Chemik Police TAURON Polonya Kupası çeyrek finalinde. Kolay olmadı",
+      "b": "Drugoligowy KS Pajęczno przegrał z LOTTO Chemikiem Police 0:3 w 1/8 TAURON Pucharu Polski. Dwa sety Chemik wygrał na przewagi. MVP: Oliwia Sieradzka.",
+      "be": "Second-division KS Pajęczno lost 0:3 to LOTTO Chemik Police in the round of 16 of the TAURON Polish Cup. Chemik won two sets on extra points. MVP: Oliwia Sieradzka.",
+      "bt": "İkinci ligden KS Pajęczno, TAURON Polonya Kupası 1/8'inde LOTTO Chemik'e 0:3 kaybetti. İki seti uzatmada aldı. MVP: Oliwia Sieradzka.",
+      "u": "https://www.tauronligakobiet.pl/news,lotto-chemik-police-w-cwiercfinale-tauron-pucharu-polski-latwo-nie-mial.html",
+      "un": "TAURON Liga Kobiet"
+    },
+    {
+      "d": "2026-12-02",
+      "t": "Awans i dramat ŁKS-u Commercecon Łódź w Pucharze Challenge",
+      "te": "Promotion and drama for ŁKS Commercecon Łódź in the Challenge Cup",
+      "tt": "Challenge Kupası'nda ŁKS Commercecon Łódź için yükseliş ve dram",
+      "b": "ŁKS Commercecon Łódź awansował do 1/8 finału Pucharu Challenge po wygranej 3:0 z DH Volley Baku, ale prawdopodobnie stracił na dłużej Suvi Kokkonen.",
+      "be": "ŁKS Commercecon Łódź advanced to the Challenge Cup round of 16 after a 3:0 win over DH Volley Baku, but likely lost Suvi Kokkonen for a longer period.",
+      "bt": "ŁKS Commercecon Łódź, DH Volley Baku'yu 3:0 yenerek Challenge Kupası 1/8 finaline yükseldi ama Suvi Kokkonen'i uzun süre kaybetti.",
+      "u": "https://www.tauronligakobiet.pl/news,awans-i-dramat-lks-u-commercecon-lodz-w-pucharze-challenge.html",
+      "un": "TAURON Liga Kobiet"
+    },
+    {
+      "d": "2026-12-02",
+      "t": "Wymarzony początek UNI Opole w Lidze Mistrzyń",
+      "te": "Dream start for UNI Opole in the Champions League",
+      "tt": "UNI Opole için Şampiyonlar Ligi'nde rüya başlangıç",
+      "b": "UNI Opole wysoko pokonało Asterix Avo Beveren 3:0 w drugiej kolejce Ligi Mistrzyń. Debiutantka Daria Wieczorek spisała się doskonale na zagrywce.",
+      "be": "UNI Opole beat Asterix Avo Beveren 3:0 in the second Champions League round. Debutant Daria Wieczorek performed excellently on serve.",
+      "bt": "UNI Opole, Şampiyonlar Ligi ikinci haftasında Asterix Avo Beveren'i 3:0 yendi. Debütan Daria Wieczorek serviste harika oynadı.",
+      "u": "https://www.tauronligakobiet.pl/news,wymarzony-poczatek-uni-opole-w-lidze-mistrzyn.html",
+      "un": "TAURON Liga Kobiet"
+    },
     {
       "d": "2026-12-02",
       "t": "Siatkarskie święto w Pajęcznie. Przyjeżdża najlepsza polska drużyna XXI wieku",
