@@ -1,4 +1,4 @@
-const CACHE = "tlk-2026-27-v150";
+const CACHE = "tlk-2026-27-v151";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
