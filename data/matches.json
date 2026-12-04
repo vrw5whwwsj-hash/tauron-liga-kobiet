@@ -1,1 +1,72 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "season": "2026/2027",
+  "updated": "2026-12-04T13:13:00+01:00",
+  "rounds": [
+    {
+      "round": 10,
+      "dates": "2026-12-03 – 2026-12-07",
+      "matches": [
+        {
+          "id": "r10m1",
+          "date": "2026-12-03",
+          "time": "20:30",
+          "home": "Metalkas Pałac Bydgoszcz",
+          "away": "MOYA Radomka Radom",
+          "score": [0, 3],
+          "sets": [[22, 25], [22, 25], [23, 25]],
+          "preview": "Derby kujawsko-pomorskie, Pałac po dwóch porażkach 0:3."
+        },
+        {
+          "id": "r10m2",
+          "date": "2026-12-05",
+          "time": "12:00",
+          "home": "Sokół & Hagric Mogilno",
+          "away": "ŁKS Commercecon Łódź",
+          "score": null,
+          "sets": null,
+          "preview": "Mogilno walczy o kolejne punkty."
+        },
+        {
+          "id": "r10m3",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "home": "UNI Opole",
+          "away": "ITA TOOLS STAL Mielec",
+          "score": null,
+          "sets": null,
+          "preview": "Środek tabeli."
+        },
+        {
+          "id": "r10m4",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "home": "#VolleyWrocław",
+          "away": "KS DevelopRes Rzeszów",
+          "score": null,
+          "sets": null,
+          "preview": "Lider na wyjeździe."
+        },
+        {
+          "id": "r10m5",
+          "date": "2026-12-07",
+          "time": "17:30",
+          "home": "PGE Budowlani Łódź",
+          "away": "LOTTO Chemik Police",
+          "score": null,
+          "sets": null,
+          "preview": "Hit kolejki, walka o czołówkę."
+        },
+        {
+          "id": "r10m6",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "home": "NETLAND MKS Kalisz",
+          "away": "BKS ZGO Bielsko-Biała",
+          "score": null,
+          "sets": null,
+          "preview": "Walka o punkty."
+        }
+      ]
+    }
+  ]
+}
