@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-03T20:00:00Z",
-  "status": "9. kolejka zakończona. DevelopRes niepokonany (9 wygranych). Chemik wraca do czołówki po 3:2 z BKS. Rozpoczyna się 10. kolejka (3–7 grudnia): dziś Pałac–Radomka (PS2), hit Budowlani–Chemik w poniedziałek.",
+  "updatedAt": "2026-12-04T20:00:00Z",
+  "status": "10. kolejka w toku. Pałac Bydgoszcz 0:3 Radomka (MVP Dudek). DevelopRes nadal niepokonany. Najbliższe: 5.12 Sokół–ŁKS 12:00 i Opole–Stal 18:00 (PS1), 6.12 Wrocław–DevelopRes 18:00 (PS1), 7.12 hit Budowlani–Chemik 17:30 i Kalisz–BKS 20:30 (PS1).",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -207,7 +207,7 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-03T20:00:00",
+    "lastChecked": "2026-12-04T20:00:00",
     "checkedBy": "grok",
     "sources": [
       "tauronligakobiet.pl",
@@ -215,6 +215,6 @@
       "siatka.org",
       "volleybox"
     ],
-    "notes": "10. kolejka w toku (start 3.12). Terminy i TV potwierdzone z kafelków ligi i Polsat: Pałac–Radomka PS2, pozostałe głównie PS1. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027. Brak nowych wyników."
+    "notes": "10. kolejka w toku. Wynik 3.12 Pałac 0:3 Radomka potwierdzony (kafelki ligi + news). Terminy i TV: Sokół–ŁKS 12:00 PS1/Extra2, pozostałe głównie PS1 + Box Go. Brak fikcyjnych wyników. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027."
   }
 }
