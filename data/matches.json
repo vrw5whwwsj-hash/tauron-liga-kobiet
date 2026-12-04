@@ -12,8 +12,24 @@
           "time": "20:30",
           "home": "Metalkas Pałac Bydgoszcz",
           "away": "MOYA Radomka Radom",
-          "score": [0, 3],
-          "sets": [[22, 25], [22, 25], [23, 25]],
+          "score": [
+            0,
+            3
+          ],
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              22,
+              25
+            ],
+            [
+              23,
+              25
+            ]
+          ],
           "preview": "Derby kujawsko-pomorskie, Pałac po dwóch porażkach 0:3.",
           "recap": {
             "title": {
@@ -26,8 +42,23 @@
               "en": "Metalkas Pałac Bydgoszcz lost at home to MOYA Radomka Radom 0:3 (22:25, 22:25, 23:25). Third straight set-less defeat for the hosts. 310 spectators at Łuczniczka. Radomka more clinical in the endings despite Pałac fighting back several times. MVP Aleksandra Dudek (17 pts, 15 attacks at 56%, 1 ace, 1 block). Coaches: Bartłomiej Łyczakowski and Piotr Filipowicz.",
               "tr": "Metalkas Pałac Bydgoszcz evinde MOYA Radomka Radom'a 0:3 (22:25, 22:25, 23:25) yenildi. Ev sahibi için üçüncü üst üste setsiz mağlubiyet. Łuczniczka'da 310 seyirci. Radomka bitişlerde daha etkiliydi. MVP Aleksandra Dudek (17 sayı, %56 ile 15 hücum, 1 as, 1 blok). Antrenörler: Bartłomiej Łyczakowski ve Piotr Filipowicz."
             },
-            "homeTop": ["Wiktoria Makarewicz 15 pkt (14 atak, 1 as)", "Julia Hewelt 9 pkt (6 atak, 2 as, 1 blok)", "Marta Pol 9 pkt (8 atak, 1 as)"],
-            "awayTop": ["Aleksandra Dudek 17 pkt (15 atak, 1 as, 1 blok)", "Kateryna Zhylinska 14 pkt (12 atak, 1 as, 1 blok)", "Weronika Gierszewska 10 pkt (8 atak, 2 as)"]
+            "homeTop": [
+              "Wiktoria Makarewicz 15 pkt (14 atak, 1 as)",
+              "Julia Hewelt 9 pkt (6 atak, 2 as, 1 blok)",
+              "Marta Pol 9 pkt (8 atak, 1 as)"
+            ],
+            "awayTop": [
+              "Aleksandra Dudek 17 pkt (15 atak, 1 as, 1 blok)",
+              "Kateryna Zhylinska 14 pkt (12 atak, 1 as, 1 blok)",
+              "Weronika Gierszewska 10 pkt (8 atak, 2 as)"
+            ]
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-04T18:00:00Z"
           }
         },
         {
