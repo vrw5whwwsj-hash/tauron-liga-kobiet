@@ -4279,12 +4279,34 @@
             "text": "Sokół & Hagric Mogilno — ŁKS Commercecon Łódź, 05.12.2026, godz. 12:00."
           },
           "tv": "Polsat Sport 1",
+          "mvp": "Elles Dambrink",
+          "recap": {
+            "title": "ŁKS 3:0 w Mogilnie. MVP Dambrink",
+            "text": "Sokół & Hagric Mogilno – ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25). ŁKS kontrolował mecz od początku i odniósł jedenaste zwycięstwo z rzędu w sezonie. MVP: Elles Dambrink. Najskuteczniejsze: Drużkowska 20 (Sokół); Dambrink 15 (ŁKS).",
+            "titleEn": "ŁKS win 3–0 in Mogilno. MVP Dambrink",
+            "titleTr": "ŁKS, Mogilno’da 3-0 kazandı. MVP Dambrink",
+            "textEn": "Sokół & Hagric Mogilno – ŁKS Commercecon Łódź 0–3 (18:25, 21:25, 17:25). ŁKS controlled the match from the start and recorded their eleventh consecutive win of the season. MVP: Elles Dambrink. Top scorers: Drużkowska 20 (Sokół); Dambrink 15 (ŁKS).",
+            "textTr": "Sokół & Hagric Mogilno – ŁKS Commercecon Łódź 0-3 (18:25, 21:25, 17:25). ŁKS maçı başından itibaren kontrol etti ve sezonun on birinci üst üste galibiyetini aldı. MVP: Elles Dambrink. En skorerler: Drużkowska 20 (Sokół); Dambrink 15 (ŁKS).",
+            "homeTop": [
+              {
+                "n": "Karolina Drużkowska",
+                "p": 20
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Elles Dambrink",
+                "p": 15
+              }
+            ],
+            "source": "https://www.volleyballworld.com/volleyball/competitions/tauronliga-kobiet/matches/29601"
+          },
           "verify": {
             "status": "confirmed",
-            "pls": true,
+            "pls": false,
             "polsat": true,
             "by": "grok",
-            "checkedAt": "2026-12-05T13:29:29Z"
+            "checkedAt": "2026-12-05T14:30:00Z"
           }
         },
         {
