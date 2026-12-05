@@ -40,6 +40,13 @@
               {"n": "Kateryna Zhylinska", "p": 14},
               {"n": "Weronika Gierszewska", "p": 10}
             ]
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-05T20:02:17Z"
           }
         },
         {
@@ -78,6 +85,13 @@
               {"n": "Oleksandra Milenko", "p": 11},
               {"n": "Sonia Stefanik", "p": 8}
             ]
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-05T20:02:17Z"
           }
         },
         {
