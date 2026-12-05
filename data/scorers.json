@@ -65,6 +65,15 @@
         },
         {
           "rank": "2",
+          "name": "Karolina Drużkowska",
+          "team": "Sokół & Hagric Mogilno",
+          "matches": 10,
+          "sets": 36,
+          "pts": 164,
+          "perSet": "4,56"
+        },
+        {
+          "rank": "3",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 9,
@@ -73,31 +82,22 @@
           "perSet": "4,56"
         },
         {
-          "rank": "3",
-          "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
+          "rank": "4",
+          "name": "Elles Dambrink",
+          "team": "ŁKS Commercecon Łódź",
           "matches": 9,
-          "sets": 33,
-          "pts": 144,
-          "perSet": "4,36"
+          "sets": 35,
+          "pts": 148,
+          "perSet": "4,23"
         },
         {
-          "rank": "4",
+          "rank": "5",
           "name": "Oliwia Sieradzka",
           "team": "LOTTO Chemik Police",
           "matches": 8,
           "sets": 33,
           "pts": 142,
           "perSet": "4,30"
-        },
-        {
-          "rank": "5",
-          "name": "Natalia Mędrzyk",
-          "team": "LOTTO Chemik Police",
-          "matches": 8,
-          "sets": 33,
-          "pts": 138,
-          "perSet": "4,18"
         }
       ]
     },
@@ -119,6 +119,26 @@
         },
         {
           "rank": "2",
+          "name": "Karolina Drużkowska",
+          "team": "Sokół & Hagric Mogilno",
+          "matches": 10,
+          "sets": 36,
+          "att": 372,
+          "attack": 140,
+          "eff": "23,12%"
+        },
+        {
+          "rank": "3",
+          "name": "Elles Dambrink",
+          "team": "ŁKS Commercecon Łódź",
+          "matches": 9,
+          "sets": 35,
+          "att": 328,
+          "attack": 134,
+          "eff": "28,66%"
+        },
+        {
+          "rank": "4",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 9,
@@ -128,7 +148,7 @@
           "eff": "27,27%"
         },
         {
-          "rank": "3",
+          "rank": "5",
           "name": "Oliwia Sieradzka",
           "team": "LOTTO Chemik Police",
           "matches": 8,
@@ -136,26 +156,6 @@
           "att": 275,
           "attack": 126,
           "eff": "31,64%"
-        },
-        {
-          "rank": "4",
-          "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
-          "matches": 9,
-          "sets": 33,
-          "att": 336,
-          "attack": 123,
-          "eff": "21,43%"
-        },
-        {
-          "rank": "5",
-          "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 8,
-          "sets": 32,
-          "att": 294,
-          "attack": 121,
-          "eff": "28,57%"
         }
       ]
     },
@@ -249,10 +249,10 @@
           "rank": "4",
           "name": "Sandra Świętoń",
           "team": "",
-          "matches": 9,
-          "sets": 32,
+          "matches": 10,
+          "sets": 35,
           "ace": 12,
-          "perSet": "0,38"
+          "perSet": "0,34"
         },
         {
           "rank": "4",
@@ -283,6 +283,16 @@
         },
         {
           "rank": "2",
+          "name": "Anna Pawłowska",
+          "team": "ŁKS Commercecon Łódź",
+          "matches": 9,
+          "sets": 35,
+          "n": "77",
+          "posPct": "59,74%",
+          "perf": "33,77%"
+        },
+        {
+          "rank": "3",
           "name": "Justyna Łysiak",
           "team": "",
           "matches": 9,
@@ -290,16 +300,6 @@
           "n": "100",
           "posPct": "59,00%",
           "perf": "45,00%"
-        },
-        {
-          "rank": "3",
-          "name": "Anna Pawłowska",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 8,
-          "sets": 32,
-          "n": "68",
-          "posPct": "58,82%",
-          "perf": "30,88%"
         },
         {
           "rank": "4",
@@ -315,11 +315,11 @@
           "rank": "5",
           "name": "Pola Nowakowska",
           "team": "ŁKS Commercecon Łódź",
-          "matches": 7,
-          "sets": 14,
-          "n": "73",
-          "posPct": "54,79%",
-          "perf": "32,88%"
+          "matches": 8,
+          "sets": 16,
+          "n": "85",
+          "posPct": "52,94%",
+          "perf": "31,76%"
         }
       ]
     },
@@ -369,10 +369,10 @@
           "rank": "5",
           "name": "Anna Pawłowska",
           "team": "ŁKS Commercecon Łódź",
-          "matches": 8,
-          "sets": 32,
-          "digs": 120,
-          "perSet": "3,75"
+          "matches": 9,
+          "sets": 35,
+          "digs": 131,
+          "perSet": "3,74"
         }
       ]
     }
