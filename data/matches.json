@@ -3,7 +3,7 @@
     {
       "round": 10,
       "label": "10. kolejka",
-      "window": "3–5 grudnia 2026",
+      "window": "3–7 grudnia 2026",
       "matches": [
         {
           "id": "r10-pal-rad",
@@ -14,6 +14,7 @@
           "venue": "HSW Immobile Łuczniczka, Bydgoszcz",
           "score": [0, 3],
           "sets": [[22, 25], [22, 25], [23, 25]],
+          "tv": "Polsat Sport 2",
           "preview": {
             "headline": "Pałac — Radomka",
             "headlineEn": "Pałac — Radomka",
@@ -50,6 +51,7 @@
           "venue": "Mogilno Sport, Mogilno",
           "score": [0, 3],
           "sets": [[18, 25], [21, 25], [17, 25]],
+          "tv": "Polsat Sport 1",
           "preview": {
             "headline": "Sokół — ŁKS",
             "headlineEn": "Sokół — ŁKS",
@@ -63,7 +65,7 @@
             "title": "Pewne zwycięstwo ŁKS-u w Mogilnie",
             "titleEn": "Convincing ŁKS win in Mogilno",
             "titleTr": "Mogilno'da ŁKS'nin net zaferi",
-            "text": "Sokół & Hagric Mogilno uległ ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25) w hali Mogilno Sport przy 680 widzach. MVP została Elles Dambrink, która zdobyła 15 punktów (13 atakiem, 2 blokiem). Łodzianki grały pewnie od początku, w trzecim secie odskoczyły seriią punktów. Trenerzy: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
+            "text": "Sokół & Hagric Mogilno uległ ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25) w hali Mogilno Sport przy 680 widzach. MVP została Elles Dambrink, która zdobyła 15 punktów (13 atakiem, 2 blokiem). Łodzianki grały pewnie od początku, w trzecim secie odskoczyły serią punktów. Trenerzy: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
             "textEn": "Sokół & Hagric Mogilno lost to ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25) at Mogilno Sport in front of 680 spectators. MVP Elles Dambrink scored 15 points (13 attacks, 2 blocks). The visitors dominated from the start and pulled away with a run in the third set. Coaches: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
             "textTr": "Sokół & Hagric Mogilno, Mogilno Sport'ta 680 seyirci önünde ŁKS Commercecon Łódź'a 0:3 (18:25, 21:25, 17:25) yenildi. MVP Elles Dambrink 15 sayı yaptı (13 hücum, 2 blok). Misafirler başından itibaren üstündü ve üçüncü sette seri ile uzaklaştı. Antrenörler: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
             "homeTop": [
@@ -76,6 +78,78 @@
               {"n": "Oleksandra Milenko", "p": 11},
               {"n": "Sonia Stefanik", "p": 8}
             ]
+          }
+        },
+        {
+          "id": "r10-opo-mie",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "home": "opo",
+          "away": "mie",
+          "venue": "Stegu Arena, Opole",
+          "tv": "Polsat Sport 1",
+          "preview": {
+            "headline": "UNI Opole — Stal Mielec",
+            "headlineEn": "UNI Opole — Stal Mielec",
+            "headlineTr": "UNI Opole — Stal Mielec",
+            "text": "5.12, 18:00. Mecz w toku lub zapowiedź 10. kolejki. Transmisja Polsat Sport 1.",
+            "textEn": "5 Dec, 18:00. Match in progress or round 10 preview. Broadcast on Polsat Sport 1.",
+            "textTr": "5 Ara, 18:00. Maç devam ediyor veya 10. hafta önizlemesi. Polsat Sport 1'de yayın.",
+            "prediction": "—"
+          }
+        },
+        {
+          "id": "r10-wro-res",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "home": "wro",
+          "away": "res",
+          "venue": "Wrocław",
+          "tv": "Polsat Sport 1",
+          "preview": {
+            "headline": "#VolleyWrocław — DevelopRes",
+            "headlineEn": "#VolleyWrocław — DevelopRes",
+            "headlineTr": "#VolleyWrocław — DevelopRes",
+            "text": "6.12, 18:00. Zapowiedź meczu 10. kolejki.",
+            "textEn": "6 Dec, 18:00. Round 10 match preview.",
+            "textTr": "6 Ara, 18:00. 10. hafta maç önizlemesi.",
+            "prediction": "—"
+          }
+        },
+        {
+          "id": "r10-bud-chem",
+          "date": "2026-12-07",
+          "time": "17:30",
+          "home": "bud",
+          "away": "chem",
+          "venue": "Łódź",
+          "tv": "Polsat Sport 1",
+          "preview": {
+            "headline": "Budowlani — Chemik",
+            "headlineEn": "Budowlani — Chemik",
+            "headlineTr": "Budowlani — Chemik",
+            "text": "7.12, 17:30. Hit kolejki 10. Zapowiedź.",
+            "textEn": "7 Dec, 17:30. Round 10 highlight. Preview.",
+            "textTr": "7 Ara, 17:30. 10. hafta hiti. Önizleme.",
+            "prediction": "—"
+          }
+        },
+        {
+          "id": "r10-kal-bks",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "home": "kal",
+          "away": "bks",
+          "venue": "Kalisz",
+          "tv": "Polsat Sport 1",
+          "preview": {
+            "headline": "Kalisz — BKS",
+            "headlineEn": "Kalisz — BKS",
+            "headlineTr": "Kalisz — BKS",
+            "text": "7.12, 20:30. Zapowiedź meczu 10. kolejki.",
+            "textEn": "7 Dec, 20:30. Round 10 match preview.",
+            "textTr": "7 Ara, 20:30. 10. hafta maç önizlemesi.",
+            "prediction": "—"
           }
         }
       ]
