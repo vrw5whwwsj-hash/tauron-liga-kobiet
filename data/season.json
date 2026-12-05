@@ -1,1 +1,13 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-05",
+  "absences": [
+    {
+      "player": "Suvi Kokkonen",
+      "team": "ŁKS Commercecon Łódź",
+      "injury": "Zerwane więzadło krzyżowe przednie (ACL)",
+      "from": "2026-12-03",
+      "source": "https://www.tauronligakobiet.pl/news,powazna-kontuzja-suvi-kokkonen-zerwane-wiezadlo-krzyzowe-przednie.html",
+      "note": "Kontuzja podczas meczu CEV Challenge Cup z DH Volley Baku. Długa rehabilitacja."
+    }
+  ]
+}

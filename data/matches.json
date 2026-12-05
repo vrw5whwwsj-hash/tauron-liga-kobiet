@@ -4256,13 +4256,36 @@
           "home": "mog",
           "away": "lks",
           "venue": "Mogilno",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              18,
+              25
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              17,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "Sokół — ŁKS",
             "text": "Sokół & Hagric Mogilno — ŁKS Commercecon Łódź, 05.12.2026, godz. 12:00."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-05T13:29:29Z"
+          }
         },
         {
           "id": "r10m3",
