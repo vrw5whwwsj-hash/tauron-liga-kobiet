@@ -1,6 +1,28 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "player": "Ailama Cesé Montalvo",
+      "pos": "przyjmująca",
+      "from": "LOVB Atlanta",
+      "to": "UNI Opole",
+      "date": "2026-12-04",
+      "bio": "26-letnia kubańska przyjmująca (190 cm), reprezentantka Kuby. Poprzednio LOVB Atlanta; wcześniej grała we Włoszech (Volley Bergamo, Il Bisonte Firenze), w Rumunii i Rosji. Wzmocni UNI Opole po problemach zdrowotnych Andriany Pavlyk.",
+      "bioEn": "26-year-old Cuban outside hitter (190 cm), Cuban national team player. Previously with LOVB Atlanta; earlier played in Italy (Volley Bergamo, Il Bisonte Firenze), Romania and Russia. Joins UNI Opole after Andriana Pavlyk's health issues.",
+      "bioTr": "26 yaşında, 190 cm boyunda Kübalı smaçör, Küba milli takımı oyuncusu. Daha önce LOVB Atlanta'da oynadı; öncesinde İtalya (Volley Bergamo, Il Bisonte Firenze), Romanya ve Rusya'da forma giydi. Andriana Pavlyk'ın sağlık sorunları nedeniyle UNI Opole'ye katıldı.",
+      "source": "https://opolska360.pl/ailama-cese-montalvo-z-kuby-to-nowa-siatkarka-w-uni-opole"
+    },
+    {
+      "player": "Anastazja Hryshchuk",
+      "pos": "atakująca",
+      "from": "ŁKS Commercecon Łódź",
+      "to": "#VolleyWrocław",
+      "date": null,
+      "bio": "Młoda atakująca, dotąd w ŁKS Commercecon Łódź: mistrzyni Polski 2022/23, wicemistrzyni Polski 2024/25, 606 punktów w 89 meczach TAURON Ligi. Występowała w Lidze Mistrzyń i Pucharze CEV.",
+      "bioEn": "Young opposite hitter, previously with ŁKS Commercecon Łódź: Polish champion 2022/23, runner-up 2024/25, 606 points in 89 TAURON Liga matches. Has played in the Champions League and CEV Cup.",
+      "bioTr": "Genç pasör çaprazı, daha önce ŁKS Commercecon Łódź'de oynadı: 2022/23 Polonya şampiyonu, 2024/25 ikincisi, TAURON Liga'da 89 maçta 606 sayı. Şampiyonlar Ligi ve CEV Kupası'nda forma giydi.",
+      "source": "https://volleywroclaw.pl/anastazja-hryshchuk-w-volleywroclaw-w-sezonie-2026-2027/"
+    },
     {
       "player": "Iga Wasilewska",
       "pos": "środkowa",
