@@ -101,6 +101,8 @@
           "home": "opo",
           "away": "mie",
           "venue": "Stegu Arena, Opole",
+          "score": [3, 2],
+          "sets": [[25, 27], [23, 25], [25, 22], [25, 23], [15, 13]],
           "tv": "Polsat Sport 1",
           "preview": {
             "headline": "UNI Opole — Stal Mielec",
@@ -110,6 +112,23 @@
             "textEn": "5 Dec, 18:00. Match in progress or round 10 preview. Broadcast on Polsat Sport 1.",
             "textTr": "5 Ara, 18:00. Maç devam ediyor veya 10. hafta önizlemesi. Polsat Sport 1'de yayın.",
             "prediction": "—"
+          },
+          "recap": {
+            "title": "Pięciosetowy triumf UNI Opole nad Stalą Mielec",
+            "titleEn": "Five-set triumph for UNI Opole over Stal Mielec",
+            "titleTr": "UNI Opole, Stal Mielec'i beş sette yendi",
+            "text": "UNI Opole pokonało ITA TOOLS Stal Mielec 3:2 (25:27, 23:25, 25:22, 25:23, 15:13) w Stegu Arenie przy 1380 widzach. Mecz trwał 2:13. Sędziowie: Marek Budzik, Wojciech Targosz.",
+            "textEn": "UNI Opole beat ITA TOOLS Stal Mielec 3:2 (25:27, 23:25, 25:22, 25:23, 15:13) at Stegu Arena in front of 1380 spectators. Match duration 2:13. Referees: Marek Budzik, Wojciech Targosz.",
+            "textTr": "UNI Opole, Stegu Arena'da 1380 seyirci önünde ITA TOOLS Stal Mielec'i 3:2 (25:27, 23:25, 25:22, 25:23, 15:13) yendi. Maç süresi 2:13. Hakemler: Marek Budzik, Wojciech Targosz.",
+            "homeTop": [],
+            "awayTop": []
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-05T21:15:00Z"
           }
         },
         {
