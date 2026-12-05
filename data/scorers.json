@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-04. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-04",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-05. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-05",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -14,7 +14,7 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "mvp": 4,
           "pts": 4
         },
@@ -57,7 +57,7 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "pts": 178,
@@ -110,7 +110,7 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "att": 355,
