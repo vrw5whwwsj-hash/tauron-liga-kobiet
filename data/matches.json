@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "rounds": [
     {
       "round": 1,
@@ -4447,7 +4447,7 @@
         {
           "id": "r12m2",
           "date": "2026-12-19",
-          "time": null,
+          "time": "12:00",
           "home": "mie",
           "away": "wro",
           "venue": "Mielec",
@@ -4461,7 +4461,7 @@
         {
           "id": "r12m3",
           "date": "2026-12-20",
-          "time": null,
+          "time": "15:00",
           "home": "bud",
           "away": "kal",
           "venue": "Łódź",
@@ -4475,7 +4475,7 @@
         {
           "id": "r12m4",
           "date": "2026-12-20",
-          "time": null,
+          "time": "20:30",
           "home": "che",
           "away": "opo",
           "venue": "Police",
