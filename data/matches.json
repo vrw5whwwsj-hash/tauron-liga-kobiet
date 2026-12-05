@@ -1,0 +1,48 @@
+{
+  "rounds": [
+    {
+      "round": 10,
+      "label": "10. kolejka",
+      "window": "3–5 grudnia 2026",
+      "matches": [
+        {
+          "id": "r10-mog-lks",
+          "date": "2026-12-05",
+          "time": "12:00",
+          "home": "mog",
+          "away": "lks",
+          "venue": "Mogilno Sport, Mogilno",
+          "score": [0, 3],
+          "sets": [[18, 25], [21, 25], [17, 25]],
+          "preview": {
+            "headline": "Sokół — ŁKS",
+            "headlineEn": "Sokół — ŁKS",
+            "headlineTr": "Sokół — ŁKS",
+            "text": "5.12, 12:00. Zapowiedź meczu 10. kolejki.",
+            "textEn": "5 Dec, 12:00. Round 10 match preview.",
+            "textTr": "5 Ara, 12:00. 10. hafta maç önizlemesi.",
+            "prediction": "—"
+          },
+          "recap": {
+            "title": "Pewne zwycięstwo ŁKS-u w Mogilnie",
+            "titleEn": "Convincing ŁKS win in Mogilno",
+            "titleTr": "Mogilno'da ŁKS'nin net zaferi",
+            "text": "Sokół & Hagric Mogilno uległ ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25) w hali Mogilno Sport przy 680 widzach. MVP została Elles Dambrink, która zdobyła 15 punktów (13 atakiem, 2 blokiem). Łodzianki grały pewnie od początku, w trzecim secie odskoczyły seriią punktów. Trenerzy: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
+            "textEn": "Sokół & Hagric Mogilno lost to ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25) at Mogilno Sport in front of 680 spectators. MVP Elles Dambrink scored 15 points (13 attacks, 2 blocks). The visitors dominated from the start and pulled away with a run in the third set. Coaches: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
+            "textTr": "Sokół & Hagric Mogilno, Mogilno Sport'ta 680 seyirci önünde ŁKS Commercecon Łódź'a 0:3 (18:25, 21:25, 17:25) yenildi. MVP Elles Dambrink 15 sayı yaptı (13 hücum, 2 blok). Misafirler başından itibaren üstündü ve üçüncü sette seri ile uzaklaştı. Antrenörler: Dawid Michor (Mogilno), Adrian Chyliński (ŁKS).",
+            "homeTop": [
+              {"n": "Karolina Drużkowska", "p": 17},
+              {"n": "Melis Durul", "p": 9},
+              {"n": "Sandra Świętoń", "p": 6}
+            ],
+            "awayTop": [
+              {"n": "Elles Dambrink", "p": 15},
+              {"n": "Oleksandra Milenko", "p": 11},
+              {"n": "Sonia Stefanik", "p": 8}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
