@@ -6,6 +6,42 @@
       "window": "3–5 grudnia 2026",
       "matches": [
         {
+          "id": "r10-pal-rad",
+          "date": "2026-12-03",
+          "time": "20:30",
+          "home": "pal",
+          "away": "rad",
+          "venue": "HSW Immobile Łuczniczka, Bydgoszcz",
+          "score": [0, 3],
+          "sets": [[22, 25], [22, 25], [23, 25]],
+          "preview": {
+            "headline": "Pałac — Radomka",
+            "headlineEn": "Pałac — Radomka",
+            "headlineTr": "Pałac — Radomka",
+            "text": "3.12, 20:30. Zapowiedź meczu 10. kolejki.",
+            "textEn": "3 Dec, 20:30. Round 10 match preview.",
+            "textTr": "3 Ara, 20:30. 10. hafta maç önizlemesi.",
+            "prediction": "—"
+          },
+          "recap": {
+            "title": "Radomka lepsza od Pałacu w trzech setach",
+            "titleEn": "Radomka better than Pałac in three sets",
+            "titleTr": "Radomka, Pałac'tan üç sette daha iyi",
+            "text": "Metalkas Pałac Bydgoszcz przegrał z MOYA Radomką Radom 0:3 (22:25, 22:25, 23:25). MVP Aleksandra Dudek.",
+            "textEn": "Metalkas Pałac Bydgoszcz lost to MOYA Radomka Radom 0:3 (22:25, 22:25, 23:25). MVP Aleksandra Dudek.",
+            "textTr": "Metalkas Pałac Bydgoszcz, MOYA Radomka Radom'a 0:3 (22:25, 22:25, 23:25) yenildi. MVP Aleksandra Dudek.",
+            "homeTop": [
+              {"n": "Wiktoria Makarewicz", "p": 15},
+              {"n": "Julia Hewelt", "p": 10}
+            ],
+            "awayTop": [
+              {"n": "Aleksandra Dudek", "p": 17},
+              {"n": "Kateryna Zhylinska", "p": 14},
+              {"n": "Weronika Gierszewska", "p": 10}
+            ]
+          }
+        },
+        {
           "id": "r10-mog-lks",
           "date": "2026-12-05",
           "time": "12:00",
