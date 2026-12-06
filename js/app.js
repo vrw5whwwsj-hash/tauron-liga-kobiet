@@ -115,7 +115,7 @@ function renderScorers() {
     const limit = 5;
     const dash = "\u2014";
     const body = (r.players || []).slice(0, limit).map((p) => {
-      const cells = kind === "mvp" ? [p.rank, p.name, p.team || "—", `<strong>${p.mvp ?? p.pts ?? dash}</strong>`]
+      const cells = kind === "mvp" ? [p.rank, p.name, p.team || "—", `<strong style="color:var(--gold)">${p.mvp ?? p.pts ?? dash}</strong>`]
         : kind === "block" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.block ?? dash}</strong>`, p.perSet || dash, p.stuff ?? dash, p.stuffPerSet || dash]
         : kind === "serve" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.ace}</strong>`, p.perSet]
         : kind === "attack" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.attack}</strong>`, p.eff]
