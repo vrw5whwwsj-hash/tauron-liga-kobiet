@@ -1,0 +1,45 @@
+name: Guard data
+
+on:
+  push:
+    branches: [main, guard-test]
+    paths:
+      - "data/**"
+      - "js/**"
+      - "index.html"
+      - "sw.js"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: guard-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check data and restore from git history if broken
+        id: guard
+        run: python scripts/guard_data.py
+
+      - name: Request Pages rebuild after repair
+        if: always() && steps.guard.outputs.repaired == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request skipped"
