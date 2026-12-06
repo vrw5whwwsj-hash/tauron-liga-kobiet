@@ -1,13 +1,35 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "absences": [
     {
       "player": "Suvi Kokkonen",
-      "team": "ŁKS Commercecon Łódź",
-      "injury": "Zerwane więzadło krzyżowe przednie (ACL)",
+      "team": "\u0141KS Commercecon \u0141\u00f3d\u017a",
+      "injury": "Zerwane wi\u0119zad\u0142o krzy\u017cowe przednie (ACL)",
       "from": "2026-12-03",
       "source": "https://www.tauronligakobiet.pl/news,powazna-kontuzja-suvi-kokkonen-zerwane-wiezadlo-krzyzowe-przednie.html",
-      "note": "Kontuzja podczas meczu CEV Challenge Cup z DH Volley Baku. Długa rehabilitacja."
+      "note": "Kontuzja podczas meczu CEV Challenge Cup z DH Volley Baku. D\u0142uga rehabilitacja."
+    },
+    {
+      "player": "Emilia Kaczmarzyk",
+      "team": "#VolleyWroc\u0142aw",
+      "injury": "Operacja barku",
+      "from": "2026-12-04",
+      "source": "https://www.tauronligakobiet.pl/news,emilia-kaczmarzyk-nie-zagra-do-konca-sezonu.html",
+      "note": "Nie wr\u00f3ci na parkiet w sezonie 2026/2027."
     }
+  ],
+  "teams": [
+    {"id": "1", "name": "#VolleyWroc\u0142aw", "short": "Wroc\u0142aw"},
+    {"id": "7", "name": "UNI Opole", "short": "Opole"},
+    {"id": "9", "name": "BKS ZGO Bielsko-Bia\u0142a", "short": "Bielsko"},
+    {"id": "19", "name": "PGE Budowlani \u0141\u00f3d\u017a", "short": "Budowlani"},
+    {"id": "20", "name": "LOTTO Chemik Police", "short": "Chemik"},
+    {"id": "32", "name": "KS DevelopRes Rzesz\u00f3w", "short": "DevelopRes"},
+    {"id": "36", "name": "ITA TOOLS STAL Mielec", "short": "Stal"},
+    {"id": "47", "name": "\u0141KS Commercecon \u0141\u00f3d\u017a", "short": "\u0141KS"},
+    {"id": "48", "name": "Metalkas Pa\u0142ac Bydgoszcz", "short": "Pa\u0142ac"},
+    {"id": "54", "name": "NETLAND MKS Kalisz", "short": "Kalisz"},
+    {"id": "58", "name": "MOYA Radomka Radom", "short": "Radomka"},
+    {"id": "84", "name": "Sok\u00f3\u0142 & Hagric Mogilno", "short": "Mogilno"}
   ]
 }

@@ -1,1 +1,66 @@
-See full content from /tmp/matches_content.json - large file update
+{
+  "updated": "2026-12-06",
+  "rounds": [
+    {
+      "round": 10,
+      "label": "10. kolejka",
+      "window": "03.12 20:30 \u2013 07.12 20:30",
+      "matches": [
+        {
+          "id": "r10m1",
+          "home": "48",
+          "away": "58",
+          "date": "2026-12-03",
+          "time": "20:30",
+          "score": [0, 3],
+          "sets": [[22, 25], [22, 25], [23, 25]],
+          "preview": "Metalkas Pa\u0142ac Bydgoszcz \u2013 MOYA Radomka Radom"
+        },
+        {
+          "id": "r10m2",
+          "home": "84",
+          "away": "47",
+          "date": "2026-12-05",
+          "time": "12:00",
+          "score": [0, 3],
+          "sets": [[18, 25], [21, 25], [17, 25]],
+          "preview": "Sok\u00f3\u0142 & Hagric Mogilno \u2013 \u0141KS Commercecon \u0141\u00f3d\u017a"
+        },
+        {
+          "id": "r10m3",
+          "home": "7",
+          "away": "36",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "score": [3, 2],
+          "sets": [[25, 27], [23, 25], [25, 22], [25, 23], [15, 13]],
+          "preview": "UNI Opole \u2013 ITA TOOLS STAL Mielec"
+        },
+        {
+          "id": "r10m4",
+          "home": "1",
+          "away": "32",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "preview": "#VolleyWroc\u0142aw \u2013 KS DevelopRes Rzesz\u00f3w"
+        },
+        {
+          "id": "r10m5",
+          "home": "19",
+          "away": "20",
+          "date": "2026-12-07",
+          "time": "17:30",
+          "preview": "PGE Budowlani \u0141\u00f3d\u017a \u2013 LOTTO Chemik Police"
+        },
+        {
+          "id": "r10m6",
+          "home": "54",
+          "away": "9",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "preview": "NETLAND MKS Kalisz \u2013 BKS ZGO Bielsko-Bia\u0142a"
+        }
+      ]
+    }
+  ]
+}
