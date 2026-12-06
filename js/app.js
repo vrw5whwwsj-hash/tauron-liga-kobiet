@@ -158,6 +158,26 @@ function newsSource(n) {
   return `<p class="news-src"><a href="${n.u}" target="_blank" rel="noopener">${label}: ${name}</a></p>`;
 }
 
+
+function renderTeams() {
+  const wrap = document.getElementById("teams-wrap");
+  if (!wrap || !SEASON) return;
+  wrap.innerHTML = SEASON.teams.map(t => {
+    const logo = teamBadge(t.id);
+    return `<div class="team-card" data-id="${t.id}">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+        ${logo}
+        <div>
+          <h3 style="margin:0;font-size:16px">${t.name}</h3>
+          <div class="muted">${t.city || ""} · ${t.short || ""}</div>
+        </div>
+      </div>
+      <p>${pick(t, "note", "noteEn", "noteTr") || ""}</p>
+      ${t.coach ? `<p class="muted">Trener: ${t.coach}</p>` : ""}
+    </div>`;
+  }).join("");
+}
+
 function renderSchedule() {
   const sel = document.getElementById("round-select");
   const wrap = document.getElementById("schedule-wrap");
@@ -235,6 +255,7 @@ function paintRound(id, n) {
 function refresh() {
   applyI18n();
   renderTable(computeTable(SEASON.teams, MATCHES.rounds));
+  renderTeams();
   renderScorers();
   paintRound("round1", 1);
   paintRound("round2", 2);
