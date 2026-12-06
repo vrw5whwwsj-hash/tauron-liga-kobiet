@@ -15,9 +15,9 @@
   <link rel="canonical" href="https://zligowychhal.pl/" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icons/icon.svg" />
-  <link rel="stylesheet" href="./css/app.css?v=160" />
-  <link rel="stylesheet" href="./css/ptr.css?v=160" />
-  <link rel="stylesheet" href="./css/news.css?v=160" />
+  <link rel="stylesheet" href="./css/app.css?v=161" />
+  <link rel="stylesheet" href="./css/ptr.css?v=161" />
+  <link rel="stylesheet" href="./css/news.css?v=161" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -61,6 +61,7 @@
   <nav class="tabs">
     <button class="active" data-tab="sec-table" data-i18n="tabTable">Tabela</button>
     <button data-tab="sec-scorers" data-i18n="tabScorers">Rankingi indywidualne</button>
+    <button data-tab="sec-stats" data-i18n="tabStats">Porównania meczowe zawodniczek</button>
     <button data-tab="sec-schedule" data-i18n="tabSchedule">Terminarz Ligi</button>
     <button data-tab="sec-cup" data-i18n="tabCup">Puchar Polski</button>
     <button data-tab="sec-cev" data-i18n="tabCev">LM CEV</button>
@@ -77,6 +78,22 @@
   <section id="sec-scorers">
     <div class="card"><h2 data-i18n="scorersH2">Rankingi PLS</h2><p class="muted" data-i18n="scorersP">Podział jak na tauronligakobiet.pl.</p></div>
     <div id="scorers-wrap"></div>
+  </section>
+  <section id="sec-stats">
+    <div class="card"><h2 data-i18n="vbsH2">Porównania meczowe zawodniczek – TAURON Liga Kobiet 2026/27</h2>
+      <p class="muted"><span data-i18n="vbsSrcPre">Dane pochodzą z konta</span> <a href="https://x.com/vblineup" target="_blank" rel="noopener">@vblineup</a> <span data-i18n="vbsSrcMid">na X oraz ze strony</span> <a href="https://vblineup.com/women-tauronligakobiet2027" target="_blank" rel="noopener">vblineup.com/women-tauronligakobiet2027</a><span data-i18n="vbsSrcEnd">.</span></p>
+      <div class="note" data-i18n="vbsThanks">Dziękujemy zespołowi VBLineup za udostępnione dane!</div>
+    </div>
+    <div class="card"><h2 data-i18n="vbsRoundH2">10. kolejka — wybrane statystyki</h2><p class="muted" data-i18n="vbsRoundP">Wybrane zawodniczki z meczów 10. kolejki.</p></div>
+    <div id="vbstats-wrap"></div>
+    <div class="card"><h2 data-i18n="vbsSrcH2">Źródła</h2>
+      <p class="muted" data-i18n="vbsSrcP">Liczby z kart meczowych VBLineup (box score) i oficjalnych kart meczów PLS.</p>
+      <ul class="vbs-sources">
+        <li><a href="https://x.com/vblineup" target="_blank" rel="noopener">x.com/vblineup</a></li>
+        <li><a href="https://vblineup.com/women-tauronligakobiet2027" target="_blank" rel="noopener">vblineup.com/women-tauronligakobiet2027</a></li>
+        <li><a href="https://www.tauronligakobiet.pl/games.html" target="_blank" rel="noopener">tauronligakobiet.pl</a></li>
+      </ul>
+    </div>
   </section>
   <section id="sec-schedule">
     <div class="card"><h2 data-i18n="scheduleH2">Terminarz rundy zasadniczej</h2><p class="muted" data-i18n="scheduleP">Wszystkie 22 kolejki, wyniki i krótkie relacje.</p><select id="round-select"></select></div>
@@ -272,16 +289,17 @@
       <button class="ghost" id="reset" type="button" data-i18n="reset">Wyczyść wyniki</button>
     </div>
   </section>
-  <script src="./js/i18n.js?v=160"></script>
-  <script src="./js/app.js?v=160"></script>
-  <script src="./js/stats.js?v=160"></script>
-  <script src="./js/news-ui.js?v=160"></script>
-  <script src="./js/cev.js?v=160"></script>
-  <script src="./js/ptr.js?v=160"></script>
-  <script src="./js/tv.js?v=160"></script>
-  <script src="./js/verify.js?v=160"></script>
-  <script src="./js/derby-fix.js?v=160"></script>
-  <script src="./js/i18n-verify.js?v=160"></script>
-  <script src="./js/transfers.js?v=160"></script>
+  <script src="./js/i18n.js?v=161"></script>
+  <script src="./js/app.js?v=161"></script>
+  <script src="./js/stats.js?v=161"></script>
+  <script src="./js/news-ui.js?v=161"></script>
+  <script src="./js/cev.js?v=161"></script>
+  <script src="./js/ptr.js?v=161"></script>
+  <script src="./js/tv.js?v=161"></script>
+  <script src="./js/verify.js?v=161"></script>
+  <script src="./js/derby-fix.js?v=161"></script>
+  <script src="./js/i18n-verify.js?v=161"></script>
+  <script src="./js/transfers.js?v=161"></script>
+  <script src="./js/vbstats.js?v=161"></script>
 </body>
 </html>
