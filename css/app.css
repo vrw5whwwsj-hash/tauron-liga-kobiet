@@ -157,3 +157,9 @@ footer.hint {
   font-size: 12px; color: var(--muted); text-align: center;
 }
 footer.hint a { color: var(--gold2); text-decoration: none; font-weight: 700; }
+
+/* Zakladka Statystyki */
+.vbs-links { margin-top: 8px; font-size: 12px; }
+#sec-stats a { color: var(--gold); }
+.vbs-mvp { margin-top: 8px; font-size: 13px; }
+.vbs-sources { margin: 6px 0 0 18px; font-size: 13px; line-height: 1.7; }

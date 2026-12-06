@@ -236,6 +236,7 @@ function refresh() {
   document.getElementById("news").innerHTML = renderNews();
   if (typeof renderAnalysis === "function") renderAnalysis();
   if (typeof renderCev === "function") renderCev();
+  if (typeof renderVbStats === "function") renderVbStats();
   fillResultSelect();
   const inj = (SEASON.injuries || []).map((i) => `<div class=\"card\"><strong>${i.player}</strong> \u00b7 ${i.team}<p>${pick(i, "note", "noteEn", "noteTr")}</p><div class=\"muted\">${t("updatedShort")} ${i.updated}</div></div>`).join("") || `<p class='muted'>${t("noInj")}</p>`;
   document.getElementById("injuries").innerHTML = inj;
