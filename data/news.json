@@ -1,1 +1,92 @@
-PLACEHOLDER_NEWS
+{
+  "items": [
+    {
+      "d": "2026-12-05",
+      "t": "Kapitalna Drużkowska nie wystarczyła na ŁKS Commercecon",
+      "te": "Outstanding Drużkowska not enough against ŁKS Commercecon",
+      "tt": "Kapital Drużkowska ŁKS Commercecon'a yetmedi",
+      "b": "W meczu 10. kolejki Sokół & Hagric Mogilno przegrał z ŁKS Commercecon Łódź 0:3. Karolina Drużkowska zdobyła 17 punktów, ale to nie wystarczyło. MVP Elles Dambrink (15 pkt).",
+      "be": "In the round 10 match Sokół & Hagric Mogilno lost to ŁKS Commercecon Łódź 0:3. Karolina Drużkowska scored 17 points, but it was not enough. MVP Elles Dambrink (15 pts).",
+      "bt": "10. hafta maçında Sokół & Hagric Mogilno, ŁKS Commercecon Łódź'a 0:3 yenildi. Karolina Drużkowska 17 sayı yaptı ama yetmedi. MVP Elles Dambrink (15 sayı).",
+      "u": "https://www.tauronligakobiet.pl/news,kapitalna-druzkowska-nie-wystarczyla-na-lks-commercecon.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-05",
+      "t": "ŁKS Commercecon pewnie pokonał Sokoła w Mogilnie",
+      "te": "ŁKS Commercecon comfortably beat Sokół in Mogilno",
+      "tt": "ŁKS Commercecon Mogilno'da Sokoła'yı rahat yendi",
+      "b": "W 10. kolejce TAURON Ligi Kobiet Sokół & Hagric Mogilno przegrał z ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25). Najlepszą zawodniczką spotkania została Elles Dambrink (15 pkt: 13 atakiem, 2 blokiem). Spotkanie oglądało 680 kibiców w hali Mogilno Sport.",
+      "be": "In the 10th round of TAURON Liga Kobiet, Sokół & Hagric Mogilno lost to ŁKS Commercecon Łódź 0:3 (18:25, 21:25, 17:25). Match MVP Elles Dambrink scored 15 points (13 attacks, 2 blocks). 680 spectators watched at Mogilno Sport hall.",
+      "bt": "TAURON Liga Kobiet 10. haftasında Sokół & Hagric Mogilno, ŁKS Commercecon Łódź'a 0:3 (18:25, 21:25, 17:25) yenildi. Maçın MVP'si Elles Dambrink 15 sayı yaptı (13 hücum, 2 blok). Mogilno Sport salonunda 680 seyirci izledi.",
+      "u": "https://www.tauronligakobiet.pl/games/action/show/id/1105049.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-04",
+      "t": "Emilia Kaczmarzyk nie zagra do końca sezonu",
+      "te": "Emilia Kaczmarzyk out for the rest of the season",
+      "tt": "Emilia Kaczmarzyk sezon sonuna kadar oynamayacak",
+      "b": "Emilia Kaczmarzyk z #VolleyWrocław przeszła operację barku. Środkowa nie wróci na parkiet w sezonie 2026/2027.",
+      "be": "Emilia Kaczmarzyk of #VolleyWrocław underwent shoulder surgery. The middle blocker will not return to the court in the 2026/2027 season.",
+      "bt": "#VolleyWrocław'dan Emilia Kaczmarzyk omuz ameliyatı geçirdi. Orta oyuncu 2026/2027 sezonunda sahaya dönmeyecek.",
+      "u": "https://www.tauronligakobiet.pl/news,emilia-kaczmarzyk-nie-zagra-do-konca-sezonu.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-04",
+      "t": "Reprezentantka Kuby wzmacnia UNI Opole",
+      "te": "Cuban international joins UNI Opole",
+      "tt": "Kübalı milli oyuncu UNI Opole'ye katıldı",
+      "b": "Ailama Cesé Montalvo dołącza do UNI Opole. Kubańska przyjmująca ma doświadczenie z reprezentacji i włoskiej Serie A1.",
+      "be": "Ailama Cesé Montalvo joins UNI Opole. The Cuban outside hitter has experience from the national team and Italian Serie A1.",
+      "bt": "Ailama Cesé Montalvo UNI Opole'ye katılıyor. Kübalı smaçör milli takım ve İtalyan Serie A1 deneyimine sahip.",
+      "u": "https://www.tauronligakobiet.pl/news,reprezentantka-kuby-wzmacnia-uni-opole.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Zacięty mecz w Bydgoszczy: MOYA Radomka była lepsza od Metalkas Pałacu",
+      "te": "Tight match in Bydgoszcz: MOYA Radomka better than Metalkas Pałac",
+      "tt": "Bydgoszcz'da sıkı maç: MOYA Radomka Metalkas Pałac'tan daha iyi",
+      "b": "Metalkas Pałac Bydgoszcz przegrał z MOYA Radomką Radom 0:3 (22:25, 22:25, 23:25). MVP Aleksandra Dudek (17 pkt).",
+      "be": "Metalkas Pałac Bydgoszcz lost to MOYA Radomka Radom 0:3 (22:25, 22:25, 23:25). MVP Aleksandra Dudek (17 pts).",
+      "bt": "Metalkas Pałac Bydgoszcz, MOYA Radomka Radom'a 0:3 (22:25, 22:25, 23:25) yenildi. MVP Aleksandra Dudek (17 sayı).",
+      "u": "https://www.tauronligakobiet.pl/news,zaciety-mecz-w-bydgoszczy-moya-radomka-byla-lepsza-od-metalkas-palacu.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Hit kolejki w Łodzi i walka o punkty w środku tabeli. Zapraszamy na 10. kolejkę TAURON Ligi Kobiet",
+      "te": "Highlight in Łódź and fight for points in the middle of the table. Welcome to round 10 of TAURON Liga Kobiet",
+      "tt": "Łódź'da hit ve tablonun ortasında puan mücadelesi. TAURON Liga Kobiet 10. haftaya hoş geldiniz",
+      "b": "Zapowiedź 10. kolejki. Hit PGE Budowlani Łódź – LOTTO Chemik Police. Lider KS DevelopRes Rzeszów.",
+      "be": "Preview of round 10. Highlight PGE Budowlani Łódź – LOTTO Chemik Police. Leader KS DevelopRes Rzeszów.",
+      "bt": "10. hafta önizlemesi. Hit PGE Budowlani Łódź – LOTTO Chemik Police. Lider KS DevelopRes Rzeszów.",
+      "u": "https://www.tauronligakobiet.pl/news,hit-kolejki-w-lodzi-i-walka-o-wazne-punkty-w-srodku-tabeli-zapraszamy-na-10-kolejke-tauron-ligi-kobiet.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Drużyna 9. kolejki TAURON Ligi Kobiet. Lider szybki jak błyskawica",
+      "te": "Team of the 9th round of TAURON Liga Kobiet. Leader fast as lightning",
+      "tt": "TAURON Liga Kobiet 9. haftanın takımı. Lider şimşek hızında",
+      "b": "Ogłoszono drużynę 9. kolejki. Lider KS DevelopRes Rzeszów nadal niepokonany.",
+      "be": "Team of the 9th round announced. Leader KS DevelopRes Rzeszów still undefeated.",
+      "bt": "9. haftanın takımı açıklandı. Lider KS DevelopRes Rzeszów hâlâ yenilmez.",
+      "u": "https://www.tauronligakobiet.pl/news,druzyna-9-kolejki-tauron-ligi-kobiet-lider-szybki-jak-blyskawica.html",
+      "un": "tauronligakobiet.pl"
+    },
+    {
+      "d": "2026-12-04",
+      "t": "Poważna kontuzja Suvi Kokkonen. Zerwane więzadło krzyżowe przednie",
+      "te": "Serious injury to Suvi Kokkonen. Torn anterior cruciate ligament",
+      "tt": "Suvi Kokkonen'in ciddi sakatlığı. Ön çapraz bağ yırtığı",
+      "b": "Suvi Kokkonen z ŁKS Commercecon Łódź doznała zerwania więzadła krzyżowego przedniego. Kontuzja podczas meczu CEV Challenge Cup. Długa rehabilitacja, nie zagra do końca sezonu.",
+      "be": "Suvi Kokkonen of ŁKS Commercecon Łódź suffered a torn anterior cruciate ligament. Injury during CEV Challenge Cup match. Long rehabilitation, out for the rest of the season.",
+      "bt": "ŁKS Commercecon Łódź'dan Suvi Kokkonen ön çapraz bağ yırtığı yaşadı. CEV Challenge Cup maçında sakatlık. Uzun rehabilitasyon, sezon sonuna kadar oynamayacak.",
+      "u": "https://www.tauronligakobiet.pl/news,powazna-kontuzja-suvi-kokkonen-zerwane-wiezadlo-krzyzowe-przednie.html",
+      "un": "tauronligakobiet.pl"
+    }
+  ]
+}
