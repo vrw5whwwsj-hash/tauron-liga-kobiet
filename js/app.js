@@ -104,7 +104,9 @@ function renderScorers() {
     const kind = r.id;
     const stuffLab = LANG === "en" ? "Stuff" : LANG === "tr" ? "Stuff" : "Wyblok";
     const stuffAvg = LANG === "en" ? "Stuff/set" : LANG === "tr" ? "Stuff/set" : "Wyblok/set";
-    const head = kind === "block" ? ["#", t("player"), t("club"), t("thM"), setsLab, t("block"), t("avg"), stuffLab, stuffAvg]
+    const mvpLab = LANG === "en" ? "MVPs" : LANG === "tr" ? "MVP" : "MVP";
+    const head = kind === "mvp" ? ["#", t("player"), t("club"), mvpLab]
+      : kind === "block" ? ["#", t("player"), t("club"), t("thM"), setsLab, t("block"), t("avg"), stuffLab, stuffAvg]
       : kind === "serve" ? ["#", t("player"), t("club"), t("thM"), setsLab, t("ace"), t("avg")]
       : kind === "attack" ? ["#", t("player"), t("club"), t("thM"), setsLab, t("attack"), "Eff%"]
       : kind === "receive" ? ["#", t("player"), t("club"), t("thM"), setsLab, nLab, "poz%", "perf%"]
@@ -113,7 +115,8 @@ function renderScorers() {
     const limit = 5;
     const dash = "\u2014";
     const body = (r.players || []).slice(0, limit).map((p) => {
-      const cells = kind === "block" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.block ?? dash}</strong>`, p.perSet || dash, p.stuff ?? dash, p.stuffPerSet || dash]
+      const cells = kind === "mvp" ? [p.rank, p.name, p.team || "—", `<strong>${p.mvp ?? p.pts ?? dash}</strong>`]
+        : kind === "block" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.block ?? dash}</strong>`, p.perSet || dash, p.stuff ?? dash, p.stuffPerSet || dash]
         : kind === "serve" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.ace}</strong>`, p.perSet]
         : kind === "attack" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.attack}</strong>`, p.eff]
         : kind === "receive" ? [p.rank, p.name, p.team, p.matches, p.sets, p.n, `<strong>${p.posPct}</strong>`, p.perf]
