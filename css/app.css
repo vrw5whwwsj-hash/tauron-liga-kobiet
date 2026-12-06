@@ -215,3 +215,96 @@ footer.hint a { color: var(--gold2); text-decoration: none; font-weight: 700; }
 .vbs-row .vbs-l { color: var(--muted); font-size: 11px; }
 .vbs-row .vbs-v { font-variant-numeric: tabular-nums; }
 .vbs-row .best { color: var(--gold); font-weight: 800; }
+
+
+/* ===== Desktop layout (≥ 900px) ===== */
+@media (min-width: 900px) {
+  body {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: 24px;
+    padding-right: 24px;
+    font-size: 15px;
+  }
+  header.app {
+    padding: 20px 0 16px;
+  }
+  .hero {
+    padding: 16px 20px;
+    margin-bottom: 16px;
+  }
+  .hero-text strong { font-size: 22px; }
+  .hero-text small { font-size: 12px; }
+  h1 { font-size: 18px; }
+  h1 span:last-child { font-size: 12px; }
+
+  nav.tabs {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 12px 0 16px;
+    overflow-x: auto;
+  }
+  nav.tabs button {
+    flex: 0 0 auto;
+    min-width: auto;
+    padding: 10px 16px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  section {
+    padding: 8px 0 32px;
+  }
+  .card {
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+  }
+  table.standings {
+    font-size: 14.5px;
+  }
+  table.standings th, table.standings td {
+    padding: 12px 10px;
+  }
+  .match {
+    padding: 16px 0;
+  }
+  .match .mid strong {
+    font-size: 28px;
+  }
+  .team-logo, .team-badge {
+    width: 32px !important;
+    height: 32px !important;
+  }
+  .stats-bar {
+    font-size: 13px;
+  }
+  .lang {
+    width: auto;
+    display: flex;
+    gap: 8px;
+  }
+  .lang button {
+    min-width: 60px;
+    padding: 8px 12px;
+  }
+}
+
+/* Mobile refinements */
+@media (max-width: 899px) {
+  nav.tabs button {
+    font-size: 12.5px;
+    padding: 9px 4px;
+    min-height: 40px;
+  }
+  table.standings {
+    font-size: 13px;
+  }
+  .match .side {
+    font-size: 13.5px;
+  }
+  .card {
+    border-radius: 14px;
+  }
+}
