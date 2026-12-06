@@ -41,10 +41,10 @@ function teamShort(id) { return TEAM[id]?.short || id; }
 function teamBadge(id) {
   const t = TEAM[id];
   if (!t) return "";
+  const logoPath = `./logos/${id}.svg`;
   const initials = (t.short || t.name || "?").slice(0, 3).toUpperCase();
-  const colors = ["#e8b84a", "#4a90e2", "#e74c3c", "#2ecc71", "#9b59b6", "#f39c12", "#1abc9c", "#e67e22"];
-  const color = colors[Math.abs(id.split("").reduce((a,c)=>a+c.charCodeAt(0),0)) % colors.length];
-  return `<span class="team-badge" style="background:${color}">${initials}</span>`;
+  const color = t.color || "#e8b84a";
+  return `<img class="team-logo" src="${logoPath}" alt="${t.short || id}" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'" /><span class="team-badge" style="background:${color};display:none">${initials}</span>`;
 }
 function pick(obj, plKey, enKey, trKey) {
   if (!obj) return "";
