@@ -163,3 +163,16 @@ footer.hint a { color: var(--gold2); text-decoration: none; font-weight: 700; }
 #sec-stats a { color: var(--gold); }
 .vbs-mvp { margin-top: 8px; font-size: 13px; }
 .vbs-sources { margin: 6px 0 0 18px; font-size: 13px; line-height: 1.7; }
+.vbs-score { color: var(--gold); white-space: nowrap; }
+.vbs-pair { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.vbs-head { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: start; }
+.vbs-pl { text-align: center; min-width: 0; }
+.vbs-ph { display: inline-block; position: relative; width: 64px; height: 64px; border-radius: 50%; overflow: hidden; background: #e9edf4; border: 2px solid var(--line); vertical-align: top; }
+.vbs-ph img { position: absolute; top: 0; left: -10px; width: 84px; max-width: none; height: auto; }
+.vbs-ph .vbs-ini { display: block; line-height: 60px; font-weight: 700; color: #162036; font-size: 20px; text-align: center; }
+.vbs-nm { font-weight: 650; font-size: 13px; margin-top: 4px; word-break: break-word; }
+.vbs-vs { align-self: center; color: var(--muted); font-size: 12px; font-weight: 700; }
+.vbs-row { display: grid; grid-template-columns: 1fr 1.6fr 1fr; align-items: center; text-align: center; font-size: 13px; padding: 4px 0; border-bottom: 1px solid #1e2a40; }
+.vbs-row .vbs-l { color: var(--muted); font-size: 11px; }
+.vbs-row .vbs-v { font-variant-numeric: tabular-nums; }
+.vbs-row .best { color: var(--gold); font-weight: 800; }
