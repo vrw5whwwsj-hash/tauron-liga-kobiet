@@ -27,6 +27,13 @@
         },
         {
           "rank": "2",
+          "name": "Mika Grbavica",
+          "team": "KS DevelopRes Rzeszów",
+          "mvp": 3,
+          "pts": 3
+        },
+        {
+          "rank": "2",
           "name": "Aleksandra Dudek",
           "team": "MOYA Radomka Radom",
           "mvp": 3,
@@ -35,13 +42,6 @@
         {
           "rank": "2",
           "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
-          "mvp": 3,
-          "pts": 3
-        },
-        {
-          "rank": "2",
-          "name": "Karla Antunović",
           "team": "ŁKS Commercecon Łódź",
           "mvp": 3,
           "pts": 3
@@ -65,6 +65,15 @@
         },
         {
           "rank": "2",
+          "name": "Iris Vos",
+          "team": "BKS ZGO Bielsko-Biała",
+          "matches": 10,
+          "sets": 37,
+          "pts": 166,
+          "perSet": "4,49"
+        },
+        {
+          "rank": "3",
           "name": "Karolina Drużkowska",
           "team": "Sokół & Hagric Mogilno",
           "matches": 10,
@@ -73,7 +82,7 @@
           "perSet": "4,56"
         },
         {
-          "rank": "3",
+          "rank": "4",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 9,
@@ -83,21 +92,12 @@
         },
         {
           "rank": "4",
-          "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
           "matches": 9,
-          "sets": 34,
-          "pts": 155,
-          "perSet": "4,56"
-        },
-        {
-          "rank": "5",
-          "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 9,
-          "sets": 35,
-          "pts": 148,
-          "perSet": "4,23"
+          "sets": 37,
+          "pts": 156,
+          "perSet": "4,22"
         }
       ]
     },
@@ -129,6 +129,26 @@
         },
         {
           "rank": "3",
+          "name": "Iris Vos",
+          "team": "BKS ZGO Bielsko-Biała",
+          "matches": 10,
+          "sets": 37,
+          "att": 345,
+          "attack": 139,
+          "eff": "26,96%"
+        },
+        {
+          "rank": "3",
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
+          "matches": 9,
+          "sets": 37,
+          "att": 320,
+          "attack": 139,
+          "eff": "29,38%"
+        },
+        {
+          "rank": "5",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 9,
@@ -136,26 +156,6 @@
           "att": 418,
           "attack": 137,
           "eff": "18,42%"
-        },
-        {
-          "rank": "4",
-          "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 9,
-          "sets": 35,
-          "att": 328,
-          "attack": 134,
-          "eff": "28,66%"
-        },
-        {
-          "rank": "5",
-          "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
-          "matches": 9,
-          "sets": 34,
-          "att": 319,
-          "attack": 129,
-          "eff": "27,27%"
         }
       ]
     },
@@ -169,10 +169,10 @@
           "rank": "1",
           "name": "Saša Planinšec",
           "team": "PGE Budowlani Łódź",
-          "matches": 9,
-          "sets": 30,
-          "block": 36,
-          "perSet": "1,20"
+          "matches": 10,
+          "sets": 34,
+          "block": 42,
+          "perSet": "1,24"
         },
         {
           "rank": "1",
@@ -231,10 +231,10 @@
           "rank": "2",
           "name": "Natalia Mędrzyk",
           "team": "LOTTO Chemik Police",
-          "matches": 8,
-          "sets": 33,
-          "ace": 14,
-          "perSet": "0,42"
+          "matches": 9,
+          "sets": 37,
+          "ace": 15,
+          "perSet": "0,41"
         },
         {
           "rank": "3",
@@ -258,10 +258,10 @@
           "rank": "4",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
-          "matches": 9,
-          "sets": 34,
+          "matches": 10,
+          "sets": 37,
           "ace": 12,
-          "perSet": "0,35"
+          "perSet": "0,32"
         }
       ]
     },
@@ -285,11 +285,11 @@
           "rank": "2",
           "name": "Justyna Łysiak",
           "team": "PGE Budowlani Łódź",
-          "matches": 9,
-          "sets": 30,
-          "n": "100",
-          "posPct": "59,00%",
-          "perf": "45,00%"
+          "matches": 10,
+          "sets": 34,
+          "n": "107",
+          "posPct": "57,94%",
+          "perf": "42,99%"
         },
         {
           "rank": "3",
@@ -298,15 +298,15 @@
           "matches": 8,
           "sets": 30,
           "n": "118",
-          "posPct": "58,47%",
+          "posPct": "57,63%",
           "perf": "34,75%"
         },
         {
           "rank": "4",
           "name": "Julita Molenda",
           "team": "PGE Budowlani Łódź",
-          "matches": 3,
-          "sets": 5,
+          "matches": 4,
+          "sets": 6,
           "n": "16",
           "posPct": "56,25%",
           "perf": "25,00%"
@@ -340,21 +340,21 @@
         },
         {
           "rank": "2",
+          "name": "Agata Nowak",
+          "team": "LOTTO Chemik Police",
+          "matches": 10,
+          "sets": 40,
+          "digs": 161,
+          "perSet": "4,03"
+        },
+        {
+          "rank": "3",
           "name": "Krystyna Niemtseva",
           "team": "MOYA Radomka Radom",
           "matches": 10,
           "sets": 38,
           "digs": 157,
           "perSet": "4,13"
-        },
-        {
-          "rank": "3",
-          "name": "Agata Nowak",
-          "team": "LOTTO Chemik Police",
-          "matches": 9,
-          "sets": 36,
-          "digs": 152,
-          "perSet": "4,22"
         },
         {
           "rank": "4",
@@ -367,12 +367,12 @@
         },
         {
           "rank": "5",
-          "name": "Anna Pawłowska",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 9,
-          "sets": 35,
+          "name": "Justyna Łysiak",
+          "team": "PGE Budowlani Łódź",
+          "matches": 10,
+          "sets": 34,
           "digs": 131,
-          "perSet": "3,74"
+          "perSet": "3,85"
         }
       ]
     }
