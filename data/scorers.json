@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-06. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-06",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-07. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-07",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -74,6 +74,15 @@
         },
         {
           "rank": "3",
+          "name": "Antonia Stautz",
+          "team": "#VolleyWrocław",
+          "matches": 9,
+          "sets": 38,
+          "pts": 156,
+          "perSet": "4,11"
+        },
+        {
+          "rank": "4",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 9,
@@ -82,22 +91,13 @@
           "perSet": "4,56"
         },
         {
-          "rank": "4",
+          "rank": "5",
           "name": "Elles Dambrink",
           "team": "ŁKS Commercecon Łódź",
           "matches": 9,
           "sets": 35,
           "pts": 148,
           "perSet": "4,23"
-        },
-        {
-          "rank": "5",
-          "name": "Aleksandra Adamczyk",
-          "team": "ITA TOOLS STAL Mielec",
-          "matches": 10,
-          "sets": 39,
-          "pts": 144,
-          "perSet": "3,69"
         }
       ]
     },
