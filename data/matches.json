@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "rounds": [
     {
       "round": 1,
@@ -4486,13 +4486,78 @@
           "home": "bud",
           "away": "che",
           "venue": "Łódź",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              15
+            ],
+            [
+              26,
+              28
+            ],
+            [
+              25,
+              17
+            ],
+            [
+              25,
+              10
+            ]
+          ],
+          "score": [
+            3,
+            1
+          ],
           "preview": {
             "headline": "PGE — LOTTO",
             "text": "PGE Budowlani Łódź — LOTTO Chemik Police, 07.12.2026, godz. 17:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Saša Planinšec",
+          "recap": {
+            "title": "Budowlani 3:1 z Chemikiem. MVP Planinšec",
+            "titleEn": "Budowlani beat Chemik 3–1. MVP Planinšec",
+            "titleTr": "Budowlani, Chemik'i 3-1 yendi. MVP Planinšec",
+            "text": "PGE Budowlani Łódź pokonały LOTTO Chemik Police 3:1 (25:15, 26:28, 25:17, 25:10) w Sport Arenie przy 1290 widzach. Mecz trwał 1:40. Mistrzynie Polski pewnie wygrały pierwszego seta, drugiego oddały przyjezdnym na przewagi, a następnie zdominowały trzecią i czwartą partię, w tym ostatnią 25:10. MVP została Saša Planinšec, która zdobyła 15 punktów, w tym 5 blokiem. Najskuteczniejsze: Storck 19, Buterez 18, Planinšec 15; Sieradzka 14, Mędrzyk 12, Orzoł 10. Sędziowie: Łukasz Szczepankiewicz, Michał Broniszewski.",
+            "textEn": "PGE Budowlani Łódź beat LOTTO Chemik Police 3–1 (25:15, 26:28, 25:17, 25:10) at Sport Arena in front of 1290 spectators. The match lasted 1:40. The Polish champions won the first set comfortably, dropped the second on extra points, then dominated the third and fourth, including a 25:10 close. MVP Saša Planinšec scored 15 points, including 5 blocks. Top scorers: Storck 19, Buterez 18, Planinšec 15; Sieradzka 14, Mędrzyk 12, Orzoł 10. Referees: Łukasz Szczepankiewicz, Michał Broniszewski.",
+            "textTr": "PGE Budowlani Łódź, Sport Arena'da 1290 seyirci önünde LOTTO Chemik Police'i 3-1 (25:15, 26:28, 25:17, 25:10) yendi. Maç 1:40 sürdü. Polonya şampiyonu ilk seti rahat aldı, ikinci seti uzatmada verdi, ardından üçüncü ve dördüncü setlere, son seti 25:10 bitirerek hükmetti. MVP Saša Planinšec 15 sayı yaptı, bunların 5'i bloktan. En skorerler: Storck 19, Buterez 18, Planinšec 15; Sieradzka 14, Mędrzyk 12, Orzoł 10. Hakemler: Łukasz Szczepankiewicz, Michał Broniszewski.",
+            "homeTop": [
+              {
+                "n": "Maja Storck",
+                "p": 19
+              },
+              {
+                "n": "Rodica Buterez",
+                "p": 18
+              },
+              {
+                "n": "Saša Planinšec",
+                "p": 15
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Oliwia Sieradzka",
+                "p": 14
+              },
+              {
+                "n": "Natalia Mędrzyk",
+                "p": 12
+              },
+              {
+                "n": "Julia Orzoł",
+                "p": 10
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105044.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-12-07T18:55:00Z"
+          }
         },
         {
           "id": "r10m6",
