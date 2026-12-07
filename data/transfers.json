@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "player": "Julia Lecko",
+      "pos": "środkowa",
+      "from": "EWL #VolleyWrocław II",
+      "to": "#VolleyWrocław",
+      "date": "2026-12-04",
+      "bio": "Środkowa, ur. 4 lipca 2008 (18 lat), wzrost 185 cm, zasięg w ataku 300 cm. Wcześniej w drużynie EWL #VolleyWrocław II (m.in. II liga kobiet); od 4 grudnia 2026 zgłoszona do #VolleyWrocław w TAURON Lidze (nr 28), 6 grudnia 2026 w składzie meczowym z KS DevelopRes Rzeszów.",
+      "bioEn": "Middle blocker, born 4 July 2008 (18), 185 cm, attack reach 300 cm. Previously with EWL #VolleyWrocław II (including the women's 2nd league); registered with #VolleyWrocław in the TAURON Liga from 4 December 2026 (No. 28) and named in the match squad against KS DevelopRes Rzeszów on 6 December 2026.",
+      "bioTr": "Orta oyuncu, 4 Temmuz 2008 doğumlu (18 yaşında), 185 cm, hücum erişimi 300 cm. Daha önce EWL #VolleyWrocław II takımında oynadı (kadınlar 2. ligi dahil); 4 Aralık 2026'dan itibaren TAURON Liga'da #VolleyWrocław kadrosuna kaydedildi (28 numara) ve 6 Aralık 2026'da KS DevelopRes Rzeszów maçının kadrosunda yer aldı.",
+      "source": "https://www.tauronligakobiet.pl/zawodnicy/tour/54/id/3293.html"
+    },
     {
       "player": "Ailama Cesé Montalvo",
       "pos": "przyjmująca",
