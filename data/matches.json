@@ -4554,9 +4554,9 @@
           "verify": {
             "status": "confirmed",
             "pls": true,
-            "polsat": false,
+            "polsat": true,
             "by": "grok",
-            "checkedAt": "2026-12-07T18:55:00Z"
+            "checkedAt": "2026-12-07T20:02:10Z"
           }
         },
         {
