@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:30:00+01:00",
+ "updated": "2026-12-07T20:05:00+01:00",
  "source": {
   "x": "https://x.com/vblineup",
   "site": "https://vblineup.com/women-tauronligakobiet2027"
@@ -588,8 +588,114 @@
      "away": "che",
      "date": "2026-12-07",
      "time": "17:30",
-     "status": "upcoming",
-     "pairs": []
+     "status": "finished",
+     "score": [
+      3,
+      1
+     ],
+     "sets": [
+      [
+       25,
+       15
+      ],
+      [
+       26,
+       28
+      ],
+      [
+       25,
+       17
+      ],
+      [
+       25,
+       10
+      ]
+     ],
+     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/budowlani-lodz-vs-chemik-police-2026-12-07",
+     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105044.html",
+     "mvp": "Saša Planinšec",
+     "pairs": [
+      {
+       "home": {
+        "name": "Maja Storck",
+        "team": "bud",
+        "pos": "OPP",
+        "no": 17,
+        "stats": {
+         "sets": 4,
+         "pts": 19,
+         "kills": 17,
+         "att": 44,
+         "killPct": 39,
+         "eff": 34,
+         "blk": 2,
+         "ace": 0,
+         "err": 5
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731334/inline/crop=401x262x1649x2755,scalecrop=315x630/8381f9/Sesja_Budowlane__12_.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2813.html"
+       },
+       "away": {
+        "name": "Oliwia Sieradzka",
+        "team": "che",
+        "pos": "OPP",
+        "no": 18,
+        "stats": {
+         "sets": 4,
+         "pts": 14,
+         "kills": 13,
+         "att": 45,
+         "killPct": 29,
+         "eff": 16,
+         "blk": 0,
+         "ace": 1,
+         "err": 6
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/733715/inline/crop=284x28x1758x2975,scalecrop=315x630/64961c/sieradzka_oliwia.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1877.html"
+       }
+      },
+      {
+       "home": {
+        "name": "Saša Planinšec",
+        "team": "bud",
+        "pos": "MB",
+        "no": 11,
+        "stats": {
+         "sets": 4,
+         "pts": 15,
+         "kills": 9,
+         "att": 15,
+         "killPct": 60,
+         "eff": 53,
+         "blk": 5,
+         "ace": 1,
+         "err": 2
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731326/inline/crop=333x191x1627x2776,scalecrop=315x630/1cbeaf/Sesja_Budowlane__2_.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2622.html"
+       },
+       "away": {
+        "name": "Maja Koput",
+        "team": "che",
+        "pos": "MB",
+        "no": 23,
+        "stats": {
+         "sets": 4,
+         "pts": 7,
+         "kills": 6,
+         "att": 11,
+         "killPct": 55,
+         "eff": 36,
+         "blk": 1,
+         "ace": 0,
+         "err": 2
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/733723/inline/crop=273x28x1741x2964,scalecrop=315x630/1b616a/koput_maja.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2851.html"
+       }
+      }
+     ]
     },
     {
      "id": "r10m6",

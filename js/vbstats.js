@@ -64,7 +64,7 @@ function renderVbStats() {
 }
 async function loadVbStats() {
   try {
-    const r = await fetch("./data/comparisons.json?v=162", { cache: "no-store" });
+    const r = await fetch("./data/comparisons.json?v=175", { cache: "no-store" });
     VBDATA = await r.json();
   } catch (e) { VBDATA = null; }
   if (typeof TEAM !== "undefined" && Object.keys(TEAM).length) renderVbStats();
