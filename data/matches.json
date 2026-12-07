@@ -4566,13 +4566,74 @@
           "home": "kal",
           "away": "bks",
           "venue": "Kalisz",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              21
+            ],
+            [
+              25,
+              23
+            ],
+            [
+              25,
+              23
+            ]
+          ],
+          "score": [
+            3,
+            0
+          ],
           "preview": {
             "headline": "NETLAND — BKS",
             "text": "NETLAND MKS Kalisz — BKS ZGO Bielsko-Biała, 07.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Zuzanna Kuligowska",
+          "recap": {
+            "title": "Kalisz 3:0 z BKS-em. MVP Kuligowska",
+            "titleEn": "Kalisz beat BKS 3–0. MVP Kuligowska",
+            "titleTr": "Kalisz, BKS'yi 3-0 yendi. MVP Kuligowska",
+            "text": "NETLAND MKS Kalisz pokonał BKS ZGO Bielsko-Biała 3:0 (25:21, 25:23, 25:23) w Arenie Kalisz przy 1012 widzach. Mecz trwał 1:30. Gospodynie wygrały wszystkie trzy sety, a dwa ostatnie zakończyły się tym samym wynikiem 25:23. MVP została Zuzanna Kuligowska, która zdobyła 12 punktów. Najskuteczniejsze: Vulin 18, Kuligowska 12, Rodić 12; Vos 11, Kowalska 10, Abramajtys 8. Sędziowie: Bartosz Słowik, Michał Markowski.",
+            "textEn": "NETLAND MKS Kalisz beat BKS ZGO Bielsko-Biała 3–0 (25:21, 25:23, 25:23) at Arena Kalisz in front of 1012 spectators. The match lasted 1:30. The hosts won all three sets, with the last two ending with the same 25:23 score. MVP Zuzanna Kuligowska scored 12 points. Top scorers: Vulin 18, Kuligowska 12, Rodić 12; Vos 11, Kowalska 10, Abramajtys 8. Referees: Bartosz Słowik, Michał Markowski.",
+            "textTr": "NETLAND MKS Kalisz, Arena Kalisz'de 1012 seyirci önünde BKS ZGO Bielsko-Biała'yı 3-0 (25:21, 25:23, 25:23) yendi. Maç 1:30 sürdü. Ev sahibi üç seti de kazandı, son iki set aynı skorla 25-23 bitti. MVP Zuzanna Kuligowska 12 sayı yaptı. En skorerler: Vulin 18, Kuligowska 12, Rodić 12; Vos 11, Kowalska 10, Abramajtys 8. Hakemler: Bartosz Słowik, Michał Markowski.",
+            "homeTop": [
+              {
+                "n": "Jelena Vulin",
+                "p": 18
+              },
+              {
+                "n": "Zuzanna Kuligowska",
+                "p": 12
+              },
+              {
+                "n": "Isidora Rodić",
+                "p": 12
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Iris Vos",
+                "p": 11
+              },
+              {
+                "n": "Wiktoria Kowalska",
+                "p": 10
+              },
+              {
+                "n": "Nikola Abramajtys",
+                "p": 8
+              }
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105045.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "grok",
+            "checkedAt": "2026-12-07T21:30:00Z"
+          }
         }
       ]
     },
