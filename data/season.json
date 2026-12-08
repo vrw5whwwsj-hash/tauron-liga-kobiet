@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-06T20:30:00+01:00",
-  "status": "10. kolejka: Wrocław 1:3 DevelopRes (6.12). DevelopRes nadal niepokonany. Najbliższe: 7.12 Budowlani–Chemik 17:30 i Kalisz–BKS 20:30. Zmiana trenera w Mogilnie (Michor).",
+  "updatedAt": "2026-12-08T20:00:00+01:00",
+  "status": "10. kolejka zakończona: Budowlani 3:1 Chemik (7.12), Kalisz 3:0 BKS. DevelopRes nadal niepokonany (10 zwycięstw). Najbliższa 11. kolejka: 10.12 Kalisz–UNI 17:30 (PS1), Radomka–ŁKS 20:30 (PS3); 11.12 Wrocław–BKS 17:30 (PS2); 12.12 DevelopRes–Budowlani 12:00 (PS1). Nowy trener Sokoła: Michal Mašek.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -124,9 +124,9 @@
       "short": "SOKÓŁ",
       "name": "Sokół & Hagric Mogilno",
       "city": "Mogilno",
-      "coach": "",
-      "note": "Cel: najwaleczniejsza drużyna ligi. Trzeci sezon w elicie. Dawid Michor zakończył współpracę 6.12.2026.",
-      "noteEn": "Aim: toughest team in the league. Third season in the elite. Dawid Michor ended cooperation on 6 Dec 2026.",
+      "coach": "Michal Mašek",
+      "note": "Cel: najwaleczniejsza drużyna ligi. Trzeci sezon w elicie. Dawid Michor zakończył współpracę 6.12.2026; nowym trenerem od 7.12 jest Michal Mašek.",
+      "noteEn": "Aim: toughest team in the league. Third season in the elite. Dawid Michor ended cooperation on 6 Dec 2026; Michal Mašek appointed new coach from 7 Dec.",
       "color": "#166534"
     },
     {
@@ -215,7 +215,7 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-06T20:30:00",
+    "lastChecked": "2026-12-08T20:00:00",
     "checkedBy": "grok",
     "sources": [
       "tauronligakobiet.pl",
@@ -223,6 +223,6 @@
       "siatka.org",
       "volleybox"
     ],
-    "notes": "10. kolejka: Wrocław 1:3 DevelopRes (6.12) potwierdzone z karty meczu. Zmiana trenera Sokoła (Michor) z oficjalnego komunikatu. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027."
+    "notes": "10. kolejka zakończona. Budowlani 3:1 Chemik i Kalisz 3:0 BKS potwierdzone na tauronligakobiet.pl i polsatsport.pl. 11. kolejka zaplanowana 10–14.12. Nowy trener Sokoła Michal Mašek z oficjalnego komunikatu. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027."
   }
 }
