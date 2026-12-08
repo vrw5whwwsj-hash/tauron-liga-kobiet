@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T20:00:00+01:00",
+  "checkedAt": "2026-12-08T20:00:00+01:00",
   "seasonStart": "2026-10-02",
   "liveResultsAvailable": true,
   "checks": [
@@ -8,28 +8,28 @@
       "url": "https://www.tauronligakobiet.pl/games.html",
       "ok": true,
       "http": 200,
-      "note": "20:00 04.12: wynik 3.12 Pałac–Radomka 0:3 potwierdzony. Najbliższe: 5.12 Sokół–ŁKS 12:00, Opole–Stal 18:00; 6.12 Wrocław–DevelopRes 18:00; 7.12 Budowlani–Chemik 17:30, Kalisz–BKS 20:30. TV głównie PS1 + Box Go (Pałac–Radomka był PS2)."
+      "note": "20:00 08.12: 10. kolejka zakończona (Budowlani 3:1 Chemik, Kalisz 3:0 BKS). 11. kolejka: 10.12 Kalisz–UNI 17:30, Radomka–ŁKS 20:30; 11.12 Wrocław–BKS 17:30; 12.12 DevelopRes–Budowlani 12:00; 14.12 Stal–Sokół 17:30, Chemik–Pałac 19:00. TV z kafelków/oficjalnych: PS1, PS2, PS3 + Box Go."
     },
     {
       "id": "pls-news",
       "url": "https://www.tauronligakobiet.pl/",
       "ok": true,
       "http": 200,
-      "note": "News z 3.12: wynik Bydgoszcz, drużyna 9. kolejki, hit 10. kolejki. Tabela: DevelopRes 26, Budowlani 21, ŁKS 21, Chemik 18, Radomka 18."
+      "note": "News z 7–8.12: Kalisz 3:0 BKS (4. wygrana), Budowlani 3:1 Chemik, Mašek nowym trenerem Sokoła, 100 bloków Abramajtys i Koput. Tabela po 10: DevelopRes 29, Budowlani 24, ŁKS 24."
     },
     {
       "id": "polsat-plan",
       "url": "https://www.polsatsport.pl/",
       "ok": true,
       "http": 200,
-      "note": "Plan 10. kolejki: 5.12 Sokół–ŁKS 11:50 PS1 + Extra 2. Pozostałe głównie PS1 + Box Go."
+      "note": "Plan 11. kolejki: 10.12 Kalisz–UNI PS1/PS3, Radomka–ŁKS PS3; 11.12 Wrocław–BKS PS2; 12.12 DevelopRes–Budowlani PS1; 14.12 Stal–Sokół PS1. Reszta głównie PS1 + Box Go."
     },
     {
       "id": "siatka-relacje",
       "url": "https://siatka.org/",
       "ok": true,
       "http": 200,
-      "note": "Brak nowych relacji wymagających aktualizacji wyników poza potwierdzonym 0:3."
+      "note": "Terminarz 11. kolejki zgodny z oficjalnym. Brak nowych relacji wymagających aktualizacji wyników."
     },
     {
       "id": "volleybox-matches",
