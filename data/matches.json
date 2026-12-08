@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "rounds": [
     {
       "round": 1,
@@ -4171,7 +4171,7 @@
       "round": 10,
       "label": "10. kolejka",
       "window": "03.12–07.12.2026",
-      "status": "w toku",
+      "status": "zakończona",
       "matches": [
         {
           "id": "r10m1",
