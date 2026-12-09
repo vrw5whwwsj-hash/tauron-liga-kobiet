@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "rounds": [
     {
       "round": 1,
@@ -4656,7 +4656,7 @@
             "headline": "NETLAND — UNI",
             "text": "NETLAND MKS Kalisz — UNI Opole, 10.12.2026, godz. 17:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 3"
         },
         {
           "id": "r11m2",
@@ -4671,7 +4671,7 @@
             "headline": "MOYA — ŁKS",
             "text": "MOYA Radomka Radom — ŁKS Commercecon Łódź, 10.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 3"
+          "tv": "Polsat Sport Fight"
         },
         {
           "id": "r11m3",
@@ -4767,7 +4767,8 @@
           "preview": {
             "headline": "ITA — #VolleyWrocław",
             "text": "ITA TOOLS Stal Mielec — #VolleyWrocław, 19.12.2026, godzina do potwierdzenia."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r12m3",
@@ -4781,7 +4782,8 @@
           "preview": {
             "headline": "PGE — NETLAND",
             "text": "PGE Budowlani Łódź — NETLAND MKS Kalisz, 20.12.2026, godzina do potwierdzenia."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r12m4",
@@ -4795,7 +4797,8 @@
           "preview": {
             "headline": "LOTTO — UNI",
             "text": "LOTTO Chemik Police — UNI Opole, 20.12.2026, godzina do potwierdzenia."
-          }
+          },
+          "tv": "Polsat Sport 1"
         },
         {
           "id": "r12m5",
@@ -4823,7 +4826,8 @@
           "preview": {
             "headline": "KS — ŁKS",
             "text": "KS DevelopRes Rzeszów — ŁKS Commercecon Łódź, 21.12.2026, godz. 20:30."
-          }
+          },
+          "tv": "Polsat Sport 1"
         }
       ]
     },
