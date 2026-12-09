@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:30:00+01:00",
+ "updated": "2026-12-09T10:45:00+01:00",
  "source": {
   "x": "https://x.com/vblineup",
   "site": "https://vblineup.com/women-tauronligakobiet2027"
@@ -550,9 +550,9 @@
          "sets": 4,
          "pts": 1,
          "kills": 0,
-         "att": 0,
-         "killPct": null,
-         "eff": null,
+         "att": 1,
+         "killPct": 0,
+         "eff": 0,
          "blk": 0,
          "ace": 1,
          "err": 3
@@ -623,12 +623,12 @@
         "no": 17,
         "stats": {
          "sets": 4,
-         "pts": 19,
+         "pts": 20,
          "kills": 17,
          "att": 44,
          "killPct": 39,
          "eff": 34,
-         "blk": 2,
+         "blk": 3,
          "ace": 0,
          "err": 5
         },
@@ -663,12 +663,12 @@
         "no": 11,
         "stats": {
          "sets": 4,
-         "pts": 15,
+         "pts": 16,
          "kills": 9,
          "att": 15,
          "killPct": 60,
          "eff": 53,
-         "blk": 5,
+         "blk": 6,
          "ace": 1,
          "err": 2
         },
@@ -734,12 +734,12 @@
         "no": 15,
         "stats": {
          "sets": 3,
-         "pts": 18,
+         "pts": 19,
          "kills": 14,
          "att": 32,
          "killPct": 44,
          "eff": 31,
-         "blk": 2,
+         "blk": 3,
          "ace": 2,
          "err": 3
         },
@@ -774,11 +774,11 @@
         "no": 10,
         "stats": {
          "sets": 3,
-         "pts": 12,
-         "kills": 10,
+         "pts": 11,
+         "kills": 9,
          "att": 22,
-         "killPct": 45,
-         "eff": 27,
+         "killPct": 41,
+         "eff": 23,
          "blk": 2,
          "ace": 0,
          "err": 6
