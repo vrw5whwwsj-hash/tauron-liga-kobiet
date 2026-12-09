@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:45:00+01:00",
+ "updated": "2026-12-09T10:49:13+01:00",
  "source": {
   "x": "https://x.com/vblineup",
   "site": "https://vblineup.com/women-tauronligakobiet2027"
@@ -209,23 +209,23 @@
         "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1646.html"
        },
        "away": {
-        "name": "Elles Dambrink",
+        "name": "Oleksandra Milenko",
         "team": "lks",
-        "pos": "OPP",
-        "no": 15,
+        "pos": "OH",
+        "no": 10,
         "stats": {
          "sets": 3,
-         "pts": 15,
-         "kills": 13,
-         "att": 34,
-         "killPct": 38,
-         "eff": 29,
-         "blk": 2,
-         "ace": 0,
-         "err": 1
+         "pts": 8,
+         "kills": 6,
+         "att": 22,
+         "killPct": 27,
+         "eff": 14,
+         "blk": 1,
+         "ace": 1,
+         "err": 2
         },
-        "photo": "https://www.tauronligakobiet.pl/dl/731284/inline/crop=344x110x1712x2847,scalecrop=315x630/a5765f/Elles_Dambrink.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3185.html"
+        "photo": "https://www.tauronligakobiet.pl/dl/731289/inline/crop=319x156x1659x2833,scalecrop=550x1100/29021b/Oleksandra_Milenko.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3248.html"
        }
       },
       {
