@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-07. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-07",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-09. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-09",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -14,35 +14,35 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "mvp": 4,
           "pts": 4
         },
         {
           "rank": "2",
           "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
+          "team": "",
           "mvp": 3,
           "pts": 3
         },
         {
           "rank": "2",
           "name": "Mika Grbavica",
-          "team": "KS DevelopRes Rzeszów",
+          "team": "",
           "mvp": 3,
           "pts": 3
         },
         {
           "rank": "2",
           "name": "Aleksandra Dudek",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "mvp": 3,
           "pts": 3
         },
         {
           "rank": "2",
           "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
+          "team": "",
           "mvp": 3,
           "pts": 3
         }
@@ -57,7 +57,7 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "pts": 178,
@@ -66,7 +66,7 @@
         {
           "rank": "2",
           "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
+          "team": "",
           "matches": 10,
           "sets": 37,
           "pts": 166,
@@ -75,7 +75,7 @@
         {
           "rank": "3",
           "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
+          "team": "",
           "matches": 10,
           "sets": 36,
           "pts": 164,
@@ -84,7 +84,7 @@
         {
           "rank": "4",
           "name": "Antonia Stautz",
-          "team": "#VolleyWrocław",
+          "team": "",
           "matches": 9,
           "sets": 38,
           "pts": 156,
@@ -93,7 +93,7 @@
         {
           "rank": "4",
           "name": "Oliwia Sieradzka",
-          "team": "LOTTO Chemik Police",
+          "team": "",
           "matches": 9,
           "sets": 37,
           "pts": 156,
@@ -110,7 +110,7 @@
         {
           "rank": "1",
           "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "att": 355,
@@ -120,7 +120,7 @@
         {
           "rank": "2",
           "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
+          "team": "",
           "matches": 10,
           "sets": 36,
           "att": 372,
@@ -130,7 +130,7 @@
         {
           "rank": "3",
           "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
+          "team": "",
           "matches": 10,
           "sets": 37,
           "att": 345,
@@ -140,7 +140,7 @@
         {
           "rank": "3",
           "name": "Oliwia Sieradzka",
-          "team": "LOTTO Chemik Police",
+          "team": "",
           "matches": 9,
           "sets": 37,
           "att": 320,
@@ -150,7 +150,7 @@
         {
           "rank": "5",
           "name": "Antonia Stautz",
-          "team": "#VolleyWrocław",
+          "team": "",
           "matches": 9,
           "sets": 38,
           "att": 418,
@@ -168,16 +168,16 @@
         {
           "rank": "1",
           "name": "Saša Planinšec",
-          "team": "PGE Budowlani Łódź",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "block": 42,
           "perSet": "1,24"
         },
         {
-          "rank": "1",
+          "rank": "2",
           "name": "Kornelia Garita",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "matches": 10,
           "sets": 38,
           "block": 36,
@@ -186,7 +186,7 @@
         {
           "rank": "3",
           "name": "Natalia Dróżdż",
-          "team": "#VolleyWrocław",
+          "team": "",
           "matches": 9,
           "sets": 38,
           "block": 34,
@@ -195,7 +195,7 @@
         {
           "rank": "4",
           "name": "Kateryna Zhylinska",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "matches": 10,
           "sets": 38,
           "block": 33,
@@ -204,7 +204,7 @@
         {
           "rank": "5",
           "name": "Natalia Kecher",
-          "team": "UNI Opole",
+          "team": "",
           "matches": 10,
           "sets": 40,
           "block": 31,
@@ -221,7 +221,7 @@
         {
           "rank": "1",
           "name": "Brigitta Petrenkó",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "matches": 10,
           "sets": 38,
           "ace": 17,
@@ -230,7 +230,7 @@
         {
           "rank": "2",
           "name": "Natalia Mędrzyk",
-          "team": "LOTTO Chemik Police",
+          "team": "",
           "matches": 9,
           "sets": 37,
           "ace": 15,
@@ -239,7 +239,7 @@
         {
           "rank": "3",
           "name": "Kateryna Zhylinska",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "matches": 10,
           "sets": 38,
           "ace": 13,
@@ -248,7 +248,7 @@
         {
           "rank": "4",
           "name": "Sandra Świętoń",
-          "team": "Sokół & Hagric Mogilno",
+          "team": "",
           "matches": 10,
           "sets": 35,
           "ace": 12,
@@ -257,7 +257,7 @@
         {
           "rank": "4",
           "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
+          "team": "",
           "matches": 10,
           "sets": 37,
           "ace": 12,
@@ -274,7 +274,7 @@
         {
           "rank": "1",
           "name": "Anna Pawłowska",
-          "team": "ŁKS Commercecon Łódź",
+          "team": "",
           "matches": 9,
           "sets": 35,
           "n": "77",
@@ -284,7 +284,7 @@
         {
           "rank": "2",
           "name": "Justyna Łysiak",
-          "team": "PGE Budowlani Łódź",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "n": "107",
@@ -294,7 +294,7 @@
         {
           "rank": "3",
           "name": "Marrit Jasper",
-          "team": "KS DevelopRes Rzeszów",
+          "team": "",
           "matches": 8,
           "sets": 30,
           "n": "118",
@@ -304,7 +304,7 @@
         {
           "rank": "4",
           "name": "Julita Molenda",
-          "team": "PGE Budowlani Łódź",
+          "team": "",
           "matches": 4,
           "sets": 6,
           "n": "16",
@@ -314,7 +314,7 @@
         {
           "rank": "5",
           "name": "Pola Nowakowska",
-          "team": "ŁKS Commercecon Łódź",
+          "team": "",
           "matches": 8,
           "sets": 16,
           "n": "85",
@@ -332,7 +332,7 @@
         {
           "rank": "1",
           "name": "Julia Mazur",
-          "team": "#VolleyWrocław",
+          "team": "",
           "matches": 9,
           "sets": 38,
           "digs": 171,
@@ -341,7 +341,7 @@
         {
           "rank": "2",
           "name": "Agata Nowak",
-          "team": "LOTTO Chemik Police",
+          "team": "",
           "matches": 10,
           "sets": 40,
           "digs": 161,
@@ -350,7 +350,7 @@
         {
           "rank": "3",
           "name": "Krystyna Niemtseva",
-          "team": "MOYA Radomka Radom",
+          "team": "",
           "matches": 10,
           "sets": 38,
           "digs": 157,
@@ -359,7 +359,7 @@
         {
           "rank": "4",
           "name": "Alika Lutsenko",
-          "team": "ITA TOOLS STAL Mielec",
+          "team": "",
           "matches": 9,
           "sets": 38,
           "digs": 151,
@@ -368,7 +368,7 @@
         {
           "rank": "5",
           "name": "Justyna Łysiak",
-          "team": "PGE Budowlani Łódź",
+          "team": "",
           "matches": 10,
           "sets": 34,
           "digs": 131,
