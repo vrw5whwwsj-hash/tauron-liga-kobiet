@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-07. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-07",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-11. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-11",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -83,21 +83,21 @@
         },
         {
           "rank": "4",
-          "name": "Antonia Stautz",
-          "team": "#VolleyWrocław",
-          "matches": 9,
-          "sets": 38,
-          "pts": 156,
-          "perSet": "4,11"
+          "name": "Jelena Vulin",
+          "team": "NETLAND MKS Kalisz",
+          "matches": 11,
+          "sets": 36,
+          "pts": 160,
+          "perSet": "4,44"
         },
         {
-          "rank": "4",
-          "name": "Oliwia Sieradzka",
-          "team": "LOTTO Chemik Police",
-          "matches": 9,
-          "sets": 37,
-          "pts": 156,
-          "perSet": "4,22"
+          "rank": "5",
+          "name": "Elles Dambrink",
+          "team": "ŁKS Commercecon Łódź",
+          "matches": 10,
+          "sets": 38,
+          "pts": 158,
+          "perSet": "4,16"
         }
       ]
     },
@@ -119,6 +119,16 @@
         },
         {
           "rank": "2",
+          "name": "Elles Dambrink",
+          "team": "ŁKS Commercecon Łódź",
+          "matches": 10,
+          "sets": 38,
+          "att": 354,
+          "attack": 141,
+          "eff": "27,12%"
+        },
+        {
+          "rank": "3",
           "name": "Karolina Drużkowska",
           "team": "Sokół & Hagric Mogilno",
           "matches": 10,
@@ -128,7 +138,7 @@
           "eff": "23,12%"
         },
         {
-          "rank": "3",
+          "rank": "4",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 10,
@@ -138,7 +148,7 @@
           "eff": "26,96%"
         },
         {
-          "rank": "3",
+          "rank": "4",
           "name": "Oliwia Sieradzka",
           "team": "LOTTO Chemik Police",
           "matches": 9,
@@ -146,16 +156,6 @@
           "att": 320,
           "attack": 139,
           "eff": "29,38%"
-        },
-        {
-          "rank": "5",
-          "name": "Antonia Stautz",
-          "team": "#VolleyWrocław",
-          "matches": 9,
-          "sets": 38,
-          "att": 418,
-          "attack": 137,
-          "eff": "18,42%"
         }
       ]
     },
@@ -175,40 +175,40 @@
           "perSet": "1,24"
         },
         {
-          "rank": "1",
+          "rank": "2",
           "name": "Kornelia Garita",
           "team": "MOYA Radomka Radom",
-          "matches": 10,
-          "sets": 38,
-          "block": 36,
-          "perSet": "0,95"
+          "matches": 11,
+          "sets": 41,
+          "block": 38,
+          "perSet": "0,93"
         },
         {
           "rank": "3",
+          "name": "Natalia Kecher",
+          "team": "UNI Opole",
+          "matches": 11,
+          "sets": 45,
+          "block": 37,
+          "perSet": "0,82"
+        },
+        {
+          "rank": "4",
+          "name": "Kateryna Zhylinska",
+          "team": "MOYA Radomka Radom",
+          "matches": 11,
+          "sets": 41,
+          "block": 34,
+          "perSet": "0,83"
+        },
+        {
+          "rank": "4",
           "name": "Natalia Dróżdż",
           "team": "#VolleyWrocław",
           "matches": 9,
           "sets": 38,
           "block": 34,
           "perSet": "0,89"
-        },
-        {
-          "rank": "4",
-          "name": "Kateryna Zhylinska",
-          "team": "MOYA Radomka Radom",
-          "matches": 10,
-          "sets": 38,
-          "block": 33,
-          "perSet": "0,87"
-        },
-        {
-          "rank": "5",
-          "name": "Natalia Kecher",
-          "team": "UNI Opole",
-          "matches": 10,
-          "sets": 40,
-          "block": 31,
-          "perSet": "0,78"
         }
       ]
     },
@@ -222,10 +222,10 @@
           "rank": "1",
           "name": "Brigitta Petrenkó",
           "team": "MOYA Radomka Radom",
-          "matches": 10,
-          "sets": 38,
+          "matches": 11,
+          "sets": 41,
           "ace": 17,
-          "perSet": "0,45"
+          "perSet": "0,41"
         },
         {
           "rank": "2",
@@ -238,30 +238,30 @@
         },
         {
           "rank": "3",
-          "name": "Kateryna Zhylinska",
-          "team": "MOYA Radomka Radom",
-          "matches": 10,
-          "sets": 38,
-          "ace": 13,
-          "perSet": "0,34"
+          "name": "Gabriela Makarowska-Kulej",
+          "team": "ITA TOOLS Stal Mielec",
+          "matches": 11,
+          "sets": 46,
+          "ace": 14,
+          "perSet": "0,30"
         },
         {
           "rank": "4",
+          "name": "Kateryna Zhylinska",
+          "team": "MOYA Radomka Radom",
+          "matches": 11,
+          "sets": 41,
+          "ace": 13,
+          "perSet": "0,32"
+        },
+        {
+          "rank": "5",
           "name": "Sandra Świętoń",
           "team": "Sokół & Hagric Mogilno",
           "matches": 10,
           "sets": 35,
           "ace": 12,
           "perSet": "0,34"
-        },
-        {
-          "rank": "4",
-          "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
-          "matches": 10,
-          "sets": 37,
-          "ace": 12,
-          "perSet": "0,32"
         }
       ]
     },
@@ -275,11 +275,11 @@
           "rank": "1",
           "name": "Anna Pawłowska",
           "team": "ŁKS Commercecon Łódź",
-          "matches": 9,
-          "sets": 35,
-          "n": "77",
-          "posPct": "59,74%",
-          "perf": "33,77%"
+          "matches": 10,
+          "sets": 38,
+          "n": "87",
+          "posPct": "60,92%",
+          "perf": "33,33%"
         },
         {
           "rank": "2",
@@ -315,11 +315,11 @@
           "rank": "5",
           "name": "Pola Nowakowska",
           "team": "ŁKS Commercecon Łódź",
-          "matches": 8,
-          "sets": 16,
-          "n": "85",
-          "posPct": "52,94%",
-          "perf": "31,76%"
+          "matches": 9,
+          "sets": 19,
+          "n": "103",
+          "posPct": "53,40%",
+          "perf": "32,04%"
         }
       ]
     },
@@ -331,6 +331,15 @@
       "players": [
         {
           "rank": "1",
+          "name": "Krystyna Niemtseva",
+          "team": "MOYA Radomka Radom",
+          "matches": 11,
+          "sets": 41,
+          "digs": 176,
+          "perSet": "4,29"
+        },
+        {
+          "rank": "2",
           "name": "Julia Mazur",
           "team": "#VolleyWrocław",
           "matches": 9,
@@ -339,22 +348,13 @@
           "perSet": "4,50"
         },
         {
-          "rank": "2",
+          "rank": "3",
           "name": "Agata Nowak",
           "team": "LOTTO Chemik Police",
           "matches": 10,
           "sets": 40,
           "digs": 161,
           "perSet": "4,03"
-        },
-        {
-          "rank": "3",
-          "name": "Krystyna Niemtseva",
-          "team": "MOYA Radomka Radom",
-          "matches": 10,
-          "sets": 38,
-          "digs": 157,
-          "perSet": "4,13"
         },
         {
           "rank": "4",
@@ -367,12 +367,12 @@
         },
         {
           "rank": "5",
-          "name": "Justyna Łysiak",
-          "team": "PGE Budowlani Łódź",
+          "name": "Anna Pawłowska",
+          "team": "ŁKS Commercecon Łódź",
           "matches": 10,
-          "sets": 34,
-          "digs": 131,
-          "perSet": "3,85"
+          "sets": 38,
+          "digs": 149,
+          "perSet": "3,92"
         }
       ]
     }
