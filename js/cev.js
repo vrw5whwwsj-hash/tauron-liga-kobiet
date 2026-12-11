@@ -75,7 +75,7 @@ function renderCevGroup(gid) {
       const sc = r ? `${r.score[0]}:${r.score[1]}` : "– : –";
       const st = r && r.sets ? r.sets.map(([a, b]) => `${a}:${b}`).join(", ") : "";
       const tag = r && r.official ? `<span class="tag">oficjalny</span>` : "";
-      const when = fx ? [fx.date, fx.time, fx.venue, fx.tv ? "📺 " + fx.tv : null].filter(Boolean).join(" · ") : "";
+      const when = fx ? [fx.date, fx.time, fx.timeNote ? "(" + fx.timeNote + ")" : null, fx.venue, fx.tv ? "📺 " + fx.tv : null].filter(Boolean).join(" · ") : "";
       return `<article class="card">${when ? `<div class="muted">${when}</div>` : ""}<div class="match"><div class="side">${hn}</div><div class="mid"><strong>${sc}</strong></div><div class="side away">${an}</div></div>${st ? `<div class="muted sets">Sety: ${st}</div>` : ""}${tag}<button type="button" class="ghost cev-pick" data-id="${m.id}">${LANG === "en" ? "Enter score" : LANG === "tr" ? "Sonuç gir" : "Wpisz wynik"}</button></article>`;
     }).join("");
     list.querySelectorAll(".cev-pick").forEach((b) => b.addEventListener("click", () => {

@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-08T20:00:00+01:00",
-  "status": "10. kolejka zakończona: Budowlani 3:1 Chemik (7.12), Kalisz 3:0 BKS. DevelopRes nadal niepokonany (10 zwycięstw). Najbliższa 11. kolejka: 10.12 Kalisz–UNI 17:30 (PS3), Radomka–ŁKS 20:30 (PS Fight); 11.12 Wrocław–BKS 17:30 (PS2); 12.12 DevelopRes–Budowlani 12:00 (PS1). Nowy trener Sokoła: Michal Mašek.",
+  "updatedAt": "2026-12-11T12:18:00+01:00",
+  "status": "11. kolejka w trakcie: Kalisz 3:2 UNI Opole (MVP Jelena Vulin), Radomka 0:3 ŁKS (MVP Pola Nowakowska). DevelopRes nadal niepokonany (29 pkt), ŁKS drugi (27 pkt). Dziś 11.12 Wrocław–BKS 17:30 (PS2); 12.12 DevelopRes–Budowlani 12:00 (PS1); 14.12 Stal Mielec–Sokół 17:30, Chemik–Pałac 19:00. Ailama Cesé zgłoszona do UNI Opole z numerem 26.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -84,7 +84,7 @@
       "short": "STAL MIE",
       "name": "ITA TOOLS Stal Mielec",
       "city": "Mielec",
-      "coach": "",
+      "coach": "Dominik Stanisławczyk",
       "note": "Środek tabeli, walka o play-off.",
       "noteEn": "Mid-table, fighting for the play-offs.",
       "color": "#365314"
@@ -215,14 +215,12 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-08T20:00:00",
-    "checkedBy": "grok",
+    "lastChecked": "2026-12-11T12:18:00",
+    "checkedBy": "unita",
     "sources": [
       "tauronligakobiet.pl",
-      "polsatsport.pl",
-      "siatka.org",
-      "volleybox"
+      "championsleague.cev.eu"
     ],
-    "notes": "10. kolejka zakończona. Budowlani 3:1 Chemik i Kalisz 3:0 BKS potwierdzone na tauronligakobiet.pl i polsatsport.pl. 11. kolejka zaplanowana 10–14.12. Nowy trener Sokoła Michal Mašek z oficjalnego komunikatu. ŁKS–Wrocław z 9. kolejki przełożony na 6.01.2027."
+    "notes": "11. kolejka w trakcie; wyniki czwartkowe i godziny 12. kolejki oraz Pucharu Polski potwierdzone na tauronligakobiet.pl. Cesé nr 26 w składzie UNI na stronie ligi; w składzie CEV jeszcze jej nie ma. VakıfBank–UNI 17.12 o 17:00 czasu polskiego."
   }
 }
