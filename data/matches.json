@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "rounds": [
     {
       "round": 1,
@@ -4641,7 +4641,7 @@
       "round": 11,
       "label": "11. kolejka",
       "window": "10.12–14.12.2026",
-      "status": "zaplanowana",
+      "status": "w trakcie",
       "matches": [
         {
           "id": "r11m1",
@@ -4650,8 +4650,32 @@
           "home": "kal",
           "away": "opo",
           "venue": "Kalisz",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              19
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              25,
+              21
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "score": [
+            3,
+            2
+          ],
           "preview": {
             "headline": "NETLAND — UNI",
             "text": "NETLAND MKS Kalisz — UNI Opole, 10.12.2026, godz. 17:30. Sąsiadów w tabeli dzieli tylko jeden punkt: Opole jest 6. (14 pkt, 5 zwycięstw), Kalisz 7. (13 pkt, 4 zwycięstwa). Beniaminek wygrał ostatnio 3:0 z BKS, a wcześniej przegrał 1:3 w Mielcu. UNI w czterech ostatnich kolejkach ligi wygrało tylko raz, 3:2 ze Stalą Mielec, a w Lidze Mistrzyń ma na koncie dwa zwycięstwa w dwóch meczach. Obie drużyny jeszcze w tym sezonie ze sobą nie grały. Prognoza: UNI Opole 3:1.",
@@ -4676,7 +4700,24 @@
             ],
             "prediction": "3:1"
           },
-          "tv": "Polsat Sport 3"
+          "tv": "Polsat Sport 3",
+          "mvp": "Jelena Vulin",
+          "recap": {
+            "title": "Kalisz 3:2 z UNI Opole. MVP Vulin",
+            "text": "NETLAND MKS Kalisz pokonał UNI Opole 3:2 (25:19, 23:25, 15:25, 25:21, 15:11) w Arenie Kalisz. Gospodynie przegrywały 1:2, ale odwróciły mecz i wygrały tie-break. MVP została Jelena Vulin, która zdobyła 16 punktów. To piąte zwycięstwo beniaminka w sezonie; obie drużyny mają teraz po 15 punktów.",
+            "titleEn": "Kalisz beat UNI Opole 3–2. MVP Vulin",
+            "titleTr": "Kalisz, UNI Opole'yi 3-2 yendi. MVP Vulin",
+            "textEn": "NETLAND MKS Kalisz beat UNI Opole 3–2 (25:19, 23:25, 15:25, 25:21, 15:11) at Arena Kalisz. The hosts trailed 1–2 but turned the match around and won the tie-break. MVP Jelena Vulin scored 16 points. It is the newly promoted side's fifth win of the season; both teams now have 15 points.",
+            "textTr": "NETLAND MKS Kalisz, Arena Kalisz'de UNI Opole'yi 3-2 (25:19, 23:25, 15:25, 25:21, 15:11) yendi. Ev sahibi 1-2 geriye düşmesine rağmen maçı çevirdi ve tie-break'i kazandı. MVP Jelena Vulin 16 sayı yaptı. Bu, yeni çıkan ekibin sezondaki beşinci galibiyeti; iki takımın da artık 15 puanı var.",
+            "source": "https://www.tauronligakobiet.pl/games.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "unita",
+            "checkedAt": "2026-12-11T11:05:00Z"
+          }
         },
         {
           "id": "r11m2",
@@ -4685,8 +4726,24 @@
           "home": "rad",
           "away": "lks",
           "venue": "Radom",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              15,
+              25
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              22,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "MOYA — ŁKS",
             "text": "MOYA Radomka Radom — ŁKS Commercecon Łódź, 10.12.2026, godz. 20:30. Radomka (5. miejsce, 18 pkt, trener Piotr Filipowicz) po słabszym środku rundy wygrała dwa ostatnie mecze, 3:1 z Opolem i 3:0 w Bydgoszczy. ŁKS (3. miejsce, 24 pkt) ma za sobą osiem zwycięstw z rzędu i rozegrał o jeden mecz mniej od rywali, bo spotkanie z #VolleyWrocław przełożono na 6.01.2027. Po wygranej w Radomiu łodzianki mogą awansować na 2. miejsce, jeśli PGE Budowlani przegrają z DevelopResem. W Radomce w rankingach błyszczą Brigitta Petrenkó (17 asów, 1. w lidze) i Kornelia Garita (36 bloków); ŁKS musi radzić sobie bez Suvi Kokkonen, która zerwała więzadło krzyżowe. Prognoza: ŁKS 3:1.",
@@ -4711,7 +4768,24 @@
             ],
             "prediction": "3:1"
           },
-          "tv": "Polsat Sport Fight"
+          "tv": "Polsat Sport Fight",
+          "mvp": "Pola Nowakowska",
+          "recap": {
+            "title": "ŁKS 3:0 w Radomiu. MVP Nowakowska",
+            "text": "MOYA Radomka Radom przegrała z ŁKS Commercecon Łódź 0:3 (15:25, 16:25, 22:25). Łodzianki kontrolowały dwa pierwsze sety i utrzymały przewagę w trzecim, odnosząc dziewiąte zwycięstwo z rzędu w lidze. MVP została Pola Nowakowska (13 pkt, 55% skuteczności ataku, 67% pozytywnego przyjęcia). ŁKS awansował na 2. miejsce z 27 punktami.",
+            "titleEn": "ŁKS win 3–0 in Radom. MVP Nowakowska",
+            "titleTr": "ŁKS, Radom'da 3-0 kazandı. MVP Nowakowska",
+            "textEn": "MOYA Radomka Radom lost to ŁKS Commercecon Łódź 0–3 (15:25, 16:25, 22:25). The visitors controlled the first two sets and held their lead in the third, recording their ninth straight league win. MVP Pola Nowakowska scored 13 points with 55% attack efficiency and 67% positive reception. ŁKS moved up to 2nd place with 27 points.",
+            "textTr": "MOYA Radomka Radom, ŁKS Commercecon Łódź'a 0-3 (15:25, 16:25, 22:25) yenildi. Konuklar ilk iki seti kontrol etti ve üçüncü sette üstünlüğünü koruyarak ligdeki üst üste dokuzuncu galibiyetini aldı. MVP Pola Nowakowska 13 sayı yaptı (%55 hücum, %67 olumlu karşılama). ŁKS 27 puanla 2. sıraya yükseldi.",
+            "source": "https://www.tauronligakobiet.pl/games.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "unita",
+            "checkedAt": "2026-12-11T11:05:00Z"
+          }
         },
         {
           "id": "r11m3",
