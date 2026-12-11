@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:30:00+01:00",
+ "updated": "2026-12-11T12:35:00+01:00",
  "source": {
   "x": "https://x.com/vblineup",
   "site": "https://vblineup.com/women-tauronligakobiet2027"
@@ -906,7 +906,9 @@
          "blk": 1,
          "ace": 0,
          "err": 6
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731791/inline/crop=298x124x1702x2932,scalecrop=315x630/051f2e/ISIDORA_RODI__.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3239.html"
        },
        "away": {
         "name": "Andriana Pavlyk",
@@ -923,7 +925,9 @@
          "blk": 0,
          "ace": 0,
          "err": 9
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731967/inline/crop=337x188x1670x2854,scalecrop=315x630/cf1604/8_---_Andriana_Pavlyk.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3243.html"
        }
       },
       {
@@ -942,7 +946,9 @@
          "blk": 3,
          "ace": 3,
          "err": 2
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731803/inline/crop=284x110x1691x2925,scalecrop=315x630/21a62f/SONIA_KUBACKA.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2199.html"
        },
        "away": {
         "name": "Natalia Kecher",
@@ -959,7 +965,9 @@
          "blk": 6,
          "ace": 1,
          "err": 7
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/730051/inline/crop=337x163x1688x2865,scalecrop=315x630/2e9c1c/31_---_Natalia_Kecher_kopia.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1801.html"
        }
       }
      ]
@@ -1008,7 +1016,9 @@
          "blk": 0,
          "ace": 0,
          "err": 3
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/729382/inline/crop=310x69x1753x2956,scalecrop=315x630/9482cc/_7_Agnieszka_Cur_S__omka.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/64.html"
        },
        "away": {
         "name": "Elles Dambrink",
@@ -1065,7 +1075,9 @@
          "blk": 1,
          "ace": 0,
          "err": 2
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731290/inline/crop=333x160x1641x2772,scalecrop=315x630/6a1c74/Pola_Nowakowska.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2029.html"
        }
       },
       {
@@ -1103,7 +1115,9 @@
          "blk": 5,
          "ace": 0,
          "err": 2
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731282/inline/crop=308x170x1627x2804,scalecrop=315x630/805e83/Anna_Obia__a.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/211.html"
        }
       }
      ]
