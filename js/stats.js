@@ -35,7 +35,10 @@ async function countHit(key) {
   const n = Number(j.value);
   return Number.isFinite(n) ? n : null;
 }
+let visitTracked = false;
 async function trackVisit() {
+  if (visitTracked) { renderStats(); return; }
+  visitTracked = true;
   try {
     if (!sessionStorage.getItem("tlk-visit-counted")) {
       STATS.visits = await countHit(KEY_VISITS);
@@ -51,3 +54,9 @@ async function trackUse() {
   try { STATS.uses = await countHit(KEY_USES); } catch (e) {}
   renderStats();
 }
+
+// Start licznika od razu po wczytaniu pliku: init() w app.js moze skonczyc sie
+// zanim stats.js sie wczyta (dane z cache), wtedy wywolanie trackVisit() tam
+// trafia w nieistniejaca funkcje i licznik nigdy nie startuje.
+renderStats();
+trackVisit();
