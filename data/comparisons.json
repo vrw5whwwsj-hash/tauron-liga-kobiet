@@ -1175,7 +1175,9 @@
          "blk": 0,
          "ace": 0,
          "err": 4
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/563839/inline/crop=661x526x2831x4849,scalecrop=550x1100/3bd83f/10%20-%20Ana%20Bjelica%20.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/155.html"
        },
        "away": {
         "name": "Wiktoria Kowalska",
@@ -1253,7 +1255,9 @@
          "blk": 4,
          "ace": 0,
          "err": 2
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/731934/inline/crop=453x456x1541x2629,scalecrop=550x1100/8a9a25/15_Sobolska-Tarasova_Dominika.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/534.html"
        },
        "away": {
         "name": "Martyna Piotrowska",
@@ -1270,7 +1274,9 @@
          "blk": 7,
          "ace": 0,
          "err": 2
-        }
+        },
+        "photo": "https://www.tauronligakobiet.pl/dl/734363/inline/crop=291x301x1595x2911,scalecrop=550x1100/8b6949/3_PIOTROWSKA_Martyna_new.png",
+        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1567.html"
        }
       }
      ]
