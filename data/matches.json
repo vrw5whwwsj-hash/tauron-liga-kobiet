@@ -4870,8 +4870,24 @@
           "home": "dev",
           "away": "bud",
           "venue": "Rzeszów",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              21,
+              25
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              19,
+              25
+            ]
+          ],
+          "score": [
+            0,
+            3
+          ],
           "preview": {
             "headline": "KS — PGE",
             "text": "KS DevelopRes Rzeszów — PGE Budowlani Łódź, 12.12.2026, godz. 12:00. Hit kolejki: wicemistrzynie Polski kontra mistrzynie. DevelopRes jako jedyny zespół jest w lidze niepokonany (10 zwycięstw, 29 pkt, jeden punkt stracony w 1. kolejce w tie-breaku z ŁKS) i ma pięć punktów przewagi nad Budowlanymi oraz ŁKS. Budowlani (2. miejsce, 24 pkt) wygrali sześć ostatnich meczów, w tym 3:1 z Chemikiem; MVP tego spotkania została Saša Planinšec, która prowadzi w lidze w rankingu bloków (42). W tym sezonie zespoły grały już ze sobą w AL-KO Superpucharze, który DevelopRes wygrał 3:0. Dodatkowy smaczek: rozgrywające zamieniły się klubami, Alicja Grabka przeszła z Łodzi do Rzeszowa, a Katarzyna Wenerska w drugą stronę. Prognoza: DevelopRes 3:1.",
@@ -4896,7 +4912,24 @@
             ],
             "prediction": "3:1"
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Rodica Buterez",
+          "recap": {
+            "title": "Budowlani 3:0 w Rzeszowie. MVP Buterez",
+            "text": "KS DevelopRes Rzeszów przegrał z PGE Budowlanymi Łódź 0:3 (21:25, 24:26, 19:25) w Hali Podpromie (2490 widzów) i poniósł pierwszą porażkę w sezonie. Mistrzynie Polski wygrały końcówkę drugiego seta na przewagi i zgarnęły komplet punktów. MVP została Rodica Buterez, najskuteczniejsza zawodniczka meczu (16 pkt); Aleksandra Kazała dodała 15, Maja Storck 12, a po stronie gospodyń Magdalena Bukovská zdobyła 13 punktów, Marrit Jasper 11. Skuteczność ataku 40%:44%, blok 6:6, asy 2:3. DevelopRes zostaje liderem z 29 punktami, Budowlani mają 27 i tracą do rzeszowianek tylko dwa punkty.",
+            "titleEn": "Budowlani win 3–0 in Rzeszów. MVP Buterez",
+            "titleTr": "Budowlani, Rzeszów'da 3-0 kazandı. MVP Buterez",
+            "textEn": "KS DevelopRes Rzeszów lost to PGE Budowlani Łódź 0–3 (21:25, 24:26, 19:25) at Hala Podpromie (2,490 fans) for their first defeat of the season. The Polish champions took the tight second set in extra points and collected all three points. MVP Rodica Buterez top-scored with 16 points; Aleksandra Kazała added 15 and Maja Storck 12, while Magdalena Bukovská led DevelopRes with 13 and Marrit Jasper scored 11. Attack 40% to 44%, blocks 6–6, aces 2–3. DevelopRes stay top with 29 points, while Budowlani have 27, only two points behind.",
+            "textTr": "KS DevelopRes Rzeszów, Hala Podpromie'de (2490 seyirci) PGE Budowlani Łódź'a 0-3 (21:25, 24:26, 19:25) yenilerek sezonun ilk mağlubiyetini aldı. Polonya şampiyonu, çekişmeli ikinci seti uzatmada kazandı ve üç puanı aldı. MVP Rodica Buterez 16 sayıyla maçın en skoreri oldu; Aleksandra Kazała 15, Maja Storck 12 sayı yaptı; ev sahibinde Magdalena Bukovská 13, Marrit Jasper 11 sayı üretti. Hücum %40 - %44, blok 6-6, servis ası 2-3. DevelopRes 29 puanla liderliğini korurken Budowlani 27 puanla aradaki farkı iki puana indirdi.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105055.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": false,
+            "by": "unita",
+            "checkedAt": "2026-12-12T12:38:00Z"
+          }
         },
         {
           "id": "r11m5",

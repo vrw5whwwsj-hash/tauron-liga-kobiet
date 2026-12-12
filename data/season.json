@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-11T12:18:00+01:00",
-  "status": "11. kolejka w trakcie: Kalisz 3:2 UNI Opole (MVP Jelena Vulin), Radomka 0:3 ŁKS (MVP Pola Nowakowska). DevelopRes nadal niepokonany (29 pkt), ŁKS drugi (27 pkt). Dziś 11.12 Wrocław–BKS 17:30 (PS2); 12.12 DevelopRes–Budowlani 12:00 (PS1); 14.12 Stal Mielec–Sokół 17:30, Chemik–Pałac 19:00. Ailama Cesé zgłoszona do UNI Opole z numerem 26.",
+  "updatedAt": "2026-12-12T13:45:00+01:00",
+  "status": "11. kolejka w trakcie: hit w Rzeszowie dla Budowlanych — DevelopRes 0:3 Budowlani (MVP Rodica Buterez), pierwsza porażka liderek. DevelopRes nadal prowadzi (29 pkt), Budowlani drudzy (27 pkt, tyle samo co ŁKS, który ma mecz zaległy). Wcześniej: Kalisz 3:2 UNI Opole (MVP Jelena Vulin), Radomka 0:3 ŁKS (MVP Pola Nowakowska), Wrocław 3:2 BKS (MVP Julia Mazur). Kolejkę kończą 14.12 Stal Mielec–Sokół (17:30) i Chemik–Pałac (19:00). Ailama Cesé zgłoszona do UNI Opole z numerem 26.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -141,54 +141,54 @@
     }
   ],
   "injuries": [
-      {
-        "player": "Suvi Kokkonen",
-        "team": "ŁKS Commercecon Łódź",
-        "note": "Zerwane więzadło krzyżowe przednie (uraz 3.12 w meczu CEV Challenge Cup z DH Volley Baku). Długa rehabilitacja, nie zagra już w tym sezonie.",
-        "noteEn": "Torn ACL (injured on 3 Dec in the CEV Challenge Cup match against DH Volley Baku). Long rehab ahead; out for the rest of the season.",
-        "noteTr": "Ön çapraz bağ yırtığı (3 Aralık'ta CEV Challenge Cup'ta DH Volley Baku maçında). Uzun bir rehabilitasyon süreci var; sezonu kapattı.",
-        "updated": "2026-12-12"
-      },
-      {
-        "player": "Emilia Kaczmarzyk",
-        "team": "#VolleyWrocław",
-        "note": "Uraz barku okazał się poważniejszy, niż się pierwotnie wydawało — zawodniczka przeszła operację barku i nie zagra już do końca sezonu (komunikat klubu z 4.12). Przed nią rehabilitacja.",
-        "noteEn": "The shoulder injury proved more serious than first thought — she has had shoulder surgery and will miss the rest of the season (club statement of 4 Dec). Rehab ahead.",
-        "noteTr": "Omuz sakatlığı ilk düşünüldüğünden daha ciddi çıktı — omuz ameliyatı oldu ve sezonu kapattı (kulübün 4 Aralık açıklaması). Önünde rehabilitasyon var.",
-        "updated": "2026-12-12"
-      },
-      {
-        "player": "Kertu Laak",
-        "team": "BKS ZGO Bielsko-Biała",
-        "note": "Zerwane więzadła w prawym kolanie (uraz w meczu z Sokołem 19.10). Operacja i kilkumiesięczna rehabilitacja; nadal poza grą.",
-        "noteEn": "Torn ligaments in her right knee (injured against Sokół on 19 Oct). Surgery and several months of rehab; still sidelined.",
-        "noteTr": "Sağ dizde bağ yırtığı (19 Ekim'de Sokół maçında). Ameliyat ve birkaç aylık rehabilitasyon; hâlâ sahalardan uzak.",
-        "updated": "2026-12-12"
-      },
-      {
-        "player": "Aleksandra Gryka",
-        "team": "KS DevelopRes Rzeszów",
-        "note": "Zerwane więzadło krzyżowe przednie w prawym kolanie (uraz 15.04), po operacji. Wciąż w rehabilitacji (ok. 9 miesięcy wg komunikatu poprzedniego klubu), nie wystąpiła jeszcze w tym sezonie; DevelopRes nie podał daty powrotu na parkiet.",
-        "noteEn": "Torn ACL in her right knee (injured 15 April), operated. Still in rehab (about 9 months per her former club), yet to play this season; DevelopRes have not given a return date.",
-        "noteTr": "Sağ dizde ön çapraz bağ yırtığı (15 Nisan), ameliyat oldu. Hâlâ rehabilitasyonda (eski kulübüne göre yaklaşık 9 ay), bu sezon henüz oynamadı; DevelopRes dönüş tarihi vermedi.",
-        "updated": "2026-12-12"
-      },
-      {
-        "player": "Daria Szczyrba",
-        "team": "#VolleyWrocław",
-        "note": "Po zabiegu kolana, kontynuuje rehabilitację i nie wystąpiła jeszcze w tym sezonie. Klub 2.12 życzył jej zdrowia i cierpliwości na drodze powrotu; termin powrotu nie został podany.",
-        "noteEn": "After knee surgery, still in rehab and yet to play this season. On 2 Dec the club wished her health and patience on her road back; no return date given.",
-        "noteTr": "Diz ameliyatı sonrası rehabilitasyonu sürüyor, bu sezon henüz oynamadı. Kulüp 2 Aralık'ta dönüş yolunda sağlık ve sabır diledi; dönüş tarihi açıklanmadı.",
-        "updated": "2026-12-12"
-      },
-      {
-        "player": "Anastazja Hryszczuk",
-        "team": "#VolleyWrocław",
-        "note": "Uraz mięśniowy, trenuje indywidualnie i nie wystąpiła jeszcze w tym sezonie (absencja potwierdzona m.in. 8.11 przed meczem w Bydgoszczy). Termin powrotu nie został podany.",
-        "noteEn": "Muscle injury, training individually and yet to play this season (absence confirmed e.g. on 8 Nov before the Bydgoszcz match). No return date given.",
-        "noteTr": "Kas sakatlığı, bireysel antrenman yapıyor ve bu sezon henüz oynamadı (yokluğu 8 Kasım'da Bydgoszcz maçı öncesinde de doğrulandı). Dönüş tarihi açıklanmadı.",
-        "updated": "2026-12-12"
-      }
+    {
+      "player": "Suvi Kokkonen",
+      "team": "ŁKS Commercecon Łódź",
+      "note": "Zerwane więzadło krzyżowe przednie (uraz 3.12 w meczu CEV Challenge Cup z DH Volley Baku). Długa rehabilitacja, nie zagra już w tym sezonie.",
+      "noteEn": "Torn ACL (injured on 3 Dec in the CEV Challenge Cup match against DH Volley Baku). Long rehab ahead; out for the rest of the season.",
+      "noteTr": "Ön çapraz bağ yırtığı (3 Aralık'ta CEV Challenge Cup'ta DH Volley Baku maçında). Uzun bir rehabilitasyon süreci var; sezonu kapattı.",
+      "updated": "2026-12-12"
+    },
+    {
+      "player": "Emilia Kaczmarzyk",
+      "team": "#VolleyWrocław",
+      "note": "Uraz barku okazał się poważniejszy, niż się pierwotnie wydawało — zawodniczka przeszła operację barku i nie zagra już do końca sezonu (komunikat klubu z 4.12). Przed nią rehabilitacja.",
+      "noteEn": "The shoulder injury proved more serious than first thought — she has had shoulder surgery and will miss the rest of the season (club statement of 4 Dec). Rehab ahead.",
+      "noteTr": "Omuz sakatlığı ilk düşünüldüğünden daha ciddi çıktı — omuz ameliyatı oldu ve sezonu kapattı (kulübün 4 Aralık açıklaması). Önünde rehabilitasyon var.",
+      "updated": "2026-12-12"
+    },
+    {
+      "player": "Kertu Laak",
+      "team": "BKS ZGO Bielsko-Biała",
+      "note": "Zerwane więzadła w prawym kolanie (uraz w meczu z Sokołem 19.10). Operacja i kilkumiesięczna rehabilitacja; nadal poza grą.",
+      "noteEn": "Torn ligaments in her right knee (injured against Sokół on 19 Oct). Surgery and several months of rehab; still sidelined.",
+      "noteTr": "Sağ dizde bağ yırtığı (19 Ekim'de Sokół maçında). Ameliyat ve birkaç aylık rehabilitasyon; hâlâ sahalardan uzak.",
+      "updated": "2026-12-12"
+    },
+    {
+      "player": "Aleksandra Gryka",
+      "team": "KS DevelopRes Rzeszów",
+      "note": "Zerwane więzadło krzyżowe przednie w prawym kolanie (uraz 15.04), po operacji. Wciąż w rehabilitacji (ok. 9 miesięcy wg komunikatu poprzedniego klubu), nie wystąpiła jeszcze w tym sezonie; DevelopRes nie podał daty powrotu na parkiet.",
+      "noteEn": "Torn ACL in her right knee (injured 15 April), operated. Still in rehab (about 9 months per her former club), yet to play this season; DevelopRes have not given a return date.",
+      "noteTr": "Sağ dizde ön çapraz bağ yırtığı (15 Nisan), ameliyat oldu. Hâlâ rehabilitasyonda (eski kulübüne göre yaklaşık 9 ay), bu sezon henüz oynamadı; DevelopRes dönüş tarihi vermedi.",
+      "updated": "2026-12-12"
+    },
+    {
+      "player": "Daria Szczyrba",
+      "team": "#VolleyWrocław",
+      "note": "Po zabiegu kolana, kontynuuje rehabilitację i nie wystąpiła jeszcze w tym sezonie. Klub 2.12 życzył jej zdrowia i cierpliwości na drodze powrotu; termin powrotu nie został podany.",
+      "noteEn": "After knee surgery, still in rehab and yet to play this season. On 2 Dec the club wished her health and patience on her road back; no return date given.",
+      "noteTr": "Diz ameliyatı sonrası rehabilitasyonu sürüyor, bu sezon henüz oynamadı. Kulüp 2 Aralık'ta dönüş yolunda sağlık ve sabır diledi; dönüş tarihi açıklanmadı.",
+      "updated": "2026-12-12"
+    },
+    {
+      "player": "Anastazja Hryszczuk",
+      "team": "#VolleyWrocław",
+      "note": "Uraz mięśniowy, trenuje indywidualnie i nie wystąpiła jeszcze w tym sezonie (absencja potwierdzona m.in. 8.11 przed meczem w Bydgoszczy). Termin powrotu nie został podany.",
+      "noteEn": "Muscle injury, training individually and yet to play this season (absence confirmed e.g. on 8 Nov before the Bydgoszcz match). No return date given.",
+      "noteTr": "Kas sakatlığı, bireysel antrenman yapıyor ve bu sezon henüz oynamadı (yokluğu 8 Kasım'da Bydgoszcz maçı öncesinde de doğrulandı). Dönüş tarihi açıklanmadı.",
+      "updated": "2026-12-12"
+    }
   ],
   "verification": {
     "lastChecked": "2026-12-11T12:18:00",

@@ -1,1287 +1,1438 @@
 {
- "updated": "2026-12-12T05:35:00+01:00",
- "source": {
-  "x": "https://x.com/vblineup",
-  "site": "https://vblineup.com/women-tauronligakobiet2027"
- },
- "rounds": [
-  {
-   "round": 10,
-   "matches": [
-    {
-     "id": "r10m1",
-     "home": "byd",
-     "away": "rad",
-     "date": "2026-12-03",
-     "time": "20:30",
-     "status": "finished",
-     "score": [
-      0,
-      3
-     ],
-     "sets": [
-      [
-       22,
-       25
-      ],
-      [
-       22,
-       25
-      ],
-      [
-       23,
-       25
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/palac-bydgoszcz-vs-radomka-radom-2026-12-03",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105047.html",
-     "mvp": "Aleksandra Dudek",
-     "pairs": [
-      {
-       "home": {
-        "name": "Wiktoria Makarewicz",
-        "team": "byd",
-        "pos": "OH",
-        "no": 12,
-        "stats": {
-         "sets": 3,
-         "pts": 15,
-         "kills": 14,
-         "att": 36,
-         "killPct": 39,
-         "eff": 19,
-         "blk": 0,
-         "ace": 1,
-         "err": 10
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731844/inline/crop=262x92x1691x2946,scalecrop=315x630/6c03d9/12_-_Wiktoria_MAKAREWICZ.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2392.html"
-       },
-       "away": {
-        "name": "Aleksandra Dudek",
-        "team": "rad",
-        "pos": "OH",
-        "no": 8,
-        "stats": {
-         "sets": 3,
-         "pts": 17,
-         "kills": 15,
-         "att": 27,
-         "killPct": 56,
-         "eff": 56,
-         "blk": 1,
-         "ace": 1,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/729383/inline/crop=288x69x1735x2960,scalecrop=315x630/6636f6/_8_Aleksandra_Dudek.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/89.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Marta Pol",
-        "team": "byd",
-        "pos": "MB",
-        "no": 1,
-        "stats": {
-         "sets": 3,
-         "pts": 9,
-         "kills": 8,
-         "att": 15,
-         "killPct": 53,
-         "eff": 33,
-         "blk": 0,
-         "ace": 1,
-         "err": 1
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731839/inline/crop=312x60x1762x2960,scalecrop=315x630/f26e60/1_-_Marta_POL.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1547.html"
-       },
-       "away": {
-        "name": "Kateryna Zhylinska",
-        "team": "rad",
-        "pos": "MB",
-        "no": 3,
-        "stats": {
-         "sets": 3,
-         "pts": 14,
-         "kills": 12,
-         "att": 14,
-         "killPct": 86,
-         "eff": 79,
-         "blk": 1,
-         "ace": 1,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/729379/inline/crop=332x62x1779x2953,scalecrop=315x630/b657f0/_3_Kateryna_Zhylinska.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2856.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r10m2",
-     "home": "mog",
-     "away": "lks",
-     "date": "2026-12-05",
-     "time": "12:00",
-     "status": "finished",
-     "score": [
-      0,
-      3
-     ],
-     "sets": [
-      [
-       18,
-       25
-      ],
-      [
-       21,
-       25
-      ],
-      [
-       17,
-       25
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/sokol-mogilno-vs-lks-lodz-2026-12-06",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105049.html",
-     "mvp": "Elles Dambrink",
-     "pairs": [
-      {
-       "home": {
-        "name": "Karolina Drużkowska",
-        "team": "mog",
-        "pos": "OH",
-        "no": 3,
-        "stats": {
-         "sets": 3,
-         "pts": 20,
-         "kills": 17,
-         "att": 36,
-         "killPct": 47,
-         "eff": 39,
-         "blk": 3,
-         "ace": 0,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730345/inline/crop=340x220x1663x2865,scalecrop=315x630/2173ea/KAROLINA_DRU__KOWSKA.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1088.html"
-       },
-       "away": {
-        "name": "Elles Dambrink",
-        "team": "lks",
-        "pos": "OPP",
-        "no": 15,
-        "stats": {
-         "sets": 3,
-         "pts": 15,
-         "kills": 13,
-         "att": 34,
-         "killPct": 38,
-         "eff": 29,
-         "blk": 2,
-         "ace": 0,
-         "err": 1
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731284/inline/crop=344x110x1712x2847,scalecrop=315x630/a5765f/Elles_Dambrink.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3185.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Melis Durul",
-        "team": "mog",
-        "pos": "OPP",
-        "no": 2,
-        "stats": {
-         "sets": 3,
-         "pts": 11,
-         "kills": 9,
-         "att": 34,
-         "killPct": 26,
-         "eff": 3,
-         "blk": 1,
-         "ace": 1,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730348/inline/crop=340x213x1684x2897,scalecrop=315x630/25efd9/MELIS_DURUL.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1646.html"
-       },
-       "away": {
-        "name": "Oleksandra Milenko",
-        "team": "lks",
-        "pos": "OH",
-        "no": 10,
-        "stats": {
-         "sets": 3,
-         "pts": 8,
-         "kills": 6,
-         "att": 22,
-         "killPct": 27,
-         "eff": 14,
-         "blk": 1,
-         "ace": 1,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731289/inline/crop=319x156x1659x2833,scalecrop=550x1100/29021b/Oleksandra_Milenko.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3248.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Sandra Świętoń",
-        "team": "mog",
-        "pos": "OH",
-        "no": 9,
-        "stats": {
-         "sets": 3,
-         "pts": 3,
-         "kills": 3,
-         "att": 25,
-         "killPct": 12,
-         "eff": -20,
-         "blk": 0,
-         "ace": 0,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730326/inline/crop=330x284x1610x2843,scalecrop=315x630/edc8e6/SANDRA___WIETO__.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2141.html"
-       },
-       "away": {
-        "name": "Regiane Bidias",
-        "team": "lks",
-        "pos": "OH",
-        "no": 5,
-        "stats": {
-         "sets": 3,
-         "pts": 6,
-         "kills": 6,
-         "att": 23,
-         "killPct": 26,
-         "eff": 17,
-         "blk": 0,
-         "ace": 0,
-         "err": 0
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731291/inline/crop=319x213x1659x2889,scalecrop=315x630/a89f35/Regis_Bidias.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2092.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r10m3",
-     "home": "opo",
-     "away": "mie",
-     "date": "2026-12-05",
-     "time": "18:00",
-     "status": "finished",
-     "score": [
-      3,
-      2
-     ],
-     "sets": [
-      [
-       25,
-       27
-      ],
-      [
-       23,
-       25
-      ],
-      [
-       25,
-       22
-      ],
-      [
-       25,
-       23
-      ],
-      [
-       15,
-       13
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/uni-opole-vs-stal-mielec-2026-12-05",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105046.html",
-     "pairs": [
-      {
-       "home": {
-        "name": "Katarzyna Zaroślińska-Król",
-        "team": "opo",
-        "pos": "OPP",
-        "no": 18,
-        "stats": {
-         "sets": 5,
-         "pts": 30,
-         "kills": 28,
-         "att": 54,
-         "killPct": 52,
-         "eff": 37,
-         "blk": 0,
-         "ace": 2,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730046/inline/crop=324x185x1646x2828,scalecrop=315x630/696add/18_---_Katarzyna_Zaro__li__ska-Kr__l_kopia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1136.html"
-       },
-       "away": {
-        "name": "Weronika Sobiczewska",
-        "team": "mie",
-        "pos": "OPP",
-        "no": 8,
-        "stats": {
-         "sets": 5,
-         "pts": 18,
-         "kills": 17,
-         "att": 48,
-         "killPct": 35,
-         "eff": 27,
-         "blk": 1,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/737330/inline/crop=333x121x1734x2921,scalecrop=315x630/91b5f6/WERONIKASOBICZEWSKA.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2372.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Daria Wieczorek",
-        "team": "opo",
-        "pos": "OH",
-        "no": 9,
-        "stats": {
-         "sets": 5,
-         "pts": 6,
-         "kills": 3,
-         "att": 14,
-         "killPct": 21,
-         "eff": 7,
-         "blk": 2,
-         "ace": 1,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730043/inline/crop=337x181x1666x2836,scalecrop=315x630/817aca/9_---_Daria_Wieczorek_kopia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3098.html"
-       },
-       "away": {
-        "name": "Marta Twardoch",
-        "team": "mie",
-        "pos": "OH",
-        "no": 28,
-        "stats": {
-         "sets": 5,
-         "pts": 12,
-         "kills": 8,
-         "att": 26,
-         "killPct": 31,
-         "eff": 12,
-         "blk": 0,
-         "ace": 4,
-         "err": 10
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/737324/inline/crop=287x170x1641x2879,scalecrop=315x630/dbdc8e/MARTATWARDOCH.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3014.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Vasja Filipović",
-        "team": "opo",
-        "pos": "MB",
-        "no": 17,
-        "stats": {
-         "sets": 5,
-         "pts": 19,
-         "kills": 13,
-         "att": 21,
-         "killPct": 62,
-         "eff": 48,
-         "blk": 5,
-         "ace": 1,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731968/inline/crop=312x181x1649x2850,scalecrop=315x630/a8fe50/17_---_Vasja_Filipovi__.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3242.html"
-       },
-       "away": {
-        "name": "Rozalia Moszyńska",
-        "team": "mie",
-        "pos": "MB",
-        "no": 14,
-        "stats": {
-         "sets": 5,
-         "pts": 9,
-         "kills": 5,
-         "att": 11,
-         "killPct": 45,
-         "eff": 36,
-         "blk": 3,
-         "ace": 1,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/737328/inline/crop=316x124x1705x2900,scalecrop=315x630/f80495/ROZALIAMOSZY__SKA.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2682.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r10m4",
-     "home": "wro",
-     "away": "dev",
-     "date": "2026-12-06",
-     "time": "18:00",
-     "status": "finished",
-     "score": [
-      1,
-      3
-     ],
-     "sets": [
-      [
-       16,
-       25
-      ],
-      [
-       15,
-       25
-      ],
-      [
-       25,
-       20
-      ],
-      [
-       20,
-       25
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/volley-wroclaw-vs-developres-rzeszow-2026-12-06",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105048.html",
-     "pairs": [
-      {
-       "home": {
-        "name": "Antonia Stautz",
-        "team": "wro",
-        "pos": "OH",
-        "no": 6,
-        "stats": {
-         "sets": 4,
-         "pts": 23,
-         "kills": 20,
-         "att": 43,
-         "killPct": 47,
-         "eff": 30,
-         "blk": 1,
-         "ace": 2,
-         "err": 9
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731927/inline/crop=478x413x1547x2549,scalecrop=315x630/0b0098/6_Stautz_Antonia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3245.html"
-       },
-       "away": {
-        "name": "Magdalena Bukovská",
-        "team": "dev",
-        "pos": "OH",
-        "no": 17,
-        "stats": {
-         "sets": 4,
-         "pts": 16,
-         "kills": 13,
-         "att": 18,
-         "killPct": 72,
-         "eff": 72,
-         "blk": 1,
-         "ace": 2,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731963/inline/crop=181x67x1630x2966,scalecrop=315x630/beaba9/17._Magdalena_Bukovska.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3197.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Natalia Dróżdż",
-        "team": "wro",
-        "pos": "MB",
-        "no": 16,
-        "stats": {
-         "sets": 4,
-         "pts": 5,
-         "kills": 3,
-         "att": 10,
-         "killPct": 30,
-         "eff": 10,
-         "blk": 2,
-         "ace": 0,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731935/inline/crop=401x326x1578x2677,scalecrop=315x630/e8de4c/16_Dro__z__dz___Natalia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1798.html"
-       },
-       "away": {
-        "name": "Uliana Kotar",
-        "team": "dev",
-        "pos": "MB",
-        "no": 26,
-        "stats": {
-         "sets": 4,
-         "pts": 16,
-         "kills": 9,
-         "att": 16,
-         "killPct": 56,
-         "eff": 38,
-         "blk": 6,
-         "ace": 1,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731965/inline/crop=273x142x1652x2899,scalecrop=315x630/7bef8c/26._Uliana_Kotar.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3196.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Marlena Kowalewska",
-        "team": "wro",
-        "pos": "S",
-        "no": 4,
-        "stats": {
-         "sets": 4,
-         "pts": 1,
-         "kills": 0,
-         "att": 1,
-         "killPct": 0,
-         "eff": 0,
-         "blk": 0,
-         "ace": 1,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731926/inline/crop=425x402x1563x2678,scalecrop=315x630/f95ed5/4_Kowalewska_Marlena.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1530.html"
-       },
-       "away": {
-        "name": "Alicja Grabka",
-        "team": "dev",
-        "pos": "S",
-        "no": 21,
-        "stats": {
-         "sets": 3,
-         "pts": 4,
-         "kills": 2,
-         "att": 3,
-         "killPct": 67,
-         "eff": 67,
-         "blk": 2,
-         "ace": 0,
-         "err": 1
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731964/inline/crop=213x82x1634x2920,scalecrop=315x630/bdff32/21._Alicja_Grabka.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/139.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r10m5",
-     "home": "bud",
-     "away": "che",
-     "date": "2026-12-07",
-     "time": "17:30",
-     "status": "finished",
-     "score": [
-      3,
-      1
-     ],
-     "sets": [
-      [
-       25,
-       15
-      ],
-      [
-       26,
-       28
-      ],
-      [
-       25,
-       17
-      ],
-      [
-       25,
-       10
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/budowlani-lodz-vs-chemik-police-2026-12-07",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105044.html",
-     "mvp": "Saša Planinšec",
-     "pairs": [
-      {
-       "home": {
-        "name": "Maja Storck",
-        "team": "bud",
-        "pos": "OPP",
-        "no": 17,
-        "stats": {
-         "sets": 4,
-         "pts": 20,
-         "kills": 17,
-         "att": 44,
-         "killPct": 39,
-         "eff": 34,
-         "blk": 3,
-         "ace": 0,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731334/inline/crop=401x262x1649x2755,scalecrop=315x630/8381f9/Sesja_Budowlane__12_.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2813.html"
-       },
-       "away": {
-        "name": "Oliwia Sieradzka",
-        "team": "che",
-        "pos": "OPP",
-        "no": 18,
-        "stats": {
-         "sets": 4,
-         "pts": 14,
-         "kills": 13,
-         "att": 45,
-         "killPct": 29,
-         "eff": 16,
-         "blk": 0,
-         "ace": 1,
-         "err": 6
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/733715/inline/crop=284x28x1758x2975,scalecrop=315x630/64961c/sieradzka_oliwia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1877.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Saša Planinšec",
-        "team": "bud",
-        "pos": "MB",
-        "no": 11,
-        "stats": {
-         "sets": 4,
-         "pts": 16,
-         "kills": 9,
-         "att": 15,
-         "killPct": 60,
-         "eff": 53,
-         "blk": 6,
-         "ace": 1,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731326/inline/crop=333x191x1627x2776,scalecrop=315x630/1cbeaf/Sesja_Budowlane__2_.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2622.html"
-       },
-       "away": {
-        "name": "Maja Koput",
-        "team": "che",
-        "pos": "MB",
-        "no": 23,
-        "stats": {
-         "sets": 4,
-         "pts": 7,
-         "kills": 6,
-         "att": 11,
-         "killPct": 55,
-         "eff": 36,
-         "blk": 1,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/733723/inline/crop=273x28x1741x2964,scalecrop=315x630/1b616a/koput_maja.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2851.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r10m6",
-     "home": "kal",
-     "away": "bks",
-     "date": "2026-12-07",
-     "time": "20:30",
-     "status": "finished",
-     "score": [
-      3,
-      0
-     ],
-     "sets": [
-      [
-       25,
-       21
-      ],
-      [
-       25,
-       23
-      ],
-      [
-       25,
-       23
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/mks-kalisz-vs-bks-bielsko-biala-2026-12-07",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105045.html",
-     "mvp": "Zuzanna Kuligowska",
-     "pairs": [
-      {
-       "home": {
-        "name": "Jelena Vulin",
-        "team": "kal",
-        "pos": "OPP",
-        "no": 15,
-        "stats": {
-         "sets": 3,
-         "pts": 19,
-         "kills": 14,
-         "att": 32,
-         "killPct": 44,
-         "eff": 31,
-         "blk": 3,
-         "ace": 2,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731793/inline/crop=323x124x1712x2904,scalecrop=315x630/3e7280/JELENA_VULIN.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3238.html"
-       },
-       "away": {
-        "name": "Wiktoria Kowalska",
-        "team": "bks",
-        "pos": "OPP",
-        "no": 78,
-        "stats": {
-         "sets": 3,
-         "pts": 10,
-         "kills": 8,
-         "att": 17,
-         "killPct": 47,
-         "eff": 29,
-         "blk": 1,
-         "ace": 1,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/744952/inline/crop=350x237x1665x2868,scalecrop=315x630/f25840/78_KOWALSKA_Wiktoria.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2390.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Zuzanna Kuligowska",
-        "team": "kal",
-        "pos": "OH",
-        "no": 10,
-        "stats": {
-         "sets": 3,
-         "pts": 11,
-         "kills": 9,
-         "att": 22,
-         "killPct": 41,
-         "eff": 23,
-         "blk": 2,
-         "ace": 0,
-         "err": 6
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731804/inline/crop=340x131x1712x2875,scalecrop=315x630/486d5a/ZUZANNA_KULIGOWSKA.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2462.html"
-       },
-       "away": {
-        "name": "Iris Vos",
-        "team": "bks",
-        "pos": "OH",
-        "no": 6,
-        "stats": {
-         "sets": 3,
-         "pts": 11,
-         "kills": 10,
-         "att": 26,
-         "killPct": 38,
-         "eff": 23,
-         "blk": 1,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/734366/inline/crop=362x312x1617x2826,scalecrop=315x630/253aab/6_VOS_Iris_new.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3244.html"
-       }
-      }
-     ]
-    }
-   ]
+  "updated": "2026-12-12T13:45:00+01:00",
+  "source": {
+    "x": "https://x.com/vblineup",
+    "site": "https://vblineup.com/women-tauronligakobiet2027"
   },
-  {
-   "round": 11,
-   "matches": [
+  "rounds": [
     {
-     "id": "r11m1",
-     "home": "kal",
-     "away": "opo",
-     "date": "2026-12-10",
-     "time": "17:30",
-     "status": "finished",
-     "score": [
-      3,
-      2
-     ],
-     "sets": [
-      [
-       25,
-       19
-      ],
-      [
-       23,
-       25
-      ],
-      [
-       15,
-       25
-      ],
-      [
-       25,
-       21
-      ],
-      [
-       15,
-       11
+      "round": 10,
+      "matches": [
+        {
+          "id": "r10m1",
+          "home": "byd",
+          "away": "rad",
+          "date": "2026-12-03",
+          "time": "20:30",
+          "status": "finished",
+          "score": [
+            0,
+            3
+          ],
+          "sets": [
+            [
+              22,
+              25
+            ],
+            [
+              22,
+              25
+            ],
+            [
+              23,
+              25
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/palac-bydgoszcz-vs-radomka-radom-2026-12-03",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105047.html",
+          "mvp": "Aleksandra Dudek",
+          "pairs": [
+            {
+              "home": {
+                "name": "Wiktoria Makarewicz",
+                "team": "byd",
+                "pos": "OH",
+                "no": 12,
+                "stats": {
+                  "sets": 3,
+                  "pts": 15,
+                  "kills": 14,
+                  "att": 36,
+                  "killPct": 39,
+                  "eff": 19,
+                  "blk": 0,
+                  "ace": 1,
+                  "err": 10
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731844/inline/crop=262x92x1691x2946,scalecrop=315x630/6c03d9/12_-_Wiktoria_MAKAREWICZ.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2392.html"
+              },
+              "away": {
+                "name": "Aleksandra Dudek",
+                "team": "rad",
+                "pos": "OH",
+                "no": 8,
+                "stats": {
+                  "sets": 3,
+                  "pts": 17,
+                  "kills": 15,
+                  "att": 27,
+                  "killPct": 56,
+                  "eff": 56,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/729383/inline/crop=288x69x1735x2960,scalecrop=315x630/6636f6/_8_Aleksandra_Dudek.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/89.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Marta Pol",
+                "team": "byd",
+                "pos": "MB",
+                "no": 1,
+                "stats": {
+                  "sets": 3,
+                  "pts": 9,
+                  "kills": 8,
+                  "att": 15,
+                  "killPct": 53,
+                  "eff": 33,
+                  "blk": 0,
+                  "ace": 1,
+                  "err": 1
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731839/inline/crop=312x60x1762x2960,scalecrop=315x630/f26e60/1_-_Marta_POL.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1547.html"
+              },
+              "away": {
+                "name": "Kateryna Zhylinska",
+                "team": "rad",
+                "pos": "MB",
+                "no": 3,
+                "stats": {
+                  "sets": 3,
+                  "pts": 14,
+                  "kills": 12,
+                  "att": 14,
+                  "killPct": 86,
+                  "eff": 79,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/729379/inline/crop=332x62x1779x2953,scalecrop=315x630/b657f0/_3_Kateryna_Zhylinska.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2856.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r10m2",
+          "home": "mog",
+          "away": "lks",
+          "date": "2026-12-05",
+          "time": "12:00",
+          "status": "finished",
+          "score": [
+            0,
+            3
+          ],
+          "sets": [
+            [
+              18,
+              25
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              17,
+              25
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/sokol-mogilno-vs-lks-lodz-2026-12-06",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105049.html",
+          "mvp": "Elles Dambrink",
+          "pairs": [
+            {
+              "home": {
+                "name": "Karolina Drużkowska",
+                "team": "mog",
+                "pos": "OH",
+                "no": 3,
+                "stats": {
+                  "sets": 3,
+                  "pts": 20,
+                  "kills": 17,
+                  "att": 36,
+                  "killPct": 47,
+                  "eff": 39,
+                  "blk": 3,
+                  "ace": 0,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730345/inline/crop=340x220x1663x2865,scalecrop=315x630/2173ea/KAROLINA_DRU__KOWSKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1088.html"
+              },
+              "away": {
+                "name": "Elles Dambrink",
+                "team": "lks",
+                "pos": "OPP",
+                "no": 15,
+                "stats": {
+                  "sets": 3,
+                  "pts": 15,
+                  "kills": 13,
+                  "att": 34,
+                  "killPct": 38,
+                  "eff": 29,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 1
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731284/inline/crop=344x110x1712x2847,scalecrop=315x630/a5765f/Elles_Dambrink.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3185.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Melis Durul",
+                "team": "mog",
+                "pos": "OPP",
+                "no": 2,
+                "stats": {
+                  "sets": 3,
+                  "pts": 11,
+                  "kills": 9,
+                  "att": 34,
+                  "killPct": 26,
+                  "eff": 3,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730348/inline/crop=340x213x1684x2897,scalecrop=315x630/25efd9/MELIS_DURUL.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1646.html"
+              },
+              "away": {
+                "name": "Oleksandra Milenko",
+                "team": "lks",
+                "pos": "OH",
+                "no": 10,
+                "stats": {
+                  "sets": 3,
+                  "pts": 8,
+                  "kills": 6,
+                  "att": 22,
+                  "killPct": 27,
+                  "eff": 14,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731289/inline/crop=319x156x1659x2833,scalecrop=550x1100/29021b/Oleksandra_Milenko.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3248.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Sandra Świętoń",
+                "team": "mog",
+                "pos": "OH",
+                "no": 9,
+                "stats": {
+                  "sets": 3,
+                  "pts": 3,
+                  "kills": 3,
+                  "att": 25,
+                  "killPct": 12,
+                  "eff": -20,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730326/inline/crop=330x284x1610x2843,scalecrop=315x630/edc8e6/SANDRA___WIETO__.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2141.html"
+              },
+              "away": {
+                "name": "Regiane Bidias",
+                "team": "lks",
+                "pos": "OH",
+                "no": 5,
+                "stats": {
+                  "sets": 3,
+                  "pts": 6,
+                  "kills": 6,
+                  "att": 23,
+                  "killPct": 26,
+                  "eff": 17,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 0
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731291/inline/crop=319x213x1659x2889,scalecrop=315x630/a89f35/Regis_Bidias.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2092.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r10m3",
+          "home": "opo",
+          "away": "mie",
+          "date": "2026-12-05",
+          "time": "18:00",
+          "status": "finished",
+          "score": [
+            3,
+            2
+          ],
+          "sets": [
+            [
+              25,
+              27
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              25,
+              22
+            ],
+            [
+              25,
+              23
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/uni-opole-vs-stal-mielec-2026-12-05",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105046.html",
+          "pairs": [
+            {
+              "home": {
+                "name": "Katarzyna Zaroślińska-Król",
+                "team": "opo",
+                "pos": "OPP",
+                "no": 18,
+                "stats": {
+                  "sets": 5,
+                  "pts": 30,
+                  "kills": 28,
+                  "att": 54,
+                  "killPct": 52,
+                  "eff": 37,
+                  "blk": 0,
+                  "ace": 2,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730046/inline/crop=324x185x1646x2828,scalecrop=315x630/696add/18_---_Katarzyna_Zaro__li__ska-Kr__l_kopia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1136.html"
+              },
+              "away": {
+                "name": "Weronika Sobiczewska",
+                "team": "mie",
+                "pos": "OPP",
+                "no": 8,
+                "stats": {
+                  "sets": 5,
+                  "pts": 18,
+                  "kills": 17,
+                  "att": 48,
+                  "killPct": 35,
+                  "eff": 27,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737330/inline/crop=333x121x1734x2921,scalecrop=315x630/91b5f6/WERONIKASOBICZEWSKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2372.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Daria Wieczorek",
+                "team": "opo",
+                "pos": "OH",
+                "no": 9,
+                "stats": {
+                  "sets": 5,
+                  "pts": 6,
+                  "kills": 3,
+                  "att": 14,
+                  "killPct": 21,
+                  "eff": 7,
+                  "blk": 2,
+                  "ace": 1,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730043/inline/crop=337x181x1666x2836,scalecrop=315x630/817aca/9_---_Daria_Wieczorek_kopia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3098.html"
+              },
+              "away": {
+                "name": "Marta Twardoch",
+                "team": "mie",
+                "pos": "OH",
+                "no": 28,
+                "stats": {
+                  "sets": 5,
+                  "pts": 12,
+                  "kills": 8,
+                  "att": 26,
+                  "killPct": 31,
+                  "eff": 12,
+                  "blk": 0,
+                  "ace": 4,
+                  "err": 10
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737324/inline/crop=287x170x1641x2879,scalecrop=315x630/dbdc8e/MARTATWARDOCH.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3014.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Vasja Filipović",
+                "team": "opo",
+                "pos": "MB",
+                "no": 17,
+                "stats": {
+                  "sets": 5,
+                  "pts": 19,
+                  "kills": 13,
+                  "att": 21,
+                  "killPct": 62,
+                  "eff": 48,
+                  "blk": 5,
+                  "ace": 1,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731968/inline/crop=312x181x1649x2850,scalecrop=315x630/a8fe50/17_---_Vasja_Filipovi__.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3242.html"
+              },
+              "away": {
+                "name": "Rozalia Moszyńska",
+                "team": "mie",
+                "pos": "MB",
+                "no": 14,
+                "stats": {
+                  "sets": 5,
+                  "pts": 9,
+                  "kills": 5,
+                  "att": 11,
+                  "killPct": 45,
+                  "eff": 36,
+                  "blk": 3,
+                  "ace": 1,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737328/inline/crop=316x124x1705x2900,scalecrop=315x630/f80495/ROZALIAMOSZY__SKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2682.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r10m4",
+          "home": "wro",
+          "away": "dev",
+          "date": "2026-12-06",
+          "time": "18:00",
+          "status": "finished",
+          "score": [
+            1,
+            3
+          ],
+          "sets": [
+            [
+              16,
+              25
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              25,
+              20
+            ],
+            [
+              20,
+              25
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/volley-wroclaw-vs-developres-rzeszow-2026-12-06",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105048.html",
+          "pairs": [
+            {
+              "home": {
+                "name": "Antonia Stautz",
+                "team": "wro",
+                "pos": "OH",
+                "no": 6,
+                "stats": {
+                  "sets": 4,
+                  "pts": 23,
+                  "kills": 20,
+                  "att": 43,
+                  "killPct": 47,
+                  "eff": 30,
+                  "blk": 1,
+                  "ace": 2,
+                  "err": 9
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731927/inline/crop=478x413x1547x2549,scalecrop=315x630/0b0098/6_Stautz_Antonia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3245.html"
+              },
+              "away": {
+                "name": "Magdalena Bukovská",
+                "team": "dev",
+                "pos": "OH",
+                "no": 17,
+                "stats": {
+                  "sets": 4,
+                  "pts": 16,
+                  "kills": 13,
+                  "att": 18,
+                  "killPct": 72,
+                  "eff": 72,
+                  "blk": 1,
+                  "ace": 2,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731963/inline/crop=181x67x1630x2966,scalecrop=315x630/beaba9/17._Magdalena_Bukovska.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3197.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Natalia Dróżdż",
+                "team": "wro",
+                "pos": "MB",
+                "no": 16,
+                "stats": {
+                  "sets": 4,
+                  "pts": 5,
+                  "kills": 3,
+                  "att": 10,
+                  "killPct": 30,
+                  "eff": 10,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731935/inline/crop=401x326x1578x2677,scalecrop=315x630/e8de4c/16_Dro__z__dz___Natalia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1798.html"
+              },
+              "away": {
+                "name": "Uliana Kotar",
+                "team": "dev",
+                "pos": "MB",
+                "no": 26,
+                "stats": {
+                  "sets": 4,
+                  "pts": 16,
+                  "kills": 9,
+                  "att": 16,
+                  "killPct": 56,
+                  "eff": 38,
+                  "blk": 6,
+                  "ace": 1,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731965/inline/crop=273x142x1652x2899,scalecrop=315x630/7bef8c/26._Uliana_Kotar.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3196.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Marlena Kowalewska",
+                "team": "wro",
+                "pos": "S",
+                "no": 4,
+                "stats": {
+                  "sets": 4,
+                  "pts": 1,
+                  "kills": 0,
+                  "att": 1,
+                  "killPct": 0,
+                  "eff": 0,
+                  "blk": 0,
+                  "ace": 1,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731926/inline/crop=425x402x1563x2678,scalecrop=315x630/f95ed5/4_Kowalewska_Marlena.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1530.html"
+              },
+              "away": {
+                "name": "Alicja Grabka",
+                "team": "dev",
+                "pos": "S",
+                "no": 21,
+                "stats": {
+                  "sets": 3,
+                  "pts": 4,
+                  "kills": 2,
+                  "att": 3,
+                  "killPct": 67,
+                  "eff": 67,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 1
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731964/inline/crop=213x82x1634x2920,scalecrop=315x630/bdff32/21._Alicja_Grabka.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/139.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r10m5",
+          "home": "bud",
+          "away": "che",
+          "date": "2026-12-07",
+          "time": "17:30",
+          "status": "finished",
+          "score": [
+            3,
+            1
+          ],
+          "sets": [
+            [
+              25,
+              15
+            ],
+            [
+              26,
+              28
+            ],
+            [
+              25,
+              17
+            ],
+            [
+              25,
+              10
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/budowlani-lodz-vs-chemik-police-2026-12-07",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105044.html",
+          "mvp": "Saša Planinšec",
+          "pairs": [
+            {
+              "home": {
+                "name": "Maja Storck",
+                "team": "bud",
+                "pos": "OPP",
+                "no": 17,
+                "stats": {
+                  "sets": 4,
+                  "pts": 20,
+                  "kills": 17,
+                  "att": 44,
+                  "killPct": 39,
+                  "eff": 34,
+                  "blk": 3,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731334/inline/crop=401x262x1649x2755,scalecrop=315x630/8381f9/Sesja_Budowlane__12_.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2813.html"
+              },
+              "away": {
+                "name": "Oliwia Sieradzka",
+                "team": "che",
+                "pos": "OPP",
+                "no": 18,
+                "stats": {
+                  "sets": 4,
+                  "pts": 14,
+                  "kills": 13,
+                  "att": 45,
+                  "killPct": 29,
+                  "eff": 16,
+                  "blk": 0,
+                  "ace": 1,
+                  "err": 6
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/733715/inline/crop=284x28x1758x2975,scalecrop=315x630/64961c/sieradzka_oliwia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1877.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Saša Planinšec",
+                "team": "bud",
+                "pos": "MB",
+                "no": 11,
+                "stats": {
+                  "sets": 4,
+                  "pts": 16,
+                  "kills": 9,
+                  "att": 15,
+                  "killPct": 60,
+                  "eff": 53,
+                  "blk": 6,
+                  "ace": 1,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731326/inline/crop=333x191x1627x2776,scalecrop=315x630/1cbeaf/Sesja_Budowlane__2_.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2622.html"
+              },
+              "away": {
+                "name": "Maja Koput",
+                "team": "che",
+                "pos": "MB",
+                "no": 23,
+                "stats": {
+                  "sets": 4,
+                  "pts": 7,
+                  "kills": 6,
+                  "att": 11,
+                  "killPct": 55,
+                  "eff": 36,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/733723/inline/crop=273x28x1741x2964,scalecrop=315x630/1b616a/koput_maja.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2851.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r10m6",
+          "home": "kal",
+          "away": "bks",
+          "date": "2026-12-07",
+          "time": "20:30",
+          "status": "finished",
+          "score": [
+            3,
+            0
+          ],
+          "sets": [
+            [
+              25,
+              21
+            ],
+            [
+              25,
+              23
+            ],
+            [
+              25,
+              23
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/mks-kalisz-vs-bks-bielsko-biala-2026-12-07",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105045.html",
+          "mvp": "Zuzanna Kuligowska",
+          "pairs": [
+            {
+              "home": {
+                "name": "Jelena Vulin",
+                "team": "kal",
+                "pos": "OPP",
+                "no": 15,
+                "stats": {
+                  "sets": 3,
+                  "pts": 19,
+                  "kills": 14,
+                  "att": 32,
+                  "killPct": 44,
+                  "eff": 31,
+                  "blk": 3,
+                  "ace": 2,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731793/inline/crop=323x124x1712x2904,scalecrop=315x630/3e7280/JELENA_VULIN.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3238.html"
+              },
+              "away": {
+                "name": "Wiktoria Kowalska",
+                "team": "bks",
+                "pos": "OPP",
+                "no": 78,
+                "stats": {
+                  "sets": 3,
+                  "pts": 10,
+                  "kills": 8,
+                  "att": 17,
+                  "killPct": 47,
+                  "eff": 29,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/744952/inline/crop=350x237x1665x2868,scalecrop=315x630/f25840/78_KOWALSKA_Wiktoria.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2390.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Zuzanna Kuligowska",
+                "team": "kal",
+                "pos": "OH",
+                "no": 10,
+                "stats": {
+                  "sets": 3,
+                  "pts": 11,
+                  "kills": 9,
+                  "att": 22,
+                  "killPct": 41,
+                  "eff": 23,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 6
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731804/inline/crop=340x131x1712x2875,scalecrop=315x630/486d5a/ZUZANNA_KULIGOWSKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2462.html"
+              },
+              "away": {
+                "name": "Iris Vos",
+                "team": "bks",
+                "pos": "OH",
+                "no": 6,
+                "stats": {
+                  "sets": 3,
+                  "pts": 11,
+                  "kills": 10,
+                  "att": 26,
+                  "killPct": 38,
+                  "eff": 23,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/734366/inline/crop=362x312x1617x2826,scalecrop=315x630/253aab/6_VOS_Iris_new.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3244.html"
+              }
+            }
+          ]
+        }
       ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/mks-kalisz-vs-uni-opole-2026-12-10",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105050.html",
-     "mvp": "Jelena Vulin",
-     "pairs": [
-      {
-       "home": {
-        "name": "Jelena Vulin",
-        "team": "kal",
-        "pos": "OPP",
-        "no": 15,
-        "stats": {
-         "sets": 5,
-         "pts": 18,
-         "kills": 16,
-         "att": 32,
-         "killPct": 50,
-         "eff": 41,
-         "blk": 1,
-         "ace": 1,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731793/inline/crop=323x124x1712x2904,scalecrop=315x630/3e7280/JELENA_VULIN.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3238.html"
-       },
-       "away": {
-        "name": "Katarzyna Zaroślińska-Król",
-        "team": "opo",
-        "pos": "OPP",
-        "no": 18,
-        "stats": {
-         "sets": 5,
-         "pts": 19,
-         "kills": 18,
-         "att": 46,
-         "killPct": 39,
-         "eff": 22,
-         "blk": 1,
-         "ace": 0,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730046/inline/crop=324x185x1646x2828,scalecrop=315x630/696add/18_---_Katarzyna_Zaro__li__ska-Kr__l_kopia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1136.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Isidora Rodić",
-        "team": "kal",
-        "pos": "OH",
-        "no": 4,
-        "stats": {
-         "sets": 5,
-         "pts": 15,
-         "kills": 14,
-         "att": 42,
-         "killPct": 33,
-         "eff": 19,
-         "blk": 1,
-         "ace": 0,
-         "err": 6
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731791/inline/crop=298x124x1702x2932,scalecrop=315x630/051f2e/ISIDORA_RODI__.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3239.html"
-       },
-       "away": {
-        "name": "Andriana Pavlyk",
-        "team": "opo",
-        "pos": "OH",
-        "no": 8,
-        "stats": {
-         "sets": 5,
-         "pts": 15,
-         "kills": 15,
-         "att": 34,
-         "killPct": 44,
-         "eff": 26,
-         "blk": 0,
-         "ace": 0,
-         "err": 9
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731967/inline/crop=337x188x1670x2854,scalecrop=315x630/cf1604/8_---_Andriana_Pavlyk.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3243.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Sonia Kubacka",
-        "team": "kal",
-        "pos": "MB",
-        "no": 21,
-        "stats": {
-         "sets": 5,
-         "pts": 12,
-         "kills": 6,
-         "att": 12,
-         "killPct": 50,
-         "eff": 50,
-         "blk": 3,
-         "ace": 3,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731803/inline/crop=284x110x1691x2925,scalecrop=315x630/21a62f/SONIA_KUBACKA.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2199.html"
-       },
-       "away": {
-        "name": "Natalia Kecher",
-        "team": "opo",
-        "pos": "MB",
-        "no": 31,
-        "stats": {
-         "sets": 5,
-         "pts": 15,
-         "kills": 8,
-         "att": 20,
-         "killPct": 40,
-         "eff": 25,
-         "blk": 6,
-         "ace": 1,
-         "err": 7
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/730051/inline/crop=337x163x1688x2865,scalecrop=315x630/2e9c1c/31_---_Natalia_Kecher_kopia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1801.html"
-       }
-      }
-     ]
     },
     {
-     "id": "r11m2",
-     "home": "rad",
-     "away": "lks",
-     "date": "2026-12-10",
-     "time": "20:30",
-     "status": "finished",
-     "score": [
-      0,
-      3
-     ],
-     "sets": [
-      [
-       15,
-       25
-      ],
-      [
-       16,
-       25
-      ],
-      [
-       22,
-       25
+      "round": 11,
+      "matches": [
+        {
+          "id": "r11m1",
+          "home": "kal",
+          "away": "opo",
+          "date": "2026-12-10",
+          "time": "17:30",
+          "status": "finished",
+          "score": [
+            3,
+            2
+          ],
+          "sets": [
+            [
+              25,
+              19
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              15,
+              25
+            ],
+            [
+              25,
+              21
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/mks-kalisz-vs-uni-opole-2026-12-10",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105050.html",
+          "mvp": "Jelena Vulin",
+          "pairs": [
+            {
+              "home": {
+                "name": "Jelena Vulin",
+                "team": "kal",
+                "pos": "OPP",
+                "no": 15,
+                "stats": {
+                  "sets": 5,
+                  "pts": 18,
+                  "kills": 16,
+                  "att": 32,
+                  "killPct": 50,
+                  "eff": 41,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731793/inline/crop=323x124x1712x2904,scalecrop=315x630/3e7280/JELENA_VULIN.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3238.html"
+              },
+              "away": {
+                "name": "Katarzyna Zaroślińska-Król",
+                "team": "opo",
+                "pos": "OPP",
+                "no": 18,
+                "stats": {
+                  "sets": 5,
+                  "pts": 19,
+                  "kills": 18,
+                  "att": 46,
+                  "killPct": 39,
+                  "eff": 22,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730046/inline/crop=324x185x1646x2828,scalecrop=315x630/696add/18_---_Katarzyna_Zaro__li__ska-Kr__l_kopia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1136.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Isidora Rodić",
+                "team": "kal",
+                "pos": "OH",
+                "no": 4,
+                "stats": {
+                  "sets": 5,
+                  "pts": 15,
+                  "kills": 14,
+                  "att": 42,
+                  "killPct": 33,
+                  "eff": 19,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 6
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731791/inline/crop=298x124x1702x2932,scalecrop=315x630/051f2e/ISIDORA_RODI__.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3239.html"
+              },
+              "away": {
+                "name": "Andriana Pavlyk",
+                "team": "opo",
+                "pos": "OH",
+                "no": 8,
+                "stats": {
+                  "sets": 5,
+                  "pts": 15,
+                  "kills": 15,
+                  "att": 34,
+                  "killPct": 44,
+                  "eff": 26,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 9
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731967/inline/crop=337x188x1670x2854,scalecrop=315x630/cf1604/8_---_Andriana_Pavlyk.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3243.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Sonia Kubacka",
+                "team": "kal",
+                "pos": "MB",
+                "no": 21,
+                "stats": {
+                  "sets": 5,
+                  "pts": 12,
+                  "kills": 6,
+                  "att": 12,
+                  "killPct": 50,
+                  "eff": 50,
+                  "blk": 3,
+                  "ace": 3,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731803/inline/crop=284x110x1691x2925,scalecrop=315x630/21a62f/SONIA_KUBACKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2199.html"
+              },
+              "away": {
+                "name": "Natalia Kecher",
+                "team": "opo",
+                "pos": "MB",
+                "no": 31,
+                "stats": {
+                  "sets": 5,
+                  "pts": 15,
+                  "kills": 8,
+                  "att": 20,
+                  "killPct": 40,
+                  "eff": 25,
+                  "blk": 6,
+                  "ace": 1,
+                  "err": 7
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730051/inline/crop=337x163x1688x2865,scalecrop=315x630/2e9c1c/31_---_Natalia_Kecher_kopia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1801.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r11m2",
+          "home": "rad",
+          "away": "lks",
+          "date": "2026-12-10",
+          "time": "20:30",
+          "status": "finished",
+          "score": [
+            0,
+            3
+          ],
+          "sets": [
+            [
+              15,
+              25
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              22,
+              25
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/radomka-radom-vs-lks-lodz-2026-12-10",
+          "mvp": "Pola Nowakowska",
+          "pairs": [
+            {
+              "home": {
+                "name": "Agnieszka Cur-Słomka",
+                "team": "rad",
+                "pos": "OPP",
+                "no": 7,
+                "stats": {
+                  "sets": 3,
+                  "pts": 9,
+                  "kills": 9,
+                  "att": 20,
+                  "killPct": 45,
+                  "eff": 25,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/729382/inline/crop=310x69x1753x2956,scalecrop=315x630/9482cc/_7_Agnieszka_Cur_S__omka.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/64.html"
+              },
+              "away": {
+                "name": "Elles Dambrink",
+                "team": "lks",
+                "pos": "OPP",
+                "no": 15,
+                "stats": {
+                  "sets": 3,
+                  "pts": 10,
+                  "kills": 7,
+                  "att": 26,
+                  "killPct": 27,
+                  "eff": 8,
+                  "blk": 2,
+                  "ace": 1,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731284/inline/crop=344x110x1712x2847,scalecrop=315x630/a5765f/Elles_Dambrink.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3185.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Aleksandra Dudek",
+                "team": "rad",
+                "pos": "OH",
+                "no": 8,
+                "stats": {
+                  "sets": 3,
+                  "pts": 8,
+                  "kills": 5,
+                  "att": 20,
+                  "killPct": 25,
+                  "eff": 20,
+                  "blk": 3,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/729383/inline/crop=288x69x1735x2960,scalecrop=315x630/6636f6/_8_Aleksandra_Dudek.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/89.html"
+              },
+              "away": {
+                "name": "Pola Nowakowska",
+                "team": "lks",
+                "pos": "OH",
+                "no": 9,
+                "stats": {
+                  "sets": 3,
+                  "pts": 13,
+                  "kills": 12,
+                  "att": 22,
+                  "killPct": 55,
+                  "eff": 55,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731290/inline/crop=333x160x1641x2772,scalecrop=315x630/6a1c74/Pola_Nowakowska.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2029.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Kateryna Zhylinska",
+                "team": "rad",
+                "pos": "MB",
+                "no": 3,
+                "stats": {
+                  "sets": 3,
+                  "pts": 7,
+                  "kills": 6,
+                  "att": 12,
+                  "killPct": 50,
+                  "eff": 42,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/729379/inline/crop=332x62x1779x2953,scalecrop=315x630/b657f0/_3_Kateryna_Zhylinska.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2856.html"
+              },
+              "away": {
+                "name": "Anna Obiała",
+                "team": "lks",
+                "pos": "MB",
+                "no": 6,
+                "stats": {
+                  "sets": 3,
+                  "pts": 9,
+                  "kills": 4,
+                  "att": 8,
+                  "killPct": 50,
+                  "eff": 12,
+                  "blk": 5,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731282/inline/crop=308x170x1627x2804,scalecrop=315x630/805e83/Anna_Obia__a.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/211.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r11m3",
+          "home": "wro",
+          "away": "bks",
+          "date": "2026-12-11",
+          "time": "17:30",
+          "status": "finished",
+          "score": [
+            3,
+            2
+          ],
+          "sets": [
+            [
+              25,
+              23
+            ],
+            [
+              29,
+              27
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              16,
+              25
+            ],
+            [
+              16,
+              14
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/volley-wroclaw-vs-bks-bielsko-biala-2026-12-11",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105053.html",
+          "mvp": "Julia Mazur",
+          "pairs": [
+            {
+              "home": {
+                "name": "Ana Bjelica",
+                "team": "wro",
+                "pos": "OPP",
+                "no": 5,
+                "stats": {
+                  "sets": 5,
+                  "pts": 20,
+                  "kills": 20,
+                  "att": 54,
+                  "killPct": 37,
+                  "eff": 19,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/563839/inline/crop=661x526x2831x4849,scalecrop=550x1100/3bd83f/10%20-%20Ana%20Bjelica%20.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/155.html"
+              },
+              "away": {
+                "name": "Wiktoria Kowalska",
+                "team": "bks",
+                "pos": "OPP",
+                "no": 78,
+                "stats": {
+                  "sets": 5,
+                  "pts": 29,
+                  "kills": 23,
+                  "att": 62,
+                  "killPct": 37,
+                  "eff": 24,
+                  "blk": 6,
+                  "ace": 0,
+                  "err": 6
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/744952/inline/crop=350x237x1665x2868,scalecrop=315x630/f25840/78_KOWALSKA_Wiktoria.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2390.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Antonia Stautz",
+                "team": "wro",
+                "pos": "OH",
+                "no": 6,
+                "stats": {
+                  "sets": 5,
+                  "pts": 19,
+                  "kills": 19,
+                  "att": 48,
+                  "killPct": 40,
+                  "eff": 25,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731927/inline/crop=478x413x1547x2549,scalecrop=315x630/0b0098/6_Stautz_Antonia.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3245.html"
+              },
+              "away": {
+                "name": "Iris Vos",
+                "team": "bks",
+                "pos": "OH",
+                "no": 6,
+                "stats": {
+                  "sets": 5,
+                  "pts": 26,
+                  "kills": 20,
+                  "att": 50,
+                  "killPct": 40,
+                  "eff": 20,
+                  "blk": 5,
+                  "ace": 1,
+                  "err": 12
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/734366/inline/crop=362x312x1617x2826,scalecrop=315x630/253aab/6_VOS_Iris_new.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3244.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Dominika Sobolska-Tarasova",
+                "team": "wro",
+                "pos": "MB",
+                "no": 15,
+                "stats": {
+                  "sets": 5,
+                  "pts": 7,
+                  "kills": 3,
+                  "att": 9,
+                  "killPct": 33,
+                  "eff": 11,
+                  "blk": 4,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731934/inline/crop=453x456x1541x2629,scalecrop=550x1100/8a9a25/15_Sobolska-Tarasova_Dominika.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/534.html"
+              },
+              "away": {
+                "name": "Martyna Piotrowska",
+                "team": "bks",
+                "pos": "MB",
+                "no": 3,
+                "stats": {
+                  "sets": 5,
+                  "pts": 10,
+                  "kills": 3,
+                  "att": 11,
+                  "killPct": 27,
+                  "eff": 18,
+                  "blk": 7,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/734363/inline/crop=291x301x1595x2911,scalecrop=550x1100/8b6949/3_PIOTROWSKA_Martyna_new.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1567.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r11m4",
+          "home": "dev",
+          "away": "bud",
+          "date": "2026-12-12",
+          "time": "12:00",
+          "status": "finished",
+          "score": [
+            0,
+            3
+          ],
+          "sets": [
+            [
+              21,
+              25
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              19,
+              25
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/developres-rzeszow-vs-budowlani-lodz-2026-12-12",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105055.html",
+          "mvp": "Rodica Buterez",
+          "pairs": [
+            {
+              "home": {
+                "name": "Mika Grbavica",
+                "team": "dev",
+                "pos": "OPP",
+                "no": 11,
+                "stats": {
+                  "sets": 3,
+                  "pts": 10,
+                  "kills": 10,
+                  "att": 26,
+                  "killPct": 38,
+                  "eff": 27,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731960/inline/crop=259x46x1701x2927,scalecrop=315x630/4fd2d9/11._Mika_Grbavica.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3194.html"
+              },
+              "away": {
+                "name": "Maja Storck",
+                "team": "bud",
+                "pos": "OPP",
+                "no": 17,
+                "stats": {
+                  "sets": 3,
+                  "pts": 12,
+                  "kills": 12,
+                  "att": 28,
+                  "killPct": 43,
+                  "eff": 32,
+                  "blk": 0,
+                  "ace": 0,
+                  "err": 1
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731334/inline/crop=401x262x1649x2755,scalecrop=315x630/8381f9/Sesja_Budowlane__12_.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2813.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Magdalena Bukovská",
+                "team": "dev",
+                "pos": "OH",
+                "no": 17,
+                "stats": {
+                  "sets": 3,
+                  "pts": 13,
+                  "kills": 12,
+                  "att": 26,
+                  "killPct": 46,
+                  "eff": 35,
+                  "blk": 1,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731963/inline/crop=181x67x1630x2966,scalecrop=315x630/beaba9/17._Magdalena_Bukovska.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3197.html"
+              },
+              "away": {
+                "name": "Rodica Buterez",
+                "team": "bud",
+                "pos": "OH",
+                "no": 12,
+                "stats": {
+                  "sets": 3,
+                  "pts": 16,
+                  "kills": 14,
+                  "att": 35,
+                  "killPct": 40,
+                  "eff": 26,
+                  "blk": 1,
+                  "ace": 1,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731325/inline/crop=362x230x1613x2733,scalecrop=315x630/fe17b5/Sesja_Budowlane__3_.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2814.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Weronika Centka-Tietianiec",
+                "team": "dev",
+                "pos": "MB",
+                "no": 9,
+                "stats": {
+                  "sets": 3,
+                  "pts": 8,
+                  "kills": 6,
+                  "att": 14,
+                  "killPct": 43,
+                  "eff": 29,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731958/inline/crop=252x96x1659x2906,scalecrop=315x630/e7597c/9._Weronika_Centka-Tietianiec.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2368.html"
+              },
+              "away": {
+                "name": "Saša Planinšec",
+                "team": "bud",
+                "pos": "MB",
+                "no": 11,
+                "stats": {
+                  "sets": 3,
+                  "pts": 8,
+                  "kills": 7,
+                  "att": 11,
+                  "killPct": 64,
+                  "eff": 55,
+                  "blk": 0,
+                  "ace": 1,
+                  "err": 2
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/731326/inline/crop=333x191x1627x2776,scalecrop=315x630/1cbeaf/Sesja_Budowlane__2_.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2622.html"
+              }
+            }
+          ]
+        }
       ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/radomka-radom-vs-lks-lodz-2026-12-10",
-     "mvp": "Pola Nowakowska",
-     "pairs": [
-      {
-       "home": {
-        "name": "Agnieszka Cur-Słomka",
-        "team": "rad",
-        "pos": "OPP",
-        "no": 7,
-        "stats": {
-         "sets": 3,
-         "pts": 9,
-         "kills": 9,
-         "att": 20,
-         "killPct": 45,
-         "eff": 25,
-         "blk": 0,
-         "ace": 0,
-         "err": 3
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/729382/inline/crop=310x69x1753x2956,scalecrop=315x630/9482cc/_7_Agnieszka_Cur_S__omka.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/64.html"
-       },
-       "away": {
-        "name": "Elles Dambrink",
-        "team": "lks",
-        "pos": "OPP",
-        "no": 15,
-        "stats": {
-         "sets": 3,
-         "pts": 10,
-         "kills": 7,
-         "att": 26,
-         "killPct": 27,
-         "eff": 8,
-         "blk": 2,
-         "ace": 1,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731284/inline/crop=344x110x1712x2847,scalecrop=315x630/a5765f/Elles_Dambrink.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3185.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Aleksandra Dudek",
-        "team": "rad",
-        "pos": "OH",
-        "no": 8,
-        "stats": {
-         "sets": 3,
-         "pts": 8,
-         "kills": 5,
-         "att": 20,
-         "killPct": 25,
-         "eff": 20,
-         "blk": 3,
-         "ace": 0,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/729383/inline/crop=288x69x1735x2960,scalecrop=315x630/6636f6/_8_Aleksandra_Dudek.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/89.html"
-       },
-       "away": {
-        "name": "Pola Nowakowska",
-        "team": "lks",
-        "pos": "OH",
-        "no": 9,
-        "stats": {
-         "sets": 3,
-         "pts": 13,
-         "kills": 12,
-         "att": 22,
-         "killPct": 55,
-         "eff": 55,
-         "blk": 1,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731290/inline/crop=333x160x1641x2772,scalecrop=315x630/6a1c74/Pola_Nowakowska.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2029.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Kateryna Zhylinska",
-        "team": "rad",
-        "pos": "MB",
-        "no": 3,
-        "stats": {
-         "sets": 3,
-         "pts": 7,
-         "kills": 6,
-         "att": 12,
-         "killPct": 50,
-         "eff": 42,
-         "blk": 1,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/729379/inline/crop=332x62x1779x2953,scalecrop=315x630/b657f0/_3_Kateryna_Zhylinska.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2856.html"
-       },
-       "away": {
-        "name": "Anna Obiała",
-        "team": "lks",
-        "pos": "MB",
-        "no": 6,
-        "stats": {
-         "sets": 3,
-         "pts": 9,
-         "kills": 4,
-         "att": 8,
-         "killPct": 50,
-         "eff": 12,
-         "blk": 5,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731282/inline/crop=308x170x1627x2804,scalecrop=315x630/805e83/Anna_Obia__a.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/211.html"
-       }
-      }
-     ]
-    },
-    {
-     "id": "r11m3",
-     "home": "wro",
-     "away": "bks",
-     "date": "2026-12-11",
-     "time": "17:30",
-     "status": "finished",
-     "score": [
-      3,
-      2
-     ],
-     "sets": [
-      [
-       25,
-       23
-      ],
-      [
-       29,
-       27
-      ],
-      [
-       21,
-       25
-      ],
-      [
-       16,
-       25
-      ],
-      [
-       16,
-       14
-      ]
-     ],
-     "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/volley-wroclaw-vs-bks-bielsko-biala-2026-12-11",
-     "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105053.html",
-     "mvp": "Julia Mazur",
-     "pairs": [
-      {
-       "home": {
-        "name": "Ana Bjelica",
-        "team": "wro",
-        "pos": "OPP",
-        "no": 5,
-        "stats": {
-         "sets": 5,
-         "pts": 20,
-         "kills": 20,
-         "att": 54,
-         "killPct": 37,
-         "eff": 19,
-         "blk": 0,
-         "ace": 0,
-         "err": 4
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/563839/inline/crop=661x526x2831x4849,scalecrop=550x1100/3bd83f/10%20-%20Ana%20Bjelica%20.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/155.html"
-       },
-       "away": {
-        "name": "Wiktoria Kowalska",
-        "team": "bks",
-        "pos": "OPP",
-        "no": 78,
-        "stats": {
-         "sets": 5,
-         "pts": 29,
-         "kills": 23,
-         "att": 62,
-         "killPct": 37,
-         "eff": 24,
-         "blk": 6,
-         "ace": 0,
-         "err": 6
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/744952/inline/crop=350x237x1665x2868,scalecrop=315x630/f25840/78_KOWALSKA_Wiktoria.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2390.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Antonia Stautz",
-        "team": "wro",
-        "pos": "OH",
-        "no": 6,
-        "stats": {
-         "sets": 5,
-         "pts": 19,
-         "kills": 19,
-         "att": 48,
-         "killPct": 40,
-         "eff": 25,
-         "blk": 0,
-         "ace": 0,
-         "err": 5
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731927/inline/crop=478x413x1547x2549,scalecrop=315x630/0b0098/6_Stautz_Antonia.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3245.html"
-       },
-       "away": {
-        "name": "Iris Vos",
-        "team": "bks",
-        "pos": "OH",
-        "no": 6,
-        "stats": {
-         "sets": 5,
-         "pts": 26,
-         "kills": 20,
-         "att": 50,
-         "killPct": 40,
-         "eff": 20,
-         "blk": 5,
-         "ace": 1,
-         "err": 12
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/734366/inline/crop=362x312x1617x2826,scalecrop=315x630/253aab/6_VOS_Iris_new.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3244.html"
-       }
-      },
-      {
-       "home": {
-        "name": "Dominika Sobolska-Tarasova",
-        "team": "wro",
-        "pos": "MB",
-        "no": 15,
-        "stats": {
-         "sets": 5,
-         "pts": 7,
-         "kills": 3,
-         "att": 9,
-         "killPct": 33,
-         "eff": 11,
-         "blk": 4,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/731934/inline/crop=453x456x1541x2629,scalecrop=550x1100/8a9a25/15_Sobolska-Tarasova_Dominika.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/534.html"
-       },
-       "away": {
-        "name": "Martyna Piotrowska",
-        "team": "bks",
-        "pos": "MB",
-        "no": 3,
-        "stats": {
-         "sets": 5,
-         "pts": 10,
-         "kills": 3,
-         "att": 11,
-         "killPct": 27,
-         "eff": 18,
-         "blk": 7,
-         "ace": 0,
-         "err": 2
-        },
-        "photo": "https://www.tauronligakobiet.pl/dl/734363/inline/crop=291x301x1595x2911,scalecrop=550x1100/8b6949/3_PIOTROWSKA_Martyna_new.png",
-        "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1567.html"
-       }
-      }
-     ]
     }
-   ]
-  }
- ]
+  ]
 }
