@@ -200,6 +200,13 @@ function renderSchedule() {
   wrap.innerHTML = renderRound(cur);
 }
 
+function escAttr(v) { return String(v || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;"); }
+function newsPhoto(n, title) {
+  if (!n || !n.img) return "";
+  const alt = escAttr(n.imgAlt || title || "");
+  const cap = n.imgCaption || n.imgSource || "";
+  return `<figure class="news-photo"><img src="${escAttr(n.img)}" alt="${alt}" loading="lazy" onerror="this.closest('figure').style.display='none'" />${cap ? `<figcaption>${escAttr(cap)}</figcaption>` : ""}</figure>`;
+}
 function renderFrontNews() {
   const el = document.getElementById("front-news");
   if (!el) return;
@@ -218,7 +225,7 @@ function renderFrontNews() {
   el.innerHTML =
     `<div class="front-kicker">${t("latestNews")}</div>` +
     (dateTxt ? `<div class="front-date">${dateTxt}</div>` : "") +
-    `<h2>${title}</h2>` +
+    `<h2>${title}</h2>` + newsPhoto(n, title) +
     (body ? `<p class="front-lead">${body}</p>` : "") +
     newsSource(n) +
     `<button type="button" class="front-more" onclick="show('sec-news')">${t("readInNews")}</button>`;
@@ -229,50 +236,8 @@ function renderNews() {
     const body = pick(n, "b", "be", "bt");
     const clip = clipBtn(n.clip, n.clipL);
     const src = newsSource(n);
-    return `<details class="card news-card"><summary><div class="muted">${n.d}</div><div class="news-head"><p>${title}</p><span class="chev">\u203a</span></div></summary>${body ? `<div class="news-body">${body}${clip}${src}</div>` : `${clip}${src}`}</details>`;
+    return `<details class="card news-card"><summary><div class="muted">${n.d}</div><div class="news-head"><p>${title}</p><span class="chev">\u203a</span></div>${newsPhoto(n, title)}</summary>${body ? `<div class="news-body">${body}${clip}${src}</div>` : `${clip}${src}`}</details>`;
   }).join("");
-}
-function fillResultSelect() {
-  const sel = document.getElementById("match-select");
-  if (!sel || !MATCHES) return;
-  const prefix = LANG === "pl" ? "K" : (LANG === "tr" ? "H" : "R");
-  const opts = [];
-  MATCHES.rounds.forEach((r) => r.matches.forEach((m) => opts.push(`<option value="${m.id}">${prefix}${r.round}: ${teamShort(m.home)} \u2013 ${teamShort(m.away)}</option>`)));
-  const prev = sel.value;
-  sel.innerHTML = opts.join("");
-  if (prev) sel.value = prev;
-}
-function persistResults() { localStorage.setItem("tlk-results", JSON.stringify(MATCHES)); }
-function loadResults() {
-  try {
-    const raw = localStorage.getItem("tlk-results");
-    if (!raw) return;
-    const saved = JSON.parse(raw);
-    const byId = {};
-    saved.rounds.forEach((r) => r.matches.forEach((m) => { byId[m.id] = m; }));
-    MATCHES.rounds.forEach((r) => r.matches.forEach((m) => {
-      const s = byId[m.id];
-      if (s && s.score) { m.score = s.score; m.sets = s.sets; }
-      if (s && s.clip) m.clip = s.clip;
-      if (s && s.recap) m.recap = s.recap;
-    }));
-  } catch (e) {}
-}
-function applyResult() {
-  const id = document.getElementById("match-select").value;
-  const hs = +document.getElementById("home-sets").value;
-  const as = +document.getElementById("away-sets").value;
-  const raw = document.getElementById("set-points").value.trim();
-  if (![3,2,1,0].includes(hs) || ![3,2,1,0].includes(as) || hs === as || Math.max(hs, as) !== 3) { alert(t("alertScore")); return; }
-  const parts = raw.split(/[,\s]+/).filter(Boolean);
-  const sets = parts.map((p) => p.split(/[-:]/).map(Number));
-  if (sets.length !== hs + as || sets.some((s) => s.length !== 2 || Number.isNaN(s[0]))) { alert(t("alertSets")); return; }
-  MATCHES.rounds.forEach((r) => r.matches.forEach((m) => {
-    if (m.id === id) { m.score = [hs, as]; m.sets = sets; }
-  }));
-  persistResults(); refresh();
-  if (typeof trackUse === "function") trackUse();
-  alert(t("alertSaved"));
 }
 function paintRound(id, n) {
   const el = document.getElementById(id);
@@ -293,7 +258,6 @@ function refresh() {
   if (typeof renderAnalysis === "function") renderAnalysis();
   if (typeof renderCev === "function") renderCev();
   if (typeof renderVbStats === "function") renderVbStats();
-  fillResultSelect();
   const inj = (SEASON.injuries || []).map((i) => `<div class="card"><strong>${i.player}</strong> \u00b7 ${i.team}<p>${pick(i, "note", "noteEn", "noteTr")}</p><div class="muted">${t("updatedShort")} ${i.updated}</div></div>`).join("") || `<p class='muted'>${t("noInj")}</p>`;
   document.getElementById("injuries").innerHTML = inj;
 }
@@ -307,22 +271,20 @@ async function init() {
   LANG = detectLang();
   const bust = { cache: "no-store" };
   const [s, m, sc, nw, an, r3, cev] = await Promise.all([
-    fetch("./data/season.json?v=207", bust).then((r) => r.json()),
-    fetch("./data/matches.json?v=207", bust).then((r) => r.json()),
-    fetch("./data/scorers.json?v=207", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
-    fetch("./data/news.json?v=207", bust).then((r) => r.json()).catch(() => ({ items: [] })),
-    fetch("./data/analysis.json?v=207", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
-    fetch("./data/r3.json?v=207", bust).then((r) => r.json()).catch(() => null),
-    fetch("./data/cev.json?v=207", bust).then((r) => r.json()).catch(() => null)
+    fetch("./data/season.json?v=208", bust).then((r) => r.json()),
+    fetch("./data/matches.json?v=208", bust).then((r) => r.json()),
+    fetch("./data/scorers.json?v=208", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
+    fetch("./data/news.json?v=208", bust).then((r) => r.json()).catch(() => ({ items: [] })),
+    fetch("./data/analysis.json?v=208", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
+    fetch("./data/r3.json?v=208", bust).then((r) => r.json()).catch(() => null),
+    fetch("./data/cev.json?v=208", bust).then((r) => r.json()).catch(() => null)
   ]);
   SEASON = s; MATCHES = m; SCORERS = sc; NEWS = nw;
   if (r3 && r3.round && !(m.rounds || []).some((x) => x.round === r3.round)) m.rounds.push(r3);
   if (typeof ANALYSIS !== "undefined") ANALYSIS = an; else window.ANALYSIS = an;
   if (cev) CEV = cev;
   s.teams.forEach((x) => { TEAM[x.id] = x; });
-  loadResults();
-  document.getElementById("save").addEventListener("click", applyResult);
-  document.getElementById("reset").addEventListener("click", () => { localStorage.removeItem("tlk-results"); location.reload(); });
+  try { localStorage.removeItem("tlk-results"); localStorage.removeItem("tlk-cev"); } catch (e) {}
   document.querySelectorAll("nav.tabs button").forEach((b) => b.addEventListener("click", () => show(b.dataset.tab)));
   document.querySelectorAll(".lang button").forEach((b) => {
     if (b.classList.contains("cev-sub")) return;
@@ -333,7 +295,7 @@ async function init() {
   if (typeof trackVisit === "function") trackVisit();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.update()));
-    navigator.serviceWorker.register("./sw.js?v=207");
+    navigator.serviceWorker.register("./sw.js?v=208");
   }
 }
 init().catch((e) => { document.getElementById("table-wrap").innerHTML = "<p>" + t("loadErr") + e.message + "</p>"; });

@@ -20,3 +20,16 @@ details.news-card[open] .chev { transform: rotate(90deg); }
 }
 .news-src { margin: 10px 0 0; }
 .news-src a { color: var(--accent); font-weight: 700; font-size: 14px; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Zdjęcie newsowe — jak w gazecie: czarno-białe, cienka ramka, podpis */
+.news-photo { margin: 12px 0 4px; }
+.news-photo img {
+  display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
+  border: 1px solid var(--rule); background: var(--paper);
+  filter: grayscale(1) sepia(.22) contrast(1.03);
+}
+.news-photo figcaption {
+  font: italic 12.5px var(--serif); color: var(--muted);
+  border-bottom: 1px solid var(--line); padding: 5px 0 7px;
+}
+.front-news .news-photo { margin: 4px 0 14px; }

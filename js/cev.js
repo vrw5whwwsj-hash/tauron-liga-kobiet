@@ -9,18 +9,12 @@ function cevPairs(ids) {
   }
   return out;
 }
-function cevLoad() {
-  try { return JSON.parse(localStorage.getItem("tlk-cev") || "{}"); } catch (e) { return {}; }
-}
-function cevSave(map) { localStorage.setItem("tlk-cev", JSON.stringify(map)); }
 function cevFix(id) {
   return ((CEV && CEV.fixtures) || []).find((f) => f.id === id) || null;
 }
 function cevResult(id) {
   const off = CEV && CEV.results && CEV.results[id];
   if (off && off.score) return Object.assign({ official: true }, off);
-  const loc = cevLoad()[id];
-  if (loc && loc.score) return loc;
   return null;
 }
 function cevEmpty() { return { played: 0, w: 0, l: 0, pts: 0, sw: 0, sl: 0, pw: 0, pl: 0 }; }
@@ -76,20 +70,7 @@ function renderCevGroup(gid) {
       const st = r && r.sets ? r.sets.map(([a, b]) => `${a}:${b}`).join(", ") : "";
       const tag = r && r.official ? `<span class="tag">oficjalny</span>` : "";
       const when = fx ? [fx.date, fx.time, fx.timeNote ? "(" + fx.timeNote + ")" : null, fx.venue, fx.tv ? "📺 " + fx.tv : null].filter(Boolean).join(" · ") : "";
-      return `<article class="card">${when ? `<div class="muted">${when}</div>` : ""}<div class="match"><div class="side">${hn}</div><div class="mid"><strong>${sc}</strong></div><div class="side away">${an}</div></div>${st ? `<div class="muted sets">Sety: ${st}</div>` : ""}${tag}<button type="button" class="ghost cev-pick" data-id="${m.id}">${LANG === "en" ? "Enter score" : LANG === "tr" ? "Sonuç gir" : "Wpisz wynik"}</button></article>`;
-    }).join("");
-    list.querySelectorAll(".cev-pick").forEach((b) => b.addEventListener("click", () => {
-      const sel = document.getElementById("cev-match-select");
-      if (sel) sel.value = b.dataset.id;
-      document.getElementById("sec-cev")?.scrollIntoView({ behavior: "smooth", block: "end" });
-    }));
-  }
-  const sel = document.getElementById("cev-match-select");
-  if (sel) {
-    sel.innerHTML = cevPairs(g.teams).map((m) => {
-      const hn = CEV.teams[m.home]?.short || m.home;
-      const an = CEV.teams[m.away]?.short || m.away;
-      return `<option value="${m.id}">${hn} – ${an}</option>`;
+      return `<article class="card">${when ? `<div class="muted">${when}</div>` : ""}<div class="match"><div class="side">${hn}</div><div class="mid"><strong>${sc}</strong></div><div class="side away">${an}</div></div>${st ? `<div class="muted sets">Sety: ${st}</div>` : ""}${tag}</article>`;
     }).join("");
   }
 }
@@ -98,33 +79,9 @@ function renderCev() {
   const active = document.querySelector(".cev-sub.active")?.dataset.g || "A";
   renderCevGroup(active);
 }
-function cevApply() {
-  const id = document.getElementById("cev-match-select")?.value;
-  if (!id) return;
-  const hs = +document.getElementById("cev-home-sets").value;
-  const as = +document.getElementById("cev-away-sets").value;
-  const raw = (document.getElementById("cev-set-points").value || "").trim();
-  if (![3, 2, 1, 0].includes(hs) || ![3, 2, 1, 0].includes(as) || hs === as || Math.max(hs, as) !== 3) {
-    alert(t("alertScore")); return;
-  }
-  const sets = raw.split(/[,\s]+/).filter(Boolean).map((p) => p.split(/[-:]/).map(Number));
-  if (sets.length !== hs + as || sets.some((s) => s.length !== 2 || Number.isNaN(s[0]))) {
-    alert(t("alertSets")); return;
-  }
-  const map = cevLoad();
-  map[id] = { score: [hs, as], sets };
-  cevSave(map);
-  renderCev();
-  alert(t("alertSaved"));
-}
 function cevBind() {
   document.querySelectorAll(".cev-sub").forEach((b) => b.addEventListener("click", () => {
     document.querySelectorAll(".cev-sub").forEach((x) => x.classList.toggle("active", x === b));
     renderCevGroup(b.dataset.g);
   }));
-  document.getElementById("cev-save")?.addEventListener("click", cevApply);
-  document.getElementById("cev-reset")?.addEventListener("click", () => {
-    localStorage.removeItem("tlk-cev");
-    renderCev();
-  });
 }

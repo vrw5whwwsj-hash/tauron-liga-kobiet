@@ -15,9 +15,9 @@
   <link rel="canonical" href="https://zligowychhal.pl/" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icons/icon.svg" />
-  <link rel="stylesheet" href="./css/app.css?v=207" />
-  <link rel="stylesheet" href="./css/ptr.css?v=207" />
-  <link rel="stylesheet" href="./css/news.css?v=207" />
+  <link rel="stylesheet" href="./css/app.css?v=208" />
+  <link rel="stylesheet" href="./css/ptr.css?v=208" />
+  <link rel="stylesheet" href="./css/news.css?v=208" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,7 +62,6 @@
     <button data-tab="sec-news" data-i18n="tabNews">Newsy</button>
     <button data-tab="sec-transfers" data-i18n="tabTransfers">Transfery</button>
     <button data-tab="sec-rules" data-i18n="tabRules">Regulamin</button>
-    <button data-tab="sec-input" data-i18n="tabInput">Wynik</button>
   </nav>
   <section id="sec-table" class="active">
     <article class="card front-news" id="front-news"></article>
@@ -204,19 +203,6 @@
     </div>
     <div class="card"><h2 data-i18n="cevTableH2">Tabela grupy</h2><div id="cev-table"></div></div>
     <div id="cev-matches"></div>
-    <div class="card">
-      <h2 data-i18n="cevInputH2">Wpisz wynik grupy</h2>
-      <label class="muted" data-i18n="labelMatch">Mecz</label>
-      <select id="cev-match-select"></select>
-      <div class="form-row">
-        <div><label class="muted" data-i18n="labelHome">Sety gospodarza</label><input id="cev-home-sets" type="number" min="0" max="3" value="3" /></div>
-        <div><label class="muted" data-i18n="labelAway">Sety gościa</label><input id="cev-away-sets" type="number" min="0" max="3" value="0" /></div>
-      </div>
-      <label class="muted" data-i18n="labelSets">Małe punkty (np. 25-20,25-18,25-16)</label>
-      <input id="cev-set-points" placeholder="25-20,25-18,25-16" />
-      <button class="primary" id="cev-save" type="button" data-i18n="cevSave">Zapisz i przelicz</button>
-      <button class="ghost" id="cev-reset" type="button" data-i18n="cevReset">Wyczyść wyniki LM</button>
-    </div>
   </section>
   <section id="sec-news">
     <div class="card">
@@ -268,38 +254,22 @@
       <p data-i18n="systemP">12 drużyn, 22 kolejki, play-off 1–8.</p>
     </div>
   </section>
-  <section id="sec-input">
-    <div class="card">
-      <h2 data-i18n="inputH2">Wynik</h2>
-      <p class="muted" data-i18n="inputP">Wpisz wynik ligowy.</p>
-      <label class="muted" data-i18n="labelMatch">Mecz</label>
-      <select id="match-select"></select>
-      <div class="form-row">
-        <div><label class="muted" data-i18n="labelHome">Sety gospodarza</label><input id="home-sets" type="number" min="0" max="3" value="3" /></div>
-        <div><label class="muted" data-i18n="labelAway">Sety gościa</label><input id="away-sets" type="number" min="0" max="3" value="0" /></div>
-      </div>
-      <label class="muted" data-i18n="labelSets">Małe punkty (np. 25-20,25-18,25-16)</label>
-      <input id="set-points" placeholder="25-20,25-18,25-16" />
-      <button class="primary" id="save" type="button" data-i18n="save">Zapisz i przelicz</button>
-      <button class="ghost" id="reset" type="button" data-i18n="reset">Wyczyść wyniki</button>
-    </div>
-  </section>
   <footer class="paper-footer">
     <a href="https://zligowychhal.pl/">www.zligowychhal.pl</a>
     <a href="https://x.com/Z_Ligowych_Hal" target="_blank" rel="noopener">X · @Z_Ligowych_Hal</a>
     <span>(zlh)</span>
   </footer>
-  <script src="./js/i18n.js?v=207"></script>
-  <script src="./js/app.js?v=207"></script>
-  <script src="./js/stats.js?v=207"></script>
-  <script src="./js/news-ui.js?v=207"></script>
-  <script src="./js/cev.js?v=207"></script>
-  <script src="./js/ptr.js?v=207"></script>
-  <script src="./js/tv.js?v=207"></script>
-  <script src="./js/verify.js?v=207"></script>
-  <script src="./js/derby-fix.js?v=207"></script>
-  <script src="./js/i18n-verify.js?v=207"></script>
-  <script src="./js/transfers.js?v=207"></script>
-  <script src="./js/vbstats.js?v=207"></script>
+  <script src="./js/i18n.js?v=208"></script>
+  <script src="./js/app.js?v=208"></script>
+  <script src="./js/stats.js?v=208"></script>
+  <script src="./js/news-ui.js?v=208"></script>
+  <script src="./js/cev.js?v=208"></script>
+  <script src="./js/ptr.js?v=208"></script>
+  <script src="./js/tv.js?v=208"></script>
+  <script src="./js/verify.js?v=208"></script>
+  <script src="./js/derby-fix.js?v=208"></script>
+  <script src="./js/i18n-verify.js?v=208"></script>
+  <script src="./js/transfers.js?v=208"></script>
+  <script src="./js/vbstats.js?v=208"></script>
 </body>
 </html>

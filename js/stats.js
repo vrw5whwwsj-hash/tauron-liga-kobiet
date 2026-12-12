@@ -1,7 +1,6 @@
 const COUNT_API = "https://countapi.mileshilliard.com/api/v1";
 const KEY_VISITS = "volleynews-tlk-visits-2026";
-const KEY_USES = "volleynews-tlk-uses-2026";
-const STATS = { visits: null, uses: null };
+const STATS = { visits: null };
 
 function trafficLabel(n) {
   if (n >= 100) return t("trafficHot");
@@ -17,10 +16,8 @@ function renderStats() {
   const el = document.getElementById("stats-bar");
   if (!el) return;
   const v = STATS.visits;
-  const u = STATS.uses;
   el.innerHTML =
     `<span>${t("visits")}: <strong>${v == null ? "\u2014" : v}</strong></span>` +
-    `<span>${t("uses")}: <strong>${u == null ? "\u2014" : u}</strong></span>` +
     `<span class="heat ${trafficClass(v || 0)}">${trafficLabel(v || 0)}</span>`;
 }
 async function countGet(key) {
@@ -46,12 +43,7 @@ async function trackVisit() {
     } else {
       STATS.visits = await countGet(KEY_VISITS);
     }
-    STATS.uses = await countGet(KEY_USES);
   } catch (e) {}
-  renderStats();
-}
-async function trackUse() {
-  try { STATS.uses = await countHit(KEY_USES); } catch (e) {}
   renderStats();
 }
 
