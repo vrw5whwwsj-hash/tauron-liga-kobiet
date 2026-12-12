@@ -273,6 +273,10 @@ footer.paper-footer {
   font: 700 11px var(--sans); letter-spacing: .09em; text-transform: uppercase;
 }
 footer.paper-footer a { color: var(--ink); text-decoration: none; }
+footer.paper-footer .footer-stats {
+  flex-basis: 100%; justify-content: center; margin-top: 2px;
+  font-size: 12px; letter-spacing: .04em; text-transform: none;
+}
 
 /* ---------- Porównania zawodniczek ---------- */
 #sec-stats a { color: var(--accent); }
