@@ -34,7 +34,7 @@ function barChart(ch) {
   const max = ch.max || 100;
   const rows = (ch.rows || []).map((r) => {
     const pct = Math.max(4, Math.min(100, (r.v / max) * 100));
-    return `<div class="bar-row"><div class="bar-lab"><span>${r.name} <small>${r.team || ""}</small></span><strong>${r.v}${ch.unit || ""}</strong></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${ch.color || "#e8b84a"}"></div></div></div>`;
+    return `<div class="bar-row"><div class="bar-lab"><span>${r.name} <small>${r.team || ""}</small></span><strong>${r.v}${ch.unit || ""}</strong></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${ch.color || "#17130c"}"></div></div></div>`;
   }).join("");
   return `<div class="card"><h3>${title}</h3><p class="muted">${note || ""}</p>${rows}</div>`;
 }
@@ -46,5 +46,5 @@ function renderAnalysis() {
   const legend = (ANALYSIS.legend || []).map((x) => `<span class="chip"><b>${x.k}</b> ${pick(x, "pl", "en", "tr")}</span>`).join("");
   const charts = (ANALYSIS.charts || []).map(barChart).join("");
   const notes = (ANALYSIS.notes || []).map((n) => `<details class="card news-card"><summary><div class="muted">${n.d || ""}</div><div class="news-head"><p>${pick(n, "t", "te", "tt")}</p><span class="chev">\u203a</span></div></summary><div class="news-body">${pick(n, "b", "be", "bt")}</div></details>`).join("");
-  box.innerHTML = `<div class="card src-card"><h2 data-keep="1">${t("analysisSrc")}</h2><p>${src.name || "Patryk Wojciech G\u0119sicki"}</p><a class="src-handle" href="${src.url || "https://x.com/PatrykWGesicki"}" target="_blank" rel="noopener">${src.handle || "@PatrykWGesicki"}</a><div class="chip-row">${legend}</div></div><div class="note">${liveNote || ""}</div><h2 style="font-size:14px;margin:12px 4px 8px">${t("analysisBase")}</h2>${charts}${notes}`;
+  box.innerHTML = `<div class="card src-card"><h2 data-keep="1">${t("analysisSrc")}</h2><p>${src.name || "Patryk Wojciech G\u0119sicki"}</p><a class="src-handle" href="${src.url || "https://x.com/PatrykWGesicki"}" target="_blank" rel="noopener">${src.handle || "@PatrykWGesicki"}</a><div class="chip-row">${legend}</div></div><div class="note">${liveNote || ""}</div><h2 style="font-size:24px;margin:16px 0 10px">${t("analysisBase")}</h2>${charts}${notes}`;
 }

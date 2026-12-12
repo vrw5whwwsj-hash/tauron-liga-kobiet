@@ -1,14 +1,19 @@
 {
-  "name": "VolleyNews · TAURON Liga Kobiet",
-  "short_name": "VolleyNews",
-  "description": "VolleyNews (@Z_Ligowych_Hal). TAURON Liga Kobiet i Liga Mistrzyń CEV 2026/27.",
+  "name": "Z Ligowych Hal · TAURON Liga Kobiet",
+  "short_name": "Z Ligowych Hal",
+  "description": "Z Ligowych Hal (@Z_Ligowych_Hal). TAURON Liga Kobiet i Liga Mistrzyń CEV 2026/27.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#0b1220",
+  "background_color": "#f7f0dc",
+  "theme_color": "#f7f0dc",
   "orientation": "portrait",
   "lang": "pl",
   "icons": [
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }

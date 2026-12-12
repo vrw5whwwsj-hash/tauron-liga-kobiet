@@ -1,10 +1,12 @@
+/* Pull-to-refresh — pasek w kolorze papieru */
 #ptr-bar {
   position: fixed; left: 0; right: 0; top: 0; height: 0;
   overflow: hidden; z-index: 80;
   display: flex; align-items: flex-end; justify-content: center;
   padding-bottom: 6px;
-  color: #e8b84a; font-size: 18px; font-weight: 800;
-  background: linear-gradient(#162036, transparent);
+  color: var(--ink); font-size: 18px; font-weight: 800;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
   pointer-events: none;
   transition: height .12s ease-out;
 }

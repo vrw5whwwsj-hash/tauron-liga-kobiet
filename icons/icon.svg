@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
-<rect width="192" height="192" rx="36" fill="#0b1220"/>
-<rect x="18" y="18" width="156" height="156" rx="28" fill="#e8b84a"/>
-<circle cx="96" cy="82" r="28" fill="none" stroke="#1a1204" stroke-width="6"/>
-<text x="96" y="148" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#1a1204">TL</text>
+<rect width="192" height="192" fill="#f7f0dc"/>
+<rect x="10" y="10" width="172" height="172" fill="none" stroke="#17130c" stroke-width="5"/>
+<line x1="24" y1="42" x2="168" y2="42" stroke="#17130c" stroke-width="3"/>
+<text x="96" y="102" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="52" fill="#17130c">ZLH</text>
+<line x1="24" y1="122" x2="168" y2="122" stroke="#17130c" stroke-width="7"/>
+<text x="96" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#7a2e1d">SIATKÓWKA</text>
 </svg>

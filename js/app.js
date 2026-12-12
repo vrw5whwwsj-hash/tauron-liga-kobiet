@@ -43,7 +43,7 @@ function teamBadge(id) {
   if (!t) return "";
   const logoPath = `./logos/${id}.svg`;
   const initials = (t.short || t.name || "?").slice(0, 3).toUpperCase();
-  const color = t.color || "#e8b84a";
+  const color = t.color || "#f7f0dc";
   return `<img class="team-logo" src="${logoPath}" alt="${t.short || id}" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex'" /><span class="team-badge" style="background:${color};display:none">${initials}</span>`;
 }
 function pick(obj, plKey, enKey, trKey) {
@@ -200,6 +200,29 @@ function renderSchedule() {
   wrap.innerHTML = renderRound(cur);
 }
 
+function renderFrontNews() {
+  const el = document.getElementById("front-news");
+  if (!el) return;
+  const n = (NEWS.items || [])[0];
+  if (!n) { el.innerHTML = ""; el.style.display = "none"; return; }
+  el.style.display = "";
+  const title = pick(n, "t", "te", "tt");
+  const body = pick(n, "b", "be", "bt");
+  const loc = LANG === "en" ? "en-GB" : LANG === "tr" ? "tr-TR" : "pl-PL";
+  let dateTxt = n.d || "";
+  const dt = n.d ? new Date(n.d + "T12:00:00") : null;
+  if (dt && !Number.isNaN(dt.getTime())) {
+    dateTxt = new Intl.DateTimeFormat(loc, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(dt);
+    dateTxt = dateTxt.charAt(0).toUpperCase() + dateTxt.slice(1);
+  }
+  el.innerHTML =
+    `<div class="front-kicker">${t("latestNews")}</div>` +
+    (dateTxt ? `<div class="front-date">${dateTxt}</div>` : "") +
+    `<h2>${title}</h2>` +
+    (body ? `<p class="front-lead">${body}</p>` : "") +
+    newsSource(n) +
+    `<button type="button" class="front-more" onclick="show('sec-news')">${t("readInNews")}</button>`;
+}
 function renderNews() {
   return (NEWS.items || []).map((n) => {
     const title = pick(n, "t", "te", "tt");
@@ -266,6 +289,7 @@ function refresh() {
   const next = document.getElementById("rounds-next");
   if (next) next.innerHTML = (MATCHES.rounds || []).filter((r) => r.round > 3).map((r) => `<div class="card"><h2>${r.label || (r.round + ". kolejka")}</h2><p class="muted">${r.window || ""}</p>${renderRound(r)}</div>`).join("") || `<p class="muted">${t("noData")}</p>`;
   document.getElementById("news").innerHTML = renderNews();
+  renderFrontNews();
   if (typeof renderAnalysis === "function") renderAnalysis();
   if (typeof renderCev === "function") renderCev();
   if (typeof renderVbStats === "function") renderVbStats();
@@ -283,13 +307,13 @@ async function init() {
   LANG = detectLang();
   const bust = { cache: "no-store" };
   const [s, m, sc, nw, an, r3, cev] = await Promise.all([
-    fetch("./data/season.json?v=122", bust).then((r) => r.json()),
-    fetch("./data/matches.json?v=122", bust).then((r) => r.json()),
-    fetch("./data/scorers.json?v=122", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
-    fetch("./data/news.json?v=122", bust).then((r) => r.json()).catch(() => ({ items: [] })),
-    fetch("./data/analysis.json?v=122", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
-    fetch("./data/r3.json?v=122", bust).then((r) => r.json()).catch(() => null),
-    fetch("./data/cev.json?v=122", bust).then((r) => r.json()).catch(() => null)
+    fetch("./data/season.json?v=207", bust).then((r) => r.json()),
+    fetch("./data/matches.json?v=207", bust).then((r) => r.json()),
+    fetch("./data/scorers.json?v=207", bust).then((r) => r.json()).catch(() => ({ updated: "\u2014", players: [] })),
+    fetch("./data/news.json?v=207", bust).then((r) => r.json()).catch(() => ({ items: [] })),
+    fetch("./data/analysis.json?v=207", bust).then((r) => r.json()).catch(() => ({ charts: [], legend: [] })),
+    fetch("./data/r3.json?v=207", bust).then((r) => r.json()).catch(() => null),
+    fetch("./data/cev.json?v=207", bust).then((r) => r.json()).catch(() => null)
   ]);
   SEASON = s; MATCHES = m; SCORERS = sc; NEWS = nw;
   if (r3 && r3.round && !(m.rounds || []).some((x) => x.round === r3.round)) m.rounds.push(r3);
@@ -309,7 +333,7 @@ async function init() {
   if (typeof trackVisit === "function") trackVisit();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.update()));
-    navigator.serviceWorker.register("./sw.js?v=122");
+    navigator.serviceWorker.register("./sw.js?v=207");
   }
 }
 init().catch((e) => { document.getElementById("table-wrap").innerHTML = "<p>" + t("loadErr") + e.message + "</p>"; });
