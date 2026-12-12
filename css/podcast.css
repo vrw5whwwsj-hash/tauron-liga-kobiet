@@ -47,3 +47,4 @@
 }
 .podcast-highlights ul { margin-left: 20px; font-size: 15.5px; line-height: 1.6; }
 .podcast-src { margin-top: 16px; font-size: 13.5px; }
+.podcast-lang-note { font: italic 600 14px var(--serif); color: var(--muted); margin-top: 8px; }

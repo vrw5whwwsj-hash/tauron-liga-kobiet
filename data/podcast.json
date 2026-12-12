@@ -55,7 +55,46 @@
         "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part4",
         "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part5",
         "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part6"
-      ]
+      ],
+      "audio": {
+        "pl": {
+          "duration": "4 min 7 s",
+          "durationSec": 247,
+          "parts": [
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part1",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part2",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part3",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part4",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part5",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part6"
+          ]
+        },
+        "en": {
+          "duration": "4 min 16 s",
+          "durationSec": 256,
+          "parts": [
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part1",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part2",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part3",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part4",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part5",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part6",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-en.mp3.b64.part7"
+          ]
+        },
+        "tr": {
+          "duration": "4 dk 3 sn",
+          "durationSec": 243,
+          "parts": [
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part1",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part2",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part3",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part4",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part5",
+            "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12-tr.mp3.b64.part6"
+          ]
+        }
+      }
     }
   ]
 }
