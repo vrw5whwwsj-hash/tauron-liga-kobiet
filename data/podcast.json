@@ -1,0 +1,61 @@
+{
+  "podcast": {
+    "title": "Z ligowych hal",
+    "hosts": [
+      "Unita",
+      "Marek"
+    ]
+  },
+  "episodes": [
+    {
+      "slug": "z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12",
+      "date": "2026-12-12",
+      "duration": "4 min 7 s",
+      "durationSec": 247,
+      "title": {
+        "pl": "Z ligowych hal: Wilczyce między Europą a ligą",
+        "en": "Z ligowych hal: The She-Wolves between Europe and the league",
+        "tr": "Z ligowych hal: Dişi Kurtlar Avrupa ile lig arasında"
+      },
+      "description": {
+        "pl": "Pilot podcastu. UNI Opole ma dwie twarze: w Lidze Mistrzyń wygrywa bez straty seta, w lidze gubi punkty w końcówkach. Pytamy, czy Wilczyce są bliżej europejskiej czołówki, czy ligowej rzeczywistości środka tabeli — i co zmieni przyjście Ailamy Cesé.",
+        "en": "The pilot episode. UNI Opole has two faces: in the Champions League it wins without dropping a set, in the league it loses points at the ends of sets. We ask whether the She-Wolves are closer to Europe's elite or to mid-table league reality — and what Ailama Cesé's arrival will change.",
+        "tr": "Pilot bölüm. UNI Opole'nin iki yüzü var: Şampiyonlar Ligi'nde set kaybetmeden kazanıyor, ligde set sonlarında puan kaybediyor. Dişi Kurtlar Avrupa'nın zirvesine mi yoksa ligin orta sıralar gerçeğine mi daha yakın — ve Ailama Cesé'nin gelişi neyi değiştirecek?"
+      },
+      "highlights": {
+        "pl": [
+          "UNI po 11 meczach: 15 pkt, 5 zwycięstw i bilans setów 23:23 — drużyna grająca na granicy",
+          "Końcówki setów zdecydują o miejscu Wilczyc przed fazą play-off",
+          "Ailama Cesé z numerem 26 zgłoszona do ligi; w składzie Ligi Mistrzyń jeszcze jej nie ma",
+          "Liga Mistrzyń: 2. miejsce w grupie A, 6 pkt i sety 6:0",
+          "VakıfBank–UNI w czwartek 17.12 o 17:00 czasu polskiego w Stambule",
+          "Grudniowy maraton: Chemik Police 20.12 w Szczecinie i Kalisz w Pucharze Polski 23.12 w Opolu"
+        ],
+        "en": [
+          "UNI after 11 matches: 15 points, 5 wins and a 23:23 set record — a team living on the edge",
+          "Set endings will decide the She-Wolves' place before the play-offs",
+          "Ailama Cesé, number 26, is registered for the league; she is not yet in the Champions League squad",
+          "Champions League: 2nd place in Pool A, 6 points and 6:0 in sets",
+          "VakıfBank vs UNI on Thursday 17 Dec at 17:00 Polish time in Istanbul",
+          "The December marathon: Chemik Police on 20 Dec in Szczecin and Kalisz in the Polish Cup on 23 Dec in Opole"
+        ],
+        "tr": [
+          "UNI 11 maç sonunda: 15 puan, 5 galibiyet ve 23:23 set dengesi — sınırda oynayan bir takım",
+          "Set sonları, Dişi Kurtlar'ın play-off öncesi yerini belirleyecek",
+          "26 numaralı Ailama Cesé lige kaydedildi; Şampiyonlar Ligi kadrosunda henüz yok",
+          "Şampiyonlar Ligi: A Grubu'nda 2. sıra, 6 puan ve setlerde 6:0",
+          "VakıfBank–UNI, 17 Aralık Perşembe günü Polonya saatiyle 17.00'de İstanbul'da",
+          "Aralık maratonu: 20 Aralık'ta Szczecin'de Chemik Police ve 23 Aralık'ta Opole'de Polonya Kupası'nda Kalisz"
+        ]
+      },
+      "audioParts": [
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part1",
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part2",
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part3",
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part4",
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part5",
+        "podcast/z-ligowych-hal-wilczyce-miedzy-europa-a-liga-2026-12-12.mp3.b64.part6"
+      ]
+    }
+  ]
+}

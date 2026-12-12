@@ -10,14 +10,15 @@
   <meta name="apple-mobile-web-app-title" content="Z Ligowych Hal" />
   <meta name="theme-color" content="#f7f0dc" />
   <title>Z Ligowych Hal — TAURON Liga Kobiet 2026/27 | Tabela, wyniki, newsy, CEV CL</title>
-  <meta name="description" content="Z Ligowych Hal: TAURON Liga Kobiet 2026/27 — pierwsza strona z najświeższym newsem, pełna tabela, wyniki, terminarz, transfery i Liga Mistrzyń CEV. @Z_Ligowych_Hal." />
-  <meta name="keywords" content="siatkówka, volleyball, TAURON Liga Kobiet, CEV CL, Liga Mistrzyń, UNI Opole, tabela, wyniki, transfery" />
+  <meta name="description" content="Z Ligowych Hal: TAURON Liga Kobiet 2026/27 — pierwsza strona z najświeższym newsem, pełna tabela, wyniki, terminarz, transfery, Liga Mistrzyń CEV i podcast. @Z_Ligowych_Hal." />
+  <meta name="keywords" content="siatkówka, volleyball, TAURON Liga Kobiet, CEV CL, Liga Mistrzyń, UNI Opole, tabela, wyniki, transfery, podcast" />
   <link rel="canonical" href="https://zligowychhal.pl/" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icons/icon.svg" />
   <link rel="stylesheet" href="./css/app.css?v=210" />
   <link rel="stylesheet" href="./css/ptr.css?v=210" />
   <link rel="stylesheet" href="./css/news.css?v=210" />
+  <link rel="stylesheet" href="./css/podcast.css?v=210" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,6 +57,7 @@
     <button data-tab="sec-cup" data-i18n="tabCup">Puchar Polski</button>
     <button data-tab="sec-cev" data-i18n="tabCev">LM CEV</button>
     <button data-tab="sec-news" data-i18n="tabNews">Newsy</button>
+    <button data-tab="sec-podcast" data-i18n="tabPodcast">Podcast</button>
     <button data-tab="sec-transfers" data-i18n="tabTransfers">Transfery</button>
     <button data-tab="sec-rules" data-i18n="tabRules">Regulamin</button>
   </nav>
@@ -223,6 +225,14 @@
     </div>
     <div id="news"></div>
   </section>
+  <section id="sec-podcast">
+    <div class="card">
+      <h2 data-i18n="podcastH2">Podcast „Z ligowych hal”</h2>
+      <p class="muted" data-i18n="podcastP">Cotygodniowy podcast o siatkówce kobiet — TAURON Liga Kobiet i Liga Mistrzyń CEV, ze szczególnym miejscem dla UNI Opole. Prowadzą Unita i Marek.</p>
+      <div id="podcast-list"></div>
+      <p class="muted podcast-src" data-i18n="podcastSrc">Źródło: produkcja własna redakcji Z Ligowych Hal. Fakty i wyniki w odcinkach weryfikujemy w oficjalnych serwisach TAURON Ligi Kobiet i CEV.</p>
+    </div>
+  </section>
 <section id="sec-transfers">
     <div class="card"><h2 data-i18n="transfersH2">Transfery TAURON Liga Kobiet</h2>
       <p class="muted" data-i18n="transfersP">Oficjalne ruchy kadrowe. Ostatni klub przed przyjściem + krótka metryczka. Aktualizacja na bieżąco.</p>
@@ -268,5 +278,6 @@
   <script src="./js/i18n-verify.js?v=210"></script>
   <script src="./js/transfers.js?v=210"></script>
   <script src="./js/vbstats.js?v=210"></script>
+  <script src="./js/podcast.js?v=210"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-const CACHE = "tlk-2026-27-v209";
+const CACHE = "tlk-2026-27-v210";
 const ASSETS = ["./index.html", "./manifest.webmanifest", "./icons/icon.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
