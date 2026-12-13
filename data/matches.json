@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "rounds": [
     {
       "round": 1,
@@ -4921,14 +4921,42 @@
             "titleTr": "Budowlani, Rzeszów'da 3-0 kazandı. MVP Buterez",
             "textEn": "KS DevelopRes Rzeszów lost to PGE Budowlani Łódź 0–3 (21:25, 24:26, 19:25) at Hala Podpromie (2,490 fans) for their first defeat of the season. The Polish champions took the tight second set in extra points and collected all three points. MVP Rodica Buterez top-scored with 16 points; Aleksandra Kazała added 15 and Maja Storck 12, while Magdalena Bukovská led DevelopRes with 13 and Marrit Jasper scored 11. Attack 40% to 44%, blocks 6–6, aces 2–3. DevelopRes stay top with 29 points, while Budowlani have 27, only two points behind.",
             "textTr": "KS DevelopRes Rzeszów, Hala Podpromie'de (2490 seyirci) PGE Budowlani Łódź'a 0-3 (21:25, 24:26, 19:25) yenilerek sezonun ilk mağlubiyetini aldı. Polonya şampiyonu, çekişmeli ikinci seti uzatmada kazandı ve üç puanı aldı. MVP Rodica Buterez 16 sayıyla maçın en skoreri oldu; Aleksandra Kazała 15, Maja Storck 12 sayı yaptı; ev sahibinde Magdalena Bukovská 13, Marrit Jasper 11 sayı üretti. Hücum %40 - %44, blok 6-6, servis ası 2-3. DevelopRes 29 puanla liderliğini korurken Budowlani 27 puanla aradaki farkı iki puana indirdi.",
-            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105055.html"
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105055.html",
+            "homeTop": [
+              {
+                "n": "Magdalena Bukovská",
+                "p": 13
+              },
+              {
+                "n": "Marrit Jasper",
+                "p": 11
+              },
+              {
+                "n": "Mika Grbavica",
+                "p": 10
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Rodica Buterez",
+                "p": 16
+              },
+              {
+                "n": "Aleksandra Kazała",
+                "p": 15
+              },
+              {
+                "n": "Maja Storck",
+                "p": 12
+              }
+            ]
           },
           "verify": {
             "status": "confirmed",
             "pls": true,
-            "polsat": false,
-            "by": "unita",
-            "checkedAt": "2026-12-12T12:38:00Z"
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-13T18:13:11Z"
           }
         },
         {
