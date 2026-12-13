@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-12. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-12",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-13. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-13",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -169,10 +169,10 @@
           "rank": "1",
           "name": "Saša Planinšec",
           "team": "PGE Budowlani Łódź",
-          "matches": 10,
-          "sets": 34,
+          "matches": 11,
+          "sets": 37,
           "block": 42,
-          "perSet": "1,24"
+          "perSet": "1,14"
         },
         {
           "rank": "2",
@@ -283,23 +283,23 @@
         },
         {
           "rank": "2",
-          "name": "Justyna Łysiak",
-          "team": "PGE Budowlani Łódź",
-          "matches": 10,
-          "sets": 34,
-          "n": "107",
-          "posPct": "57,94%",
-          "perf": "42,99%"
+          "name": "Marrit Jasper",
+          "team": "KS DevelopRes Rzeszów",
+          "matches": 9,
+          "sets": 33,
+          "n": "144",
+          "posPct": "59,03%",
+          "perf": "32,64%"
         },
         {
           "rank": "3",
-          "name": "Marrit Jasper",
-          "team": "KS DevelopRes Rzeszów",
-          "matches": 8,
-          "sets": 30,
-          "n": "118",
-          "posPct": "57,63%",
-          "perf": "34,75%"
+          "name": "Justyna Łysiak",
+          "team": "PGE Budowlani Łódź",
+          "matches": 11,
+          "sets": 37,
+          "n": "114",
+          "posPct": "57,89%",
+          "perf": "42,11%"
         },
         {
           "rank": "4",
