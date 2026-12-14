@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:45:00+01:00",
+  "updated": "2026-12-14T19:50:00+01:00",
   "source": {
     "x": "https://x.com/vblineup",
     "site": "https://vblineup.com/women-tauronligakobiet2027"
@@ -1428,6 +1428,165 @@
                 },
                 "photo": "https://www.tauronligakobiet.pl/dl/731326/inline/crop=333x191x1627x2776,scalecrop=315x630/1cbeaf/Sesja_Budowlane__2_.png",
                 "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2622.html"
+              }
+            }
+          ]
+        },
+        {
+          "id": "r11m5",
+          "home": "mie",
+          "away": "mog",
+          "date": "2026-12-14",
+          "time": "17:30",
+          "status": "finished",
+          "score": [
+            2,
+            3
+          ],
+          "sets": [
+            [
+              25,
+              21
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              25,
+              19
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "vblineup": "https://vblineup.com/women-tauronligakobiet2027/matches/stal-mielec-vs-sokol-mogilno-2026-12-13",
+          "official": "https://www.tauronligakobiet.pl/games/action/show/id/1105052.html",
+          "mvp": "Karolina Drużkowska",
+          "pairs": [
+            {
+              "home": {
+                "name": "Weronika Sobiczewska",
+                "team": "mie",
+                "pos": "OPP",
+                "no": 8,
+                "stats": {
+                  "sets": 5,
+                  "pts": 21,
+                  "kills": 19,
+                  "att": 42,
+                  "killPct": 45,
+                  "eff": 36,
+                  "blk": 2,
+                  "ace": 0,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737330/inline/crop=333x121x1734x2921,scalecrop=315x630/91b5f6/WERONIKASOBICZEWSKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2372.html"
+              },
+              "away": {
+                "name": "Melis Durul",
+                "team": "mog",
+                "pos": "OPP",
+                "no": 2,
+                "stats": {
+                  "sets": 5,
+                  "pts": 17,
+                  "kills": 14,
+                  "att": 36,
+                  "killPct": 39,
+                  "eff": 19,
+                  "blk": 3,
+                  "ace": 0,
+                  "err": 5
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730348/inline/crop=340x213x1684x2897,scalecrop=315x630/25efd9/MELIS_DURUL.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1646.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Aleksandra Adamczyk",
+                "team": "mie",
+                "pos": "OH",
+                "no": 12,
+                "stats": {
+                  "sets": 5,
+                  "pts": 21,
+                  "kills": 17,
+                  "att": 42,
+                  "killPct": 40,
+                  "eff": 24,
+                  "blk": 4,
+                  "ace": 0,
+                  "err": 4
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737327/inline/crop=347x106x1776x2960,scalecrop=550x1100/e9ebff/OLAADAMCZYK.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2693.html"
+              },
+              "away": {
+                "name": "Karolina Drużkowska",
+                "team": "mog",
+                "pos": "OH",
+                "no": 3,
+                "stats": {
+                  "sets": 5,
+                  "pts": 26,
+                  "kills": 23,
+                  "att": 49,
+                  "killPct": 47,
+                  "eff": 27,
+                  "blk": 1,
+                  "ace": 2,
+                  "err": 8
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730345/inline/crop=340x220x1663x2865,scalecrop=315x630/2173ea/KAROLINA_DRU__KOWSKA.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/1088.html"
+              }
+            },
+            {
+              "home": {
+                "name": "Linda Andersson",
+                "team": "mie",
+                "pos": "MB",
+                "no": 6,
+                "stats": {
+                  "sets": 5,
+                  "pts": 8,
+                  "kills": 3,
+                  "att": 9,
+                  "killPct": 33,
+                  "eff": 11,
+                  "blk": 5,
+                  "ace": 0,
+                  "err": 3
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/737325/inline/crop=316x103x1688x2847,scalecrop=550x1100/b77c22/LINDAANDERSOON.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/3252.html"
+              },
+              "away": {
+                "name": "Zofia Ejsmont",
+                "team": "mog",
+                "pos": "MB",
+                "no": 11,
+                "stats": {
+                  "sets": 5,
+                  "pts": 12,
+                  "kills": 7,
+                  "att": 17,
+                  "killPct": 41,
+                  "eff": 35,
+                  "blk": 5,
+                  "ace": 0,
+                  "err": 1
+                },
+                "photo": "https://www.tauronligakobiet.pl/dl/730329/inline/crop=362x231x1666x2840,scalecrop=550x1100/f42858/ZOFIA_EJSMONT.png",
+                "profile": "https://www.tauronligakobiet.pl/zawodnicy/id/2786.html"
               }
             }
           ]

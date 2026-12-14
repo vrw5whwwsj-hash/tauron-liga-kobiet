@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "rounds": [
     {
       "round": 1,
@@ -4966,8 +4966,32 @@
           "home": "mie",
           "away": "mog",
           "venue": "Mielec",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              21
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              18,
+              25
+            ],
+            [
+              25,
+              19
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "score": [
+            2,
+            3
+          ],
           "preview": {
             "headline": "ITA — Sokół",
             "text": "ITA TOOLS Stal Mielec — Sokół & Hagric Mogilno, 14.12.2026, godz. 17:30. Mecz dwóch drużyn po zmianie trenera. W Mielcu 9.12 pracę zakończył Jakub Głuszak (3 zwycięstwa w 10 meczach ligowych), a ławkę ponownie obejmuje Dominik Stanisławczyk, który prowadził Stal już w poprzednich sezonach i doprowadził ją do szóstego miejsca. W Mogilnie po rozstaniu z Dawidem Michorem nowym trenerem jest Michal Mašek, dla którego będzie to pierwszy mecz w tej roli. Stal jest 9. (9 pkt) i ma niewielką stratę do ósmego miejsca, Sokół zamyka tabelę (3 pkt, jedno zwycięstwo, 3:2 z #VolleyWrocław). Obie drużyny jeszcze w tym sezonie ze sobą nie grały. Prognoza: Stal 3:0.",
@@ -4992,7 +5016,45 @@
             ],
             "prediction": "3:0"
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1",
+          "mvp": "Karolina Drużkowska",
+          "recap": {
+            "title": "Sokół 3:2 w Mielcu. MVP Drużkowska",
+            "text": "ITA TOOLS Stal Mielec przegrała z Sokołem & Hagric Mogilno 2:3 (25:21, 18:25, 18:25, 25:19, 13:15) w hali MOSiR (610 widzów). Gospodynie prowadziły 1:0 i 2:2, ale tie-breaka 15:13 wygrały przyjezdne, odnosząc drugie zwycięstwo w sezonie — w debiucie trenera Michala Maška. MVP została Karolina Drużkowska, najskuteczniejsza zawodniczka meczu (26 pkt); Melis Durul dodała 17, a Zofia Ejsmont 12. Po stronie Stali po 21 punktów zdobyły Weronika Sobiczewska i Aleksandra Adamczyk. Atak 35%:38%, blok 15:13, asy 2:6. Stal zostaje dziewiąta z 10 punktami, Sokół — mimo wygranej — nadal zamyka tabelę z 5 punktami.",
+            "titleEn": "Sokół win 3–2 in Mielec. MVP Drużkowska",
+            "titleTr": "Sokół, Mielec'te 3-2 kazandı. MVP Drużkowska",
+            "textEn": "ITA TOOLS Stal Mielec lost to Sokół & Hagric Mogilno 2–3 (25:21, 18:25, 18:25, 25:19, 13:15) at MOSiR (610 fans). The hosts led 1–0 and levelled at 2–2, but the visitors took the tie-break 15:13 for their second win of the season — in coach Michal Mašek's debut. MVP Karolina Drużkowska top-scored with 26 points; Melis Durul added 17 and Zofia Ejsmont 12. Weronika Sobiczewska and Aleksandra Adamczyk led Stal with 21 points each. Attack 35% to 38%, blocks 15–13, aces 2–6. Stal stay ninth with 10 points, while Sokół remain bottom with 5 points despite the win.",
+            "textTr": "ITA TOOLS Stal Mielec, MOSiR'de (610 seyirci) Sokół & Hagric Mogilno'ya 2-3 (25:21, 18:25, 18:25, 25:19, 13:15) yenildi. Ev sahibi 1-0 öne geçti ve 2-2'de eşitliği sağladı; ancak tie-break'i 15:13 kazanan konuk ekip, antrenör Michal Mašek'in ilk maçında sezonun ikinci galibiyetini aldı. MVP Karolina Drużkowska 26 sayıyla maçın en skoreri oldu; Melis Durul 17, Zofia Ejsmont 12 sayı ekledi. Stal'de Weronika Sobiczewska ve Aleksandra Adamczyk 21'er sayı yaptı. Hücum %35 - %38, blok 15-13, servis ası 2-6. Stal 10 puanla dokuzuncu sırada kalırken Sokół, galibiyete rağmen 5 puanla son sırada.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105052.html",
+            "homeTop": [
+              {
+                "n": "Weronika Sobiczewska",
+                "p": 21
+              },
+              {
+                "n": "Aleksandra Adamczyk",
+                "p": 21
+              },
+              {
+                "n": "Marta Twardoch",
+                "p": 11
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Karolina Drużkowska",
+                "p": 26
+              },
+              {
+                "n": "Melis Durul",
+                "p": 17
+              },
+              {
+                "n": "Zofia Ejsmont",
+                "p": 12
+              }
+            ]
+          }
         },
         {
           "id": "r11m6",
