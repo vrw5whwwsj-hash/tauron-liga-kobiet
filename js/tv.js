@@ -55,7 +55,7 @@ const TV_MAP = {
   r11m2: "Polsat Sport Fight",
   r11m3: "Polsat Sport 2",
   r11m4: "Polsat Sport 1",
-  r11m5: "Polsat Sport 1",
+  r11m5: "Polsat Sport Extra 2",
   r11m6: "Polsat Sport Extra 3",
   r12m1: "Polsat Sport 1",
   r12m2: "Polsat Sport 1",

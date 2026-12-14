@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-12T13:45:00+01:00",
-  "status": "11. kolejka w trakcie: hit w Rzeszowie dla Budowlanych — DevelopRes 0:3 Budowlani (MVP Rodica Buterez), pierwsza porażka liderek. DevelopRes nadal prowadzi (29 pkt), Budowlani drudzy (27 pkt, tyle samo co ŁKS, który ma mecz zaległy). Wcześniej: Kalisz 3:2 UNI Opole (MVP Jelena Vulin), Radomka 0:3 ŁKS (MVP Pola Nowakowska), Wrocław 3:2 BKS (MVP Julia Mazur). Kolejkę kończą 14.12 Stal Mielec–Sokół (17:30) i Chemik–Pałac (19:00). Ailama Cesé zgłoszona do UNI Opole z numerem 26.",
+  "updatedAt": "2026-12-14T20:05:00+01:00",
+  "status": "11. kolejka: Stal Mielec 2:3 Sokół Mogilno (sety 25:21, 18:25, 18:25, 25:19, 13:15, MVP Karolina Drużkowska 26 pkt) — drugie zwycięstwo Sokoła w debiucie Maška. Chemik Police – Pałac Bydgoszcz trwa (start 19:00). Następna kolejka od 18.12: Radomka–Sokół 20:30, Stal–Wrocław 12:00, Budowlani–Kalisz 15:00, Chemik–Opole 20:30, BKS–Pałac 17:30, DevelopRes–ŁKS 20:30.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -125,8 +125,8 @@
       "name": "Sokół & Hagric Mogilno",
       "city": "Mogilno",
       "coach": "Michal Mašek",
-      "note": "Cel: najwaleczniejsza drużyna ligi. Trzeci sezon w elicie. Dawid Michor zakończył współpracę 6.12.2026; nowym trenerem od 7.12 jest Michal Mašek.",
-      "noteEn": "Aim: toughest team in the league. Third season in the elite. Dawid Michor ended cooperation on 6 Dec 2026; Michal Mašek appointed new coach from 7 Dec.",
+      "note": "Cel: najwaleczniejsza drużyna ligi. Trzeci sezon w elicie. Dawid Michor zakończył współpracę 6.12.2026; nowym trenerem od 7.12 jest Michal Mašek. Drugie zwycięstwo sezonu 14.12 w Mielcu 3:2.",
+      "noteEn": "Aim: toughest team in the league. Third season in the elite. Dawid Michor ended cooperation on 6 Dec 2026; Michal Mašek appointed new coach from 7 Dec. Second win of the season 14 Dec in Mielec 3:2.",
       "color": "#166534"
     },
     {
@@ -191,12 +191,13 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-11T12:18:00",
+    "lastChecked": "2026-12-14T20:00:00",
     "checkedBy": "unita",
     "sources": [
       "tauronligakobiet.pl",
-      "championsleague.cev.eu"
+      "polsatsport.pl",
+      "siatka.org"
     ],
-    "notes": "11. kolejka w trakcie; wyniki czwartkowe i godziny 12. kolejki oraz Pucharu Polski potwierdzone na tauronligakobiet.pl. Cesé nr 26 w składzie UNI na stronie ligi; w składzie CEV jeszcze jej nie ma. VakıfBank–UNI 17.12 o 17:00 czasu polskiego."
+    "notes": "Wynik Stal–Sokół 2:3 potwierdzony (Polsat Sport, VBLineup). Chemik–Pałac w trakcie. Terminy 12. kolejki z oficjalnego terminarza."
   }
 }
