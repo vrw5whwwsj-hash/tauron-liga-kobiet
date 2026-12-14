@@ -60,7 +60,13 @@ function renderVbStats() {
   if (!wrap) return;
   if (!VBDATA) { wrap.innerHTML = `<p class="muted">${t("noData")}</p>`; return; }
   const rounds = (VBDATA.rounds || []).slice().sort((a, b) => b.round - a.round);
-  wrap.innerHTML = rounds.map((r) => `<div class="card"><h2>${t("vbsRoundN").replace("{n}", r.round)}</h2><p class="muted">${t("vbsRoundP")}</p></div>` + (r.matches || []).map(vbMatchCard).join("")).join("");
+  const vbMatchSort = (a, b) => {
+    const fa = a.status === "finished" ? 0 : 1, fb = b.status === "finished" ? 0 : 1;
+    if (fa !== fb) return fa - fb;
+    const ka = (a.date || "") + " " + (a.time || ""), kb = (b.date || "") + " " + (b.time || "");
+    return fa === 0 ? kb.localeCompare(ka) : ka.localeCompare(kb);
+  };
+  wrap.innerHTML = rounds.map((r) => `<div class="card"><h2>${t("vbsRoundN").replace("{n}", r.round)}</h2><p class="muted">${t("vbsRoundP")}</p></div>` + (r.matches || []).slice().sort(vbMatchSort).map(vbMatchCard).join("")).join("");
 }
 async function loadVbStats() {
   try {
