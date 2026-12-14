@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-13. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-13",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-14. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-14",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -56,6 +56,15 @@
       "players": [
         {
           "rank": "1",
+          "name": "Wiktoria Makarewicz",
+          "team": "Metalkas Pałac Bydgoszcz",
+          "matches": 11,
+          "sets": 38,
+          "pts": 199,
+          "perSet": "5,24"
+        },
+        {
+          "rank": "2",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 11,
@@ -64,16 +73,16 @@
           "perSet": "4,57"
         },
         {
-          "rank": "2",
-          "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
-          "matches": 10,
-          "sets": 34,
-          "pts": 178,
-          "perSet": "5,24"
+          "rank": "3",
+          "name": "Karolina Drużkowska",
+          "team": "Sokół & Hagric Mogilno",
+          "matches": 11,
+          "sets": 41,
+          "pts": 190,
+          "perSet": "4,63"
         },
         {
-          "rank": "3",
+          "rank": "4",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 10,
@@ -82,22 +91,13 @@
           "perSet": "4,07"
         },
         {
-          "rank": "4",
-          "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
-          "matches": 10,
-          "sets": 36,
-          "pts": 164,
-          "perSet": "4,56"
-        },
-        {
           "rank": "5",
-          "name": "Jelena Vulin",
-          "team": "NETLAND MKS Kalisz",
-          "matches": 11,
-          "sets": 36,
-          "pts": 160,
-          "perSet": "4,44"
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
+          "matches": 10,
+          "sets": 41,
+          "pts": 170,
+          "perSet": "4,15"
         }
       ]
     },
@@ -109,6 +109,26 @@
       "players": [
         {
           "rank": "1",
+          "name": "Wiktoria Makarewicz",
+          "team": "Metalkas Pałac Bydgoszcz",
+          "matches": 11,
+          "sets": 38,
+          "att": 401,
+          "attack": 176,
+          "eff": "29,68%"
+        },
+        {
+          "rank": "2",
+          "name": "Karolina Drużkowska",
+          "team": "Sokół & Hagric Mogilno",
+          "matches": 11,
+          "sets": 41,
+          "att": 421,
+          "attack": 163,
+          "eff": "23,52%"
+        },
+        {
+          "rank": "3",
           "name": "Iris Vos",
           "team": "BKS ZGO Bielsko-Biała",
           "matches": 11,
@@ -118,17 +138,7 @@
           "eff": "26,08%"
         },
         {
-          "rank": "2",
-          "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
-          "matches": 10,
-          "sets": 34,
-          "att": 355,
-          "attack": 157,
-          "eff": "30,42%"
-        },
-        {
-          "rank": "3",
+          "rank": "4",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 10,
@@ -138,24 +148,14 @@
           "eff": "19,10%"
         },
         {
-          "rank": "4",
-          "name": "Elles Dambrink",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 10,
-          "sets": 38,
-          "att": 354,
-          "attack": 141,
-          "eff": "27,12%"
-        },
-        {
           "rank": "5",
-          "name": "Karolina Drużkowska",
-          "team": "Sokół & Hagric Mogilno",
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
           "matches": 10,
-          "sets": 36,
-          "att": 372,
-          "attack": 140,
-          "eff": "23,12%"
+          "sets": 41,
+          "att": 352,
+          "attack": 153,
+          "eff": "28,69%"
         }
       ]
     },
@@ -231,10 +231,19 @@
           "rank": "2",
           "name": "Natalia Mędrzyk",
           "team": "LOTTO Chemik Police",
-          "matches": 9,
-          "sets": 37,
+          "matches": 10,
+          "sets": 39,
           "ace": 15,
-          "perSet": "0,41"
+          "perSet": "0,38"
+        },
+        {
+          "rank": "3",
+          "name": "Sandra Świętoń",
+          "team": "Sokół & Hagric Mogilno",
+          "matches": 11,
+          "sets": 40,
+          "ace": 14,
+          "perSet": "0,35"
         },
         {
           "rank": "3",
@@ -246,22 +255,13 @@
           "perSet": "0,30"
         },
         {
-          "rank": "4",
+          "rank": "5",
           "name": "Kateryna Zhylinska",
           "team": "MOYA Radomka Radom",
           "matches": 11,
           "sets": 41,
           "ace": 13,
           "perSet": "0,32"
-        },
-        {
-          "rank": "4",
-          "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
-          "matches": 11,
-          "sets": 42,
-          "ace": 13,
-          "perSet": "0,31"
         }
       ]
     },
@@ -340,6 +340,15 @@
         },
         {
           "rank": "2",
+          "name": "Agata Nowak",
+          "team": "LOTTO Chemik Police",
+          "matches": 11,
+          "sets": 44,
+          "digs": 179,
+          "perSet": "4,07"
+        },
+        {
+          "rank": "3",
           "name": "Krystyna Niemtseva",
           "team": "MOYA Radomka Radom",
           "matches": 11,
@@ -348,22 +357,13 @@
           "perSet": "4,29"
         },
         {
-          "rank": "3",
-          "name": "Agata Nowak",
-          "team": "LOTTO Chemik Police",
-          "matches": 10,
-          "sets": 40,
-          "digs": 161,
-          "perSet": "4,03"
-        },
-        {
           "rank": "4",
           "name": "Alika Lutsenko",
-          "team": "ITA TOOLS STAL Mielec",
-          "matches": 9,
-          "sets": 38,
-          "digs": 151,
-          "perSet": "3,97"
+          "team": "ITA TOOLS Stal Mielec",
+          "matches": 10,
+          "sets": 42,
+          "digs": 163,
+          "perSet": "3,88"
         },
         {
           "rank": "5",

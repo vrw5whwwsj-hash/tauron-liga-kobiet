@@ -4641,7 +4641,7 @@
       "round": 11,
       "label": "11. kolejka",
       "window": "10.12–14.12.2026",
-      "status": "w trakcie",
+      "status": "zakończona",
       "matches": [
         {
           "id": "r11m1",
@@ -5063,8 +5063,28 @@
           "home": "che",
           "away": "byd",
           "venue": "Police",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              19
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              21,
+              25
+            ],
+            [
+              20,
+              25
+            ]
+          ],
+          "score": [
+            1,
+            3
+          ],
           "preview": {
             "headline": "LOTTO — Metalkas",
             "text": "LOTTO Chemik Police — Metalkas Pałac Bydgoszcz, 14.12.2026, godz. 19:00. Chemik jest 4. (18 pkt, 7 zwycięstw), ale w poprzedniej kolejce przegrał 1:3 w Łodzi z Budowlanymi; wcześniej wygrał trzy mecze z rzędu, w tym dwa tie-breaki, ze Stalą i BKS. W tamtym meczu Maja Koput osiągnęła 100 bloków w lidze. Pałac jest 8. (12 pkt, 4 zwycięstwa) i przegrał trzy ostatnie spotkania 0:3 (z ŁKS, DevelopResem i Radomką). Największą gwiazdą gości jest Wiktoria Makarewicz, liderka rankingów punktów (178) i ataku (157) oraz zawodniczka z największą liczbą nagród MVP (4). Chemik ma w swoich szeregach Oliwię Sieradzką (156 pkt) i Natalię Mędrzyk (15 asów, 2. w lidze). Obie drużyny jeszcze w tym sezonie ze sobą nie grały. Prognoza: Chemik 3:1.",
@@ -5089,7 +5109,45 @@
             ],
             "prediction": "3:1"
           },
-          "tv": "Polsat Sport Extra 3"
+          "tv": "Polsat Sport Extra 3",
+          "mvp": "Marta Łyczakowska",
+          "recap": {
+            "title": "Pałac 3:1 w Szczecinie. MVP Łyczakowska",
+            "text": "LOTTO Chemik Police przegrał z Metalkas Pałacem Bydgoszcz 1:3 (25:19, 19:25, 21:25, 20:25) w Enea Arenie w Szczecinie (1522 widzów). Gospodynie wygrały pierwszego seta, ale trzy kolejne padły łupem bydgoszczanek, które przerwały serię trzech porażek z rzędu i z 15 punktami zajmują 8. miejsce. MVP została rozgrywająca Marta Łyczakowska (2 pkt, 49 asyst). Najskuteczniejsza była Wiktoria Makarewicz — 21 punktów (19 atakiem, 1 blok, 1 as); Emilia Pinczewska dodała 13, a Katherine Ferguson 11. Po stronie Chemika po 14 punktów zdobyły Maja Koput i Oliwia Sieradzka, Julia Orzoł dodała 13. Atak 35%:42%, blok 10:7, asy 4:1. Chemik zostaje czwarty z 18 punktami.",
+            "titleEn": "Pałac win 3–1 in Szczecin. MVP Łyczakowska",
+            "titleTr": "Pałac, Szczecin'de 3-1 kazandı. MVP Łyczakowska",
+            "textEn": "LOTTO Chemik Police lost to Metalkas Pałac Bydgoszcz 1–3 (25:19, 19:25, 21:25, 20:25) at Enea Arena in Szczecin (1,522 fans). The hosts took the first set, but Bydgoszcz won the next three to end a run of three straight defeats and sit 8th with 15 points. MVP was setter Marta Łyczakowska (2 pts, 49 assists). Wiktoria Makarewicz top-scored with 21 points (19 kills, 1 block, 1 ace); Emilia Pinczewska added 13 and Katherine Ferguson 11. Maja Koput and Oliwia Sieradzka led Chemik with 14 points each, Julia Orzoł added 13. Attack 35% to 42%, blocks 10–7, aces 4–1. Chemik stay fourth with 18 points.",
+            "textTr": "LOTTO Chemik Police, Szczecin'deki Enea Arena'da (1522 seyirci) Metalkas Pałac Bydgoszcz'a 1-3 (25:19, 19:25, 21:25, 20:25) yenildi. Ev sahibi ilk seti aldı; ancak sonraki üç seti kazanan Bydgoszcz, üst üste üç yenilgi serisini bitirdi ve 15 puanla 8. sırada. MVP, pasör Marta Łyczakowska oldu (2 sayı, 49 asist). En skorer isim 21 sayıyla Wiktoria Makarewicz'di (19 hücum, 1 blok, 1 ace); Emilia Pinczewska 13, Katherine Ferguson 11 sayı ekledi. Chemik'te Maja Koput ve Oliwia Sieradzka 14'er, Julia Orzoł 13 sayı yaptı. Hücum %35 - %42, blok 10-7, ace 4-1. Chemik 18 puanla dördüncü sırada kalıyor.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105054.html",
+            "homeTop": [
+              {
+                "n": "Maja Koput",
+                "p": 14
+              },
+              {
+                "n": "Oliwia Sieradzka",
+                "p": 14
+              },
+              {
+                "n": "Julia Orzoł",
+                "p": 13
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Wiktoria Makarewicz",
+                "p": 21
+              },
+              {
+                "n": "Emilia Pinczewska",
+                "p": 13
+              },
+              {
+                "n": "Katherine Ferguson",
+                "p": 11
+              }
+            ]
+          }
         }
       ]
     },
