@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "rounds": [
     {
       "round": 1,
@@ -5257,7 +5257,7 @@
         {
           "id": "r13m1",
           "date": "2027-01-01",
-          "time": null,
+          "time": "17:30",
           "home": "bks",
           "away": "opo",
           "venue": "Bielsko-Biała",
@@ -5270,7 +5270,7 @@
         },
         {
           "id": "r13m2",
-          "date": "2027-01-01",
+          "date": "2027-02-23",
           "time": null,
           "home": "kal",
           "away": "che",
