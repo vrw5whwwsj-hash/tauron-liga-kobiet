@@ -1,1 +1,42 @@
-$(cat /tmp/feed-status_updated.json)
+{
+  "checkedAt": "2026-12-08T20:00:00+01:00",
+  "seasonStart": "2026-10-02",
+  "liveResultsAvailable": true,
+  "checks": [
+    {
+      "id": "pls-tiles",
+      "url": "https://www.tauronligakobiet.pl/games.html",
+      "ok": true,
+      "http": 200,
+      "note": "20:00 08.12: 10. kolejka zakończona (Budowlani 3:1 Chemik, Kalisz 3:0 BKS). 11. kolejka: 10.12 Kalisz–UNI 17:30, Radomka–ŁKS 20:30; 11.12 Wrocław–BKS 17:30; 12.12 DevelopRes–Budowlani 12:00; 14.12 Stal–Sokół 17:30, Chemik–Pałac 19:00. TV z kafelków/oficjalnych: PS1, PS2, PS3 + Box Go."
+    },
+    {
+      "id": "pls-news",
+      "url": "https://www.tauronligakobiet.pl/",
+      "ok": true,
+      "http": 200,
+      "note": "News z 7–8.12: Kalisz 3:0 BKS (4. wygrana), Budowlani 3:1 Chemik, Mašek nowym trenerem Sokoła, 100 bloków Abramajtys i Koput. Tabela po 10: DevelopRes 29, Budowlani 24, ŁKS 24."
+    },
+    {
+      "id": "polsat-plan",
+      "url": "https://www.polsatsport.pl/",
+      "ok": true,
+      "http": 200,
+      "note": "Plan 11. kolejki: 10.12 Kalisz–UNI PS1/PS3, Radomka–ŁKS PS3; 11.12 Wrocław–BKS PS2; 12.12 DevelopRes–Budowlani PS1; 14.12 Stal–Sokół PS1. Reszta głównie PS1 + Box Go."
+    },
+    {
+      "id": "siatka-relacje",
+      "url": "https://siatka.org/",
+      "ok": true,
+      "http": 200,
+      "note": "Terminarz 11. kolejki zgodny z oficjalnym. Brak nowych relacji wymagających aktualizacji wyników."
+    },
+    {
+      "id": "volleybox-matches",
+      "url": "https://women.volleybox.net/pl/matches",
+      "ok": false,
+      "http": 403,
+      "note": "Cloudflare. Wyników nie bierzemy."
+    }
+  ]
+}
