@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "rounds": [
     {
       "round": 1,
@@ -5170,7 +5170,7 @@
             "headline": "MOYA — Sokół",
             "text": "MOYA Radomka Radom — Sokół & Hagric Mogilno, 18.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r12m2",
@@ -5185,7 +5185,7 @@
             "headline": "ITA — #VolleyWrocław",
             "text": "ITA TOOLS Stal Mielec — #VolleyWrocław, 19.12.2026, godz. 12:00."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r12m3",
@@ -5200,7 +5200,7 @@
             "headline": "PGE — NETLAND",
             "text": "PGE Budowlani Łódź — NETLAND MKS Kalisz, 20.12.2026, godz. 15:00."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r12m4",
@@ -5215,7 +5215,7 @@
             "headline": "LOTTO — UNI",
             "text": "LOTTO Chemik Police — UNI Opole, 20.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r12m5",
@@ -5229,7 +5229,8 @@
           "preview": {
             "headline": "BKS — Metalkas",
             "text": "BKS ZGO Bielsko-Biała — Metalkas Pałac Bydgoszcz, 21.12.2026, godz. 17:30."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r12m6",
@@ -5244,7 +5245,7 @@
             "headline": "KS — ŁKS",
             "text": "KS DevelopRes Rzeszów — ŁKS Commercecon Łódź, 21.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 1"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         }
       ]
     },
