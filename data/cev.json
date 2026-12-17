@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "updated": "2026-12-17",
-  "note": "Faza grupowa 24.11.2026–03.02.2027. 3. kolejka (stan 17.12.2026; do rozegrania 17.12 wieczorem: Milano – Fenerbahçe): grupa A: VakıfBank 3:0 UNI Opole (25:19, 25:18, 25:23; UNI bez Ailamy Cesé — nie poleciała do Stambułu), Mulhouse 3:2 w Beveren; grupa B: Conegliano 3:0 w Rzeszowie, Novara 3:0 Dresden; grupa C: Vasas 3:0 Levallois; grupa D: Eczacıbaşı 3:1 Scandicci (25:21, 21:25, 25:20, 25:22), Turan – Tent 3:0 walkowerem (decyzja CEV po tragedii w Bariču — Tent nie dojechał do Azerbejdżanu, bez dodatkowych sankcji); grupa E: Galatasaray 3:0 Voluntari, Budowlani 3:0 w Suhl. Wyniki po 2 kolejkach: grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden, Novara 3:2 DevelopRes; grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas, Fenerbahçe 3:0 Levallois; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan, Scandicci 3:0 Tent; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari, Galatasaray 3:1 Suhl, Budowlani 3:0 Voluntari.",
+  "note": "Faza grupowa 24.11.2026–03.02.2027. 3. kolejka domknięta (17.12.2026): grupa A: VakıfBank 3:0 UNI Opole (25:19, 25:18, 25:23; UNI bez Ailamy Cesé — nie poleciała do Stambułu), Mulhouse 3:2 w Beveren; grupa B: Conegliano 3:0 w Rzeszowie, Novara 3:0 Dresden; grupa C: Vasas 3:0 Levallois, Milano 3:0 Fenerbahçe (25:23, 25:21, 25:22); grupa D: Eczacıbaşı 3:1 Scandicci (25:21, 21:25, 25:20, 25:22), Turan – Tent 3:0 walkowerem (decyzja CEV po tragedii w Bariču — Tent nie dojechał do Azerbejdżanu, bez dodatkowych sankcji); grupa E: Galatasaray 3:0 Voluntari, Budowlani 3:0 w Suhl. Wyniki po 2 kolejkach: grupa A: VakıfBank 3:0 Asterix, Opole 3:0 Mulhouse, VakıfBank 3:0 Mulhouse, Opole 3:0 Asterix; grupa B: Novara 3:2 Conegliano, DevelopRes 3:0 Dresden, Conegliano 3:0 Dresden, Novara 3:2 DevelopRes; grupa C: Fenerbahçe 3:0 Vasas, Milano 3:0 Levallois, Milano 3:0 Vasas, Fenerbahçe 3:0 Levallois; grupa D: Eczacıbaşı 3:0 Tent, Scandicci 3:1 Turan, Eczacıbaşı 3:0 Turan, Scandicci 3:0 Tent; grupa E: Galatasaray 3:1 Budowlani, Suhl 3:2 Voluntari, Galatasaray 3:1 Suhl, Budowlani 3:0 Voluntari.",
   "sources": [
     {
       "name": "CEV Champions League",
@@ -1360,6 +1360,26 @@
         [
           25,
           20
+        ],
+        [
+          25,
+          22
+        ]
+      ]
+    },
+    "milano-fener": {
+      "score": [
+        3,
+        0
+      ],
+      "sets": [
+        [
+          25,
+          23
+        ],
+        [
+          25,
+          21
         ],
         [
           25,
