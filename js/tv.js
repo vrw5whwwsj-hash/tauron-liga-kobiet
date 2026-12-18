@@ -68,7 +68,7 @@ function tvLine(m) {
   const ch = (m && (m.tv || TV_MAP[m.id])) || "";
   if (!ch) return "";
   const label = typeof t === "function" ? t("tv") : "TV";
-  return `<div class=\"pred\">${label}: ${ch}</div>`;
+  return `<div class="pred">${label}: ${ch}</div>`;
 }
 I18N.pl.tv = "TV";
 I18N.en.tv = "TV";
