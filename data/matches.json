@@ -5197,7 +5197,7 @@
       "round": 12,
       "label": "12. kolejka",
       "window": "18.12–21.12.2026",
-      "status": "zaplanowana",
+      "status": "w toku",
       "matches": [
         {
           "id": "r12m1",
@@ -5206,13 +5206,71 @@
           "home": "rad",
           "away": "mog",
           "venue": "Radom",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              21
+            ],
+            [
+              23,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              16,
+              25
+            ]
+          ],
+          "score": [
+            1,
+            3
+          ],
           "preview": {
             "headline": "MOYA — Sokół",
             "text": "MOYA Radomka Radom — Sokół & Hagric Mogilno, 18.12.2026, godz. 20:30."
           },
-          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go",
+          "mvp": "Karolina Drużkowska",
+          "recap": {
+            "title": "Sensacja w Radomiu. Sokół 3:1, MVP Drużkowska",
+            "text": "MOYA Radomka Radom przegrała z Sokołem & Hagric Mogilno 1:3 (25:21, 23:25, 19:25, 16:25) w hali ENEA RCS w Radomiu (630 widzów). Gospodynie wygrały pierwszego seta, ale trzy kolejne padły łupem ostatniej w tabeli drużyny z Mogilna, która odniosła trzecie zwycięstwo w sezonie. Sokół z 8 punktami awansował na 11. miejsce, spychając #VolleyWrocław na ostatnią pozycję. MVP została Karolina Drużkowska — 24 punkty (22 atakiem, 2 asy) — która z 214 punktami umocniła się na czele rankingu punktowego ligi. Najskuteczniejsza w meczu była Aleksandra Dudek — 26 punktów (19 atakiem, 4 blokiem, 3 asy); Weronika Gierszewska dodała 10, a Kornelia Garita 9 (w tym 6 bloków). Po stronie Sokoła Barbara Zakościelna zdobyła 11 punktów, a Charlotte Krenicky i Zofia Ejsmont po 9. Blok 16:11 dla Radomki, asy 3:5. Radomka pozostaje piąta z 18 punktami.",
+            "titleEn": "Upset in Radom. Sokół win 3–1, MVP Drużkowska",
+            "titleTr": "Radom'da sürpriz. Sokół 3-1 kazandı, MVP Drużkowska",
+            "textEn": "MOYA Radomka Radom lost to Sokół & Hagric Mogilno 1–3 (25:21, 23:25, 19:25, 16:25) at ENEA RCS in Radom (630 fans). The hosts took the first set, but the league's bottom side from Mogilno won the next three to claim their third win of the season. Sokół move up to 11th with 8 points, pushing #VolleyWrocław to last place. MVP was Karolina Drużkowska — 24 points (22 kills, 2 aces) — who extended her lead atop the league scoring ranking with 214 points. Aleksandra Dudek top-scored in the match with 26 points (19 kills, 4 blocks, 3 aces); Weronika Gierszewska added 10 and Kornelia Garita 9 (including 6 blocks). For Sokół, Barbara Zakościelna scored 11, with Charlotte Krenicky and Zofia Ejsmont on 9 each. Blocks 16–11 to Radomka, aces 3–5. Radomka stay fifth with 18 points.",
+            "textTr": "MOYA Radomka Radom, Radom'daki ENEA RCS salonunda (630 seyirci) Sokół & Hagric Mogilno'ya 1-3 (25:21, 23:25, 19:25, 16:25) yenildi. Ev sahibi ilk seti aldı; ancak ligin son sırasındaki Mogilno sonraki üç seti kazanarak sezonun üçüncü galibiyetini elde etti. Sokół 8 puanla 11. sıraya yükseldi ve #VolleyWrocław'u son sıraya itti. MVP, 24 sayı (22 hücum, 2 ace) üreten ve 214 sayıyla ligin sayı sıralamasındaki liderliğini pekiştiren Karolina Drużkowska oldu. Maçın en skoreri 26 sayıyla Aleksandra Dudek'ti (19 hücum, 4 blok, 3 ace); Weronika Gierszewska 10, Kornelia Garita 9 sayı (6 blok) ekledi. Sokół'de Barbara Zakościelna 11, Charlotte Krenicky ve Zofia Ejsmont 9'ar sayı yaptı. Blok 16-11 Radomka, ace 3-5. Radomka 18 puanla beşinci sırada kalıyor.",
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105060.html",
+            "homeTop": [
+              {
+                "n": "Aleksandra Dudek",
+                "p": 26
+              },
+              {
+                "n": "Weronika Gierszewska",
+                "p": 10
+              },
+              {
+                "n": "Kornelia Garita",
+                "p": 9
+              }
+            ],
+            "awayTop": [
+              {
+                "n": "Karolina Drużkowska",
+                "p": 24
+              },
+              {
+                "n": "Barbara Zakościelna",
+                "p": 11
+              },
+              {
+                "n": "Charlotte Krenicky",
+                "p": 9
+              }
+            ]
+          }
         },
         {
           "id": "r12m2",
