@@ -3,7 +3,7 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-17T20:00:00+01:00",
+  "updatedAt": "2026-12-18T13:30:00+01:00",
   "status": "11. kolejka zakończona: Chemik Police 1:3 Metalkas Pałac Bydgoszcz (25:19, 19:25, 21:25, 20:25). Tabela po 11: DevelopRes 29, Budowlani 27, ŁKS 27, Chemik 18, Radomka 18, UNI 15, Kalisz 15, Pałac 15, Stal 10, BKS 10, Wrocław 6, Sokół 5. Następna (12.) od 18.12: Radomka–Sokół 20:30, Stal–Wrocław 12:00, Budowlani–Kalisz 15:00, Chemik–Opole 20:30, BKS–Pałac 17:30, DevelopRes–ŁKS 20:30. TV: Polsat Sport 1 / Extra 2 / Box Go.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
@@ -188,6 +188,14 @@
       "noteEn": "Muscle injury, training individually and yet to play this season (absence confirmed e.g. on 8 Nov before the Bydgoszcz match). No return date given.",
       "noteTr": "Kas sakatlığı, bireysel antrenman yapıyor ve bu sezon henüz oynamadı (yokluğu 8 Kasım'da Bydgoszcz maçı öncesinde de doğrulandı). Dönüş tarihi açıklanmadı.",
       "updated": "2026-12-12"
+    },
+    {
+      "player": "Katarzyna Nowak",
+      "team": "Sokół & Hagric Mogilno",
+      "note": "Uraz stawu skokowego doznany na jednym z ostatnich treningów. Nie zagra w meczu 18.12. Jest już po niezbędnych czynnościach medycznych w Guardian Clinic. Klub nie podał przewidywanego czasu przerwy.",
+      "noteEn": "Ankle injury sustained in one of the team's recent training sessions. She will miss the match on 18 Dec. She has already undergone the necessary medical procedures at Guardian Clinic. The club has not announced an expected return date.",
+      "noteTr": "Son antrenmanlardan birinde ayak bileği sakatlığı yaşadı. 18 Aralık'taki maçta oynamayacak. Guardian Clinic'te gerekli tıbbi işlemleri tamamladı. Kulüp, dönüş için öngörülen bir süre açıklamadı.",
+      "updated": "2026-12-18"
     }
   ],
   "verification": {
