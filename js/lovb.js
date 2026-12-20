@@ -91,7 +91,13 @@ function renderLovb() {
       const day = new Intl.DateTimeFormat(lovbLocale(), { timeZone: "Europe/Warsaw", weekday: "long", day: "numeric", month: "long" }).format(d);
       const time = new Intl.DateTimeFormat(lovbLocale(), { timeZone: "Europe/Warsaw", hour: "2-digit", minute: "2-digit" }).format(d);
       const motw = m.motw ? `<span class="tag">${lovbEsc(t("lovbMotw"))}</span>` : "";
-      return `<article class="card lovb-match"><div class="muted">${lovbEsc(day.charAt(0).toUpperCase() + day.slice(1))} · ${lovbEsc(time)} (${lovbEsc(t("lovbTimePl"))})${m.venue ? " · " + lovbEsc(m.venue) : ""}</div><div class="match"><div class="side">${lovbEsc(hn.name)}</div><div class="mid"><strong>– : –</strong></div><div class="side away">${lovbEsc(an.name)}</div></div>${motw}</article>`;
+      let stream = "";
+      if (m.stream && m.stream.platform === "youtube" && m.stream.url) {
+        stream = `<p class="lovb-stream"><a href="${lovbEsc(m.stream.url)}" target="_blank" rel="noopener">${lovbEsc(t("lovbWatchLive"))}</a></p>`;
+      } else if (m.stream && m.stream.platform === "espn") {
+        stream = `<p class="lovb-stream muted">${lovbEsc(t("lovbEspnNote"))}</p>`;
+      }
+      return `<article class="card lovb-match"><div class="muted">${lovbEsc(day.charAt(0).toUpperCase() + day.slice(1))} · ${lovbEsc(time)} (${lovbEsc(t("lovbTimePl"))})${m.venue ? " · " + lovbEsc(m.venue) : ""}</div><div class="match"><div class="side">${lovbEsc(hn.name)}</div><div class="mid"><strong>– : –</strong></div><div class="side away">${lovbEsc(an.name)}</div></div>${motw}${stream}</article>`;
     }).join("") || `<p class="muted">${lovbEsc(t("noData"))}</p>`;
   }
 

@@ -21,4 +21,6 @@
 }
 .lovb-note { font-size: 16px; line-height: 1.55; text-align: justify; hyphens: auto; }
 .lovb-match .sets { margin-top: 4px; }
+.lovb-stream { margin-top: 8px; font: 700 13px var(--sans); letter-spacing: .03em; }
+.lovb-stream a { text-decoration: underline; }
 #sec-lovb h3 { margin-top: 16px; }
