@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "rounds": [
     {
       "round": 1,
@@ -5399,7 +5399,7 @@
           "score": null,
           "preview": {
             "headline": "BKS — UNI",
-            "text": "BKS ZGO Bielsko-Biała — UNI Opole, 01.01.2027, godzina do potwierdzenia."
+            "text": "BKS ZGO Bielsko-Biała — UNI Opole, 01.01.2027, godz. 17:30."
           }
         },
         {
@@ -5419,7 +5419,7 @@
         {
           "id": "r13m3",
           "date": "2027-01-02",
-          "time": null,
+          "time": "20:30",
           "home": "lks",
           "away": "bud",
           "venue": "Łódź",
@@ -5427,13 +5427,13 @@
           "score": null,
           "preview": {
             "headline": "ŁKS — PGE",
-            "text": "ŁKS Commercecon Łódź — PGE Budowlani Łódź, 02.01.2027, godzina do potwierdzenia."
+            "text": "ŁKS Commercecon Łódź — PGE Budowlani Łódź, 02.01.2027, godz. 20:30."
           }
         },
         {
           "id": "r13m4",
           "date": "2027-01-02",
-          "time": null,
+          "time": "12:00",
           "home": "byd",
           "away": "mie",
           "venue": "Bydgoszcz",
@@ -5441,13 +5441,13 @@
           "score": null,
           "preview": {
             "headline": "Metalkas — ITA",
-            "text": "Metalkas Pałac Bydgoszcz — ITA TOOLS Stal Mielec, 02.01.2027, godzina do potwierdzenia."
+            "text": "Metalkas Pałac Bydgoszcz — ITA TOOLS Stal Mielec, 02.01.2027, godz. 12:00."
           }
         },
         {
           "id": "r13m5",
           "date": "2027-01-03",
-          "time": null,
+          "time": "19:00",
           "home": "wro",
           "away": "rad",
           "venue": "Wrocław",
@@ -5455,13 +5455,13 @@
           "score": null,
           "preview": {
             "headline": "#VolleyWrocław — MOYA",
-            "text": "#VolleyWrocław — MOYA Radomka Radom, 03.01.2027, godzina do potwierdzenia."
+            "text": "#VolleyWrocław — MOYA Radomka Radom, 03.01.2027, godz. 19:00."
           }
         },
         {
           "id": "r13m6",
           "date": "2027-01-04",
-          "time": null,
+          "time": "19:00",
           "home": "mog",
           "away": "dev",
           "venue": "Mogilno",
@@ -5469,7 +5469,7 @@
           "score": null,
           "preview": {
             "headline": "Sokół — KS",
-            "text": "Sokół & Hagric Mogilno — KS DevelopRes Rzeszów, 04.01.2027, godzina do potwierdzenia."
+            "text": "Sokół & Hagric Mogilno — KS DevelopRes Rzeszów, 04.01.2027, godz. 19:00."
           }
         }
       ]
