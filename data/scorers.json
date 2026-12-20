@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-19. Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-19",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-20. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-20",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -167,21 +167,21 @@
       "players": [
         {
           "rank": "1",
+          "name": "Saša Planinšec",
+          "team": "PGE Budowlani Łódź",
+          "matches": 12,
+          "sets": 41,
+          "block": 44,
+          "perSet": "1,07"
+        },
+        {
+          "rank": "1",
           "name": "Kornelia Garita",
           "team": "MOYA Radomka Radom",
           "matches": 12,
           "sets": 45,
           "block": 44,
           "perSet": "0,98"
-        },
-        {
-          "rank": "2",
-          "name": "Saša Planinšec",
-          "team": "PGE Budowlani Łódź",
-          "matches": 11,
-          "sets": 37,
-          "block": 42,
-          "perSet": "1,14"
         },
         {
           "rank": "3",
@@ -295,11 +295,11 @@
           "rank": "3",
           "name": "Justyna Łysiak",
           "team": "PGE Budowlani Łódź",
-          "matches": 11,
-          "sets": 37,
-          "n": "114",
-          "posPct": "57,89%",
-          "perf": "42,11%"
+          "matches": 12,
+          "sets": 41,
+          "n": "122",
+          "posPct": "58,20%",
+          "perf": "42,62%"
         },
         {
           "rank": "4",
@@ -362,17 +362,17 @@
           "team": "ITA TOOLS Stal Mielec",
           "matches": 11,
           "sets": 46,
-          "digs": 173,
-          "perSet": "3,76"
+          "digs": 172,
+          "perSet": "3,74"
         },
         {
           "rank": "5",
-          "name": "Julia Bińczycka",
-          "team": "ITA TOOLS Stal Mielec",
+          "name": "Justyna Łysiak",
+          "team": "PGE Budowlani Łódź",
           "matches": 12,
-          "sets": 51,
-          "digs": 150,
-          "perSet": "2,94"
+          "sets": 41,
+          "digs": 164,
+          "perSet": "4,00"
         }
       ]
     }

@@ -5354,6 +5354,7 @@
             "text": "PGE Budowlani Łódź — NETLAND MKS Kalisz, 20.12.2026, godz. 15:00."
           },
           "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go",
+          "mvp": "Martyna Grajber-Nowakowska",
           "recap": {
             "title": "Budowlani 3:1 z Kaliszem",
             "text": "PGE Budowlani Łódź pokonały NETLAND MKS Kalisz 3:1 (25:16, 19:25, 25:12, 25:20) w meczu 12. kolejki. MVP: Martyna Grajber-Nowakowska. Sport Arena w Łodzi, 1600 widzów. Najskuteczniejsze: Didona Zadorojnaj 18 pkt, Martyna Grajber-Nowakowska 16, Sasa Planinšec 11 (gospodynie); Zuzanna Kuligowska 18, Yalain De La Peña 11, Sonia Kubacka 10 (gościnie).",
@@ -5363,32 +5364,33 @@
             "textTr": "PGE Budowlani Łódź, 12. haftada NETLAND MKS Kalisz'i 3-1 (25:16, 19:25, 25:12, 25:20) yendi. MVP: Martyna Grajber-Nowakowska. Sport Arena Łódź'da 1600 seyirci. En skoreri: Didona Zadorojnaj 18 sayı, Martyna Grajber-Nowakowska 16, Sasa Planinšec 11 (ev sahibi); Zuzanna Kuligowska 18, Yalain De La Peña 11, Sonia Kubacka 10 (deplasman).",
             "homeTop": [
               {
-                "name": "Didona Zadorojnaj",
-                "pts": 18
+                "n": "Didona Zadorojnaj",
+                "p": 18
               },
               {
-                "name": "Martyna Grajber-Nowakowska",
-                "pts": 16
+                "n": "Martyna Grajber-Nowakowska",
+                "p": 16
               },
               {
-                "name": "Sasa Planinšec",
-                "pts": 11
+                "n": "Sasa Planinšec",
+                "p": 11
               }
             ],
             "awayTop": [
               {
-                "name": "Zuzanna Kuligowska",
-                "pts": 18
+                "n": "Zuzanna Kuligowska",
+                "p": 18
               },
               {
-                "name": "Yalain De La Peña",
-                "pts": 11
+                "n": "Yalain De La Peña",
+                "p": 11
               },
               {
-                "name": "Sonia Kubacka",
-                "pts": 10
+                "n": "Sonia Kubacka",
+                "p": 10
               }
-            ]
+            ],
+            "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105056.html"
           }
         },
         {
