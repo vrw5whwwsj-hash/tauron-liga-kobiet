@@ -5327,13 +5327,69 @@
           "home": "bud",
           "away": "kal",
           "venue": "Łódź",
-          "sets": null,
-          "score": null,
+          "sets": [
+            [
+              25,
+              16
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              25,
+              12
+            ],
+            [
+              25,
+              20
+            ]
+          ],
+          "score": [
+            3,
+            1
+          ],
           "preview": {
             "headline": "PGE — NETLAND",
             "text": "PGE Budowlani Łódź — NETLAND MKS Kalisz, 20.12.2026, godz. 15:00."
           },
-          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go",
+          "recap": {
+            "title": "Budowlani 3:1 z Kaliszem",
+            "text": "PGE Budowlani Łódź pokonały NETLAND MKS Kalisz 3:1 (25:16, 19:25, 25:12, 25:20) w meczu 12. kolejki. MVP: Martyna Grajber-Nowakowska. Sport Arena w Łodzi, 1600 widzów. Najskuteczniejsze: Didona Zadorojnaj 18 pkt, Martyna Grajber-Nowakowska 16, Sasa Planinšec 11 (gospodynie); Zuzanna Kuligowska 18, Yalain De La Peña 11, Sonia Kubacka 10 (gościnie).",
+            "titleEn": "Budowlani beat Kalisz 3–1",
+            "titleTr": "Budowlani, Kalisz'i 3-1 yendi",
+            "textEn": "PGE Budowlani Łódź beat NETLAND MKS Kalisz 3–1 (25:16, 19:25, 25:12, 25:20) in round 12. MVP: Martyna Grajber-Nowakowska. 1600 fans at Sport Arena Łódź. Top scorers: Didona Zadorojnaj 18 pts, Martyna Grajber-Nowakowska 16, Sasa Planinšec 11 (home); Zuzanna Kuligowska 18, Yalain De La Peña 11, Sonia Kubacka 10 (away).",
+            "textTr": "PGE Budowlani Łódź, 12. haftada NETLAND MKS Kalisz'i 3-1 (25:16, 19:25, 25:12, 25:20) yendi. MVP: Martyna Grajber-Nowakowska. Sport Arena Łódź'da 1600 seyirci. En skoreri: Didona Zadorojnaj 18 sayı, Martyna Grajber-Nowakowska 16, Sasa Planinšec 11 (ev sahibi); Zuzanna Kuligowska 18, Yalain De La Peña 11, Sonia Kubacka 10 (deplasman).",
+            "homeTop": [
+              {
+                "name": "Didona Zadorojnaj",
+                "pts": 18
+              },
+              {
+                "name": "Martyna Grajber-Nowakowska",
+                "pts": 16
+              },
+              {
+                "name": "Sasa Planinšec",
+                "pts": 11
+              }
+            ],
+            "awayTop": [
+              {
+                "name": "Zuzanna Kuligowska",
+                "pts": 18
+              },
+              {
+                "name": "Yalain De La Peña",
+                "pts": 11
+              },
+              {
+                "name": "Sonia Kubacka",
+                "pts": 10
+              }
+            ]
+          }
         },
         {
           "id": "r12m4",
