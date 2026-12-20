@@ -5458,7 +5458,8 @@
           "preview": {
             "headline": "BKS — UNI",
             "text": "BKS ZGO Bielsko-Biała — UNI Opole, 01.01.2027, godz. 17:30."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r13m2",
@@ -5471,7 +5472,7 @@
           "score": null,
           "preview": {
             "headline": "NETLAND — LOTTO",
-            "text": "NETLAND MKS Kalisz — LOTTO Chemik Police, 01.01.2027, godzina do potwierdzenia."
+            "text": "NETLAND MKS Kalisz — LOTTO Chemik Police, 23.02.2027, godzina do potwierdzenia."
           }
         },
         {
@@ -5486,7 +5487,8 @@
           "preview": {
             "headline": "ŁKS — PGE",
             "text": "ŁKS Commercecon Łódź — PGE Budowlani Łódź, 02.01.2027, godz. 20:30."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r13m4",
@@ -5500,7 +5502,8 @@
           "preview": {
             "headline": "Metalkas — ITA",
             "text": "Metalkas Pałac Bydgoszcz — ITA TOOLS Stal Mielec, 02.01.2027, godz. 12:00."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r13m5",
@@ -5514,7 +5517,8 @@
           "preview": {
             "headline": "#VolleyWrocław — MOYA",
             "text": "#VolleyWrocław — MOYA Radomka Radom, 03.01.2027, godz. 19:00."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         },
         {
           "id": "r13m6",
@@ -5528,7 +5532,8 @@
           "preview": {
             "headline": "Sokół — KS",
             "text": "Sokół & Hagric Mogilno — KS DevelopRes Rzeszów, 04.01.2027, godz. 19:00."
-          }
+          },
+          "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
         }
       ]
     },
