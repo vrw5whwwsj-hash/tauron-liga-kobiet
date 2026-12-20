@@ -5270,6 +5270,13 @@
                 "p": 9
               }
             ]
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-20T20:02:23Z"
           }
         },
         {
@@ -5318,6 +5325,13 @@
             "titleTr": "Mielec'te tie-break konukların. Wrocław 3-2 kazandı, MVP Stautz",
             "textEn": "ITA TOOLS Stal Mielec lost to #VolleyWrocław 2–3 (25:21, 16:25, 20:25, 25:15, 12:15) at MOSiR Mielec (520 fans). The hosts took the first set and forced a tie-break, but the visitors won the decider to claim their second victory of the season. MVP was Antonia Stautz — 19 points (14 kills, 3 aces, 2 blocks). Weronika Sobiczewska top-scored in the match with 27 points (25 kills); Aleksandra Adamczyk added 19 and Anna Bączyńska 17. For Wrocław, Ana Bjelica scored 19, Mariia Kaplanska 17 and Dominika Sobolska-Tarasova 11 (including 3 blocks). Stal led in attack (63–56), but blocking (8–12) and serving (aces 4–7) belonged to the visitors. Stal stay ninth with 11 points, while Wrocław — on 8 points — remain bottom, having fewer wins than Sokół Mogilno.",
             "textTr": "ITA TOOLS Stal Mielec, Mielec'teki MOSiR salonunda (520 seyirci) #VolleyWrocław'a 2-3 (25:21, 16:25, 20:25, 25:15, 12:15) yenildi. Ev sahibi ilk seti aldı ve maçı tie-break'e taşıdı; ancak karar setini kazanan konuk ekip sezonun ikinci galibiyetini elde etti. MVP, 19 sayı (14 hücum, 3 ace, 2 blok) üreten Antonia Stautz oldu. Maçın en skoreri 27 sayıyla Weronika Sobiczewska'ydı (25 hücum); Aleksandra Adamczyk 19, Anna Bączyńska 17 sayı ekledi. Wrocław'da Ana Bjelica 19, Mariia Kaplanska 17, Dominika Sobolska-Tarasova 11 sayı (3 blok) kaydetti. Hücumda Stal üstündü (63-56); ancak blok (8-12) ve servis (aceler 4-7) konuklara aitti. Stal 11 puanla dokuzuncu sırada kalırken, 8 puanlı Wrocław, Sokół Mogilno'dan daha az galibiyeti olduğu için son sırada kalmaya devam etti."
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-20T20:02:23Z"
           }
         },
         {
@@ -5391,6 +5405,13 @@
               }
             ],
             "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105056.html"
+          },
+          "verify": {
+            "status": "confirmed",
+            "pls": true,
+            "polsat": true,
+            "by": "grok",
+            "checkedAt": "2026-12-20T20:02:23Z"
           }
         },
         {
