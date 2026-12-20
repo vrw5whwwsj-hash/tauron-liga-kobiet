@@ -9,16 +9,16 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Z Ligowych Hal" />
   <meta name="theme-color" content="#f7f0dc" />
-  <title>Z Ligowych Hal — TAURON Liga Kobiet 2026/27 | Tabela, wyniki, newsy, CEV CL</title>
-  <meta name="description" content="Z Ligowych Hal: TAURON Liga Kobiet 2026/27 — pierwsza strona z najświeższym newsem, pełna tabela, wyniki, terminarz, transfery, Liga Mistrzyń CEV i podcast. @Z_Ligowych_Hal." />
-  <meta name="keywords" content="siatkówka, volleyball, TAURON Liga Kobiet, CEV CL, Liga Mistrzyń, UNI Opole, tabela, wyniki, transfery, podcast" />
+  <title>Z Ligowych Hal — TAURON Liga Kobiet 2026/27 | Tabela, wyniki, newsy, CEV CL, LOVB</title>
+  <meta name="description" content="Z Ligowych Hal: TAURON Liga Kobiet 2026/27 — pierwsza strona z najświeższym newsem, pełna tabela, wyniki, terminarz, transfery, Liga Mistrzyń CEV i LOVB. @Z_Ligowych_Hal." />
+  <meta name="keywords" content="siatkówka, volleyball, TAURON Liga Kobiet, CEV CL, Liga Mistrzyń, UNI Opole, tabela, wyniki, transfery, LOVB, League One Volleyball" />
   <link rel="canonical" href="https://zligowychhal.pl/" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icons/icon.svg" />
-  <link rel="stylesheet" href="./css/app.css?v=265" />
-  <link rel="stylesheet" href="./css/ptr.css?v=265" />
-  <link rel="stylesheet" href="./css/news.css?v=265" />
-  <link rel="stylesheet" href="./css/podcast.css?v=265" />
+  <link rel="stylesheet" href="./css/app.css?v=266" />
+  <link rel="stylesheet" href="./css/ptr.css?v=266" />
+  <link rel="stylesheet" href="./css/news.css?v=266" />
+  <link rel="stylesheet" href="./css/lovb.css?v=266" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,7 +57,7 @@
     <button data-tab="sec-cup" data-i18n="tabCup">Puchar Polski</button>
     <button data-tab="sec-cev" data-i18n="tabCev">LM CEV</button>
     <button data-tab="sec-news" data-i18n="tabNews">Newsy</button>
-    <button data-tab="sec-podcast" data-i18n="tabPodcast">Podcast</button>
+    <button data-tab="sec-lovb" data-i18n="tabLovb">LOVB</button>
     <button data-tab="sec-transfers" data-i18n="tabTransfers">Transfery</button>
     <button data-tab="sec-rules" data-i18n="tabRules">Regulamin</button>
   </nav>
@@ -225,12 +225,41 @@
     </div>
     <div id="news"></div>
   </section>
-  <section id="sec-podcast">
+  <section id="sec-lovb">
     <div class="card">
-      <h2 data-i18n="podcastH2">Podcast „Z ligowych hal”</h2>
-      <p class="muted" data-i18n="podcastP">Cotygodniowy podcast o siatkówce kobiet — TAURON Liga Kobiet i Liga Mistrzyń CEV, ze szczególnym miejscem dla UNI Opole. Prowadzą Unita i Marek.</p>
-      <div id="podcast-list"></div>
-      <p class="muted podcast-src" data-i18n="podcastSrc">Źródło: produkcja własna redakcji Z Ligowych Hal. Fakty i wyniki w odcinkach weryfikujemy w oficjalnych serwisach TAURON Ligi Kobiet i CEV.</p>
+      <h2 data-i18n="lovbH2">LOVB — League One Volleyball 2026/27</h2>
+      <p data-i18n="lovbIntro"></p>
+      <h3 data-i18n="lovbFormatH">Format rozgrywek</h3>
+      <ul class="rule-list">
+        <li data-i18n="lovbFmt1"></li>
+        <li data-i18n="lovbFmt2"></li>
+        <li data-i18n="lovbFmt3"></li>
+        <li data-i18n="lovbFmt4"></li>
+        <li data-i18n="lovbFmt5"></li>
+      </ul>
+    </div>
+    <div class="card"><h2 data-i18n="lovbPlayersH2">Polki i Wilczyce w LOVB</h2><div id="lovb-players"></div></div>
+    <div class="card"><h2 data-i18n="lovbTableH2">Tabela konferencji</h2>
+      <h3 data-i18n="lovbConfEast">Konferencja Wschodnia</h3><div id="lovb-table-east"></div>
+      <h3 data-i18n="lovbConfWest">Konferencja Zachodnia</h3><div id="lovb-table-west"></div>
+      <p class="muted" data-i18n="lovbTableNote"></p>
+    </div>
+    <div class="card"><h2 data-i18n="lovbResultsH2">Wyniki</h2></div>
+    <div id="lovb-results"></div>
+    <div class="card"><h2 data-i18n="lovbUpcomingH2">Najbliższe mecze drużyn z naszymi akcentami</h2><p class="muted" data-i18n="lovbUpcomingNote"></p></div>
+    <div id="lovb-upcoming"></div>
+    <div class="card"><h2 data-i18n="lovbTeamsH2">Drużyny sezonu 2026/27</h2><div id="lovb-teams"></div></div>
+    <div class="card"><h2 data-i18n="lovbWatchH2">Gdzie oglądać</h2><p data-i18n="lovbWatchP"></p></div>
+    <div class="card sources-card">
+      <h2 data-i18n="lovbSrcH2">Źródła LOVB</h2>
+      <p data-i18n="lovbSrcP"></p>
+      <ul class="src-list">
+        <li><a href="https://www.lovb.com/schedule/2026-27" target="_blank" rel="noopener">lovb.com/schedule</a> — terminarz i wyniki</li>
+        <li><a href="https://www.lovb.com/standings" target="_blank" rel="noopener">lovb.com/standings</a> — tabela i zasady kolejności</li>
+        <li><a href="https://www.lovb.com/teams/lovb-minnesota-volleyball/roster" target="_blank" rel="noopener">LOVB Minnesota — skład</a> · <a href="https://www.lovb.com/teams/lovb-miami-volleyball/roster" target="_blank" rel="noopener">LOVB Miami — skład</a></li>
+        <li><a href="https://www.lovb.com/teams/lovb-houston-volleyball/roster" target="_blank" rel="noopener">LOVB Houston — skład</a> · <a href="https://www.lovb.com/teams/lovb-nebraska-volleyball/roster" target="_blank" rel="noopener">LOVB Nebraska — skład</a></li>
+        <li><a href="https://vblineup.com/women-lovb2027" target="_blank" rel="noopener">vblineup.com/women-lovb2027</a> — składy i statystyki</li>
+      </ul>
     </div>
   </section>
 <section id="sec-transfers">
@@ -266,18 +295,18 @@
     <span>(zlh)</span>
     <div class="stats-bar footer-stats" id="stats-bar"></div>
   </footer>
-  <script src="./js/i18n.js?v=265"></script>
-  <script src="./js/app.js?v=265"></script>
-  <script src="./js/stats.js?v=265"></script>
-  <script src="./js/news-ui.js?v=265"></script>
-  <script src="./js/cev.js?v=265"></script>
-  <script src="./js/ptr.js?v=265"></script>
-  <script src="./js/tv.js?v=265"></script>
-  <script src="./js/verify.js?v=265"></script>
-  <script src="./js/derby-fix.js?v=265"></script>
-  <script src="./js/i18n-verify.js?v=265"></script>
-  <script src="./js/transfers.js?v=265"></script>
-  <script src="./js/vbstats.js?v=265"></script>
-  <script src="./js/podcast.js?v=265"></script>
+  <script src="./js/i18n.js?v=266"></script>
+  <script src="./js/app.js?v=266"></script>
+  <script src="./js/stats.js?v=266"></script>
+  <script src="./js/news-ui.js?v=266"></script>
+  <script src="./js/cev.js?v=266"></script>
+  <script src="./js/ptr.js?v=266"></script>
+  <script src="./js/tv.js?v=266"></script>
+  <script src="./js/verify.js?v=266"></script>
+  <script src="./js/derby-fix.js?v=266"></script>
+  <script src="./js/i18n-verify.js?v=266"></script>
+  <script src="./js/transfers.js?v=266"></script>
+  <script src="./js/vbstats.js?v=266"></script>
+  <script src="./js/lovb.js?v=266"></script>
 </body>
 </html>
