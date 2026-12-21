@@ -5197,7 +5197,7 @@
    "round": 12,
    "label": "12. kolejka",
    "window": "18.12–21.12.2026",
-   "status": "w toku",
+   "status": "zakończona",
    "matches": [
     {
      "id": "r12m1",
@@ -5581,13 +5581,74 @@
      "home": "dev",
      "away": "lks",
      "venue": "Rzeszów",
-     "sets": null,
-     "score": null,
+     "sets": [
+      [
+       22,
+       25
+      ],
+      [
+       17,
+       25
+      ],
+      [
+       13,
+       25
+      ]
+     ],
+     "score": [
+      0,
+      3
+     ],
      "preview": {
       "headline": "KS — ŁKS",
       "text": "KS DevelopRes Rzeszów — ŁKS Commercecon Łódź, 21.12.2026, godz. 20:30."
      },
-     "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go"
+     "tv": "Polsat Sport 1 / Polsat Sport Extra 2 / Polsat Box Go",
+     "mvp": "Oleksandra Milenko",
+     "recap": {
+      "title": "ŁKS wygrywa hit w Rzeszowie 3:0. MVP Milenko",
+      "titleEn": "ŁKS win the Rzeszów hit 3–0. MVP Milenko",
+      "titleTr": "ŁKS, Rzeszów'daki zirve maçını 3-0 kazandı. MVP Milenko",
+      "text": "KS DevelopRes Rzeszów przegrał z ŁKS Commercecon Łódź 0:3 (22:25, 17:25, 13:25) w Hali Podpromie w Rzeszowie (1720 widzów). Była to trzecia z rzędu porażka Rysic bez wygranego seta — po ligowej z Budowlanymi i z Conegliano w Lidze Mistrzyń. MVP została Oleksandra Milenko — 14 punktów (12 atakiem przy 41% skuteczności, 1 blok, 1 as). Tyle samo punktów zdobyła Elles Dambrink (13 atakiem przy 46%), a Pola Nowakowska dodała 12 przy aż 75% skuteczności ataku. Anna Obiała zapisała 4 asy (najwięcej w meczu), Sonia Stefanik 4 bloki. Po stronie DevelopResu najskuteczniejsze były Weronika Centka-Tietianiec i Julita Piasecka — po 8 punktów; Marrit Jasper zdobyła 7. Atak zdecydowanie dla ŁKS (44:28), asy 6:1, blok na remis 6:6. ŁKS zrównał się punktami z Budowlanymi (po 30) i liczbą zwycięstw (po 10), ale liderem na przerwę świąteczną zostają Budowlani — przy identycznym bilansie setów (32:9) mają lepszy bilans małych punktów. DevelopRes spada na 3. miejsce z 29 punktami.",
+      "textEn": "KS DevelopRes Rzeszów lost 0–3 (22:25, 17:25, 13:25) to ŁKS Commercecon Łódź at Hala Podpromie in Rzeszów (1,720 fans). It was a third straight defeat without a set won for the Rysice — after Budowlani in the league and Conegliano in the Champions League. MVP was Oleksandra Milenko — 14 points (12 kills at 41%, 1 block, 1 ace). Elles Dambrink also scored 14 (13 kills at 46%), and Pola Nowakowska added 12 at a remarkable 75% attack efficiency. Anna Obiała served a match-high 4 aces, Sonia Stefanik made 4 blocks. Weronika Centka-Tietianiec and Julita Piasecka led DevelopRes with 8 points each; Marrit Jasper had 7. ŁKS dominated attack (44–28), aces 6–1, blocks tied 6–6. ŁKS draw level with Budowlani on points (30) and wins (10), but Budowlani stay top for the Christmas break — with identical set records (32:9) they hold the better rally-point balance. DevelopRes drop to third with 29 points.",
+      "textTr": "KS DevelopRes Rzeszów, Rzeszów'daki Hala Podpromie'de (1720 seyirci) ŁKS Commercecon Łódź'a 0-3 (22:25, 17:25, 13:25) yenildi. Bu, Rysice'nin set alamadığı üst üste üçüncü yenilgisi oldu — ligde Budowlani ve Şampiyonlar Ligi'nde Conegliano maçlarının ardından. MVP Oleksandra Milenko oldu — 14 sayı (12 hücum, %41, 1 blok, 1 ace). Elles Dambrink de 14 sayı (13 hücum, %46) yaptı; Pola Nowakowska %75 hücum verimliliğiyle 12 sayı ekledi. Anna Obiała maçın en yükseği 4 ace, Sonia Stefanik 4 blok yaptı. DevelopRes'ta Weronika Centka-Tietianiec ve Julita Piasecka 8'er sayıyla öne çıktı; Marrit Jasper 7 sayı yaptı. Hücumda ŁKS üstündü (44-28), aceler 6-1, bloklar 6-6 berabere. ŁKS, Budowlani ile puan (30) ve galibiyette (10) eşitlendi; ancak set bilançoları da aynı (32:9) olduğundan, küçük sayı bilançosu daha iyi olan Budowlani Noel arasına lider giriyor. DevelopRes 29 puanla üçüncü sıraya geriledi.",
+      "homeTop": [
+       {
+        "n": "Weronika Centka-Tietianiec",
+        "p": 8
+       },
+       {
+        "n": "Julita Piasecka",
+        "p": 8
+       },
+       {
+        "n": "Marrit Jasper",
+        "p": 7
+       }
+      ],
+      "awayTop": [
+       {
+        "n": "Oleksandra Milenko",
+        "p": 14
+       },
+       {
+        "n": "Elles Dambrink",
+        "p": 14
+       },
+       {
+        "n": "Pola Nowakowska",
+        "p": 12
+       }
+      ],
+      "source": "https://www.tauronligakobiet.pl/games/action/show/id/1105061.html"
+     },
+     "verify": {
+      "by": "muse",
+      "checkedAt": "2026-12-21T21:05:00Z",
+      "pls": true,
+      "polsat": true,
+      "status": "confirmed"
+     }
     }
    ]
   },
