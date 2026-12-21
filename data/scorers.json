@@ -1,8 +1,8 @@
 {
   "updated": "2026-12-21",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-21 (po meczu BKS–Pałac). Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-21",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-21 (po meczu DevelopRes–ŁKS). Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-21 (after DevelopRes–ŁKS)",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -273,26 +273,16 @@
       "players": [
         {
           "rank": "1",
-          "name": "Anna Pawłowska",
-          "team": "ŁKS Commercecon Łódź",
+          "name": "Marrit Jasper",
+          "team": "KS DevelopRes Rzeszów",
           "matches": 10,
-          "sets": 38,
-          "n": "87",
-          "posPct": "60,92%",
-          "perf": "33,33%"
+          "sets": 36,
+          "n": "153",
+          "posPct": "60,78%",
+          "perf": "33,99%"
         },
         {
           "rank": "2",
-          "name": "Marrit Jasper",
-          "team": "KS DevelopRes Rzeszów",
-          "matches": 9,
-          "sets": 33,
-          "n": "144",
-          "posPct": "59,03%",
-          "perf": "32,64%"
-        },
-        {
-          "rank": "3",
           "name": "Justyna Łysiak",
           "team": "PGE Budowlani Łódź",
           "matches": 12,
@@ -300,6 +290,16 @@
           "n": "122",
           "posPct": "58,20%",
           "perf": "42,62%"
+        },
+        {
+          "rank": "3",
+          "name": "Anna Pawłowska",
+          "team": "ŁKS Commercecon Łódź",
+          "matches": 11,
+          "sets": 41,
+          "n": "96",
+          "posPct": "57,29%",
+          "perf": "30,21%"
         },
         {
           "rank": "4",
@@ -315,11 +315,11 @@
           "rank": "5",
           "name": "Pola Nowakowska",
           "team": "ŁKS Commercecon Łódź",
-          "matches": 9,
-          "sets": 19,
-          "n": "103",
-          "posPct": "53,40%",
-          "perf": "32,04%"
+          "matches": 10,
+          "sets": 22,
+          "n": "119",
+          "posPct": "52,94%",
+          "perf": "30,25%"
         }
       ]
     },
