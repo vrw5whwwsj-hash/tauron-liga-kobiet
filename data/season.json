@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-18T13:30:00+01:00",
-  "status": "11. kolejka zakończona: Chemik Police 1:3 Metalkas Pałac Bydgoszcz (25:19, 19:25, 21:25, 20:25). Tabela po 11: DevelopRes 29, Budowlani 27, ŁKS 27, Chemik 18, Radomka 18, UNI 15, Kalisz 15, Pałac 15, Stal 10, BKS 10, Wrocław 6, Sokół 5. Następna (12.) od 18.12: Radomka–Sokół 20:30, Stal–Wrocław 12:00, Budowlani–Kalisz 15:00, Chemik–Opole 20:30, BKS–Pałac 17:30, DevelopRes–ŁKS 20:30. TV: Polsat Sport 1 / Extra 2 / Box Go.",
+  "updatedAt": "2026-12-21T21:10:00+01:00",
+  "status": "12. kolejka w toku: BKS ZGO Bielsko-Biała 3:2 Metalkas Pałac Bydgoszcz (22:25, 25:20, 21:25, 25:18, 15:4). Brak wyniku: KS DevelopRes Rzeszów – ŁKS Commercecon Łódź (20:30). Ranking punktujących zaktualizowany.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -199,13 +199,13 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-17T20:00:00",
+    "lastChecked": "2026-12-21T21:10:00",
     "checkedBy": "unita",
     "sources": [
       "tauronligakobiet.pl",
       "polsatsport.pl",
       "siatka.org"
     ],
-    "notes": "11. kolejka w pełni zakończona. Terminy 12. kolejki z oficjalnego terminarza tauronligakobiet.pl. Kanały TV z Polsat Sport (PS1 + Extra 2 + Box Go) dla meczów 12. kolejki."
+    "notes": "12. kolejka w toku. BKS–Pałac potwierdzony. DevelopRes–ŁKS bez wyniku. Rankingi z PLS."
   }
 }
