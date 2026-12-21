@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-21",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-21. Źródło: tauronligakobiet.pl",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-21 (po meczu BKS–Pałac). Źródło: tauronligakobiet.pl",
   "noteEn": "Official PLS rankings – auto update 2026-12-21",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
@@ -56,6 +56,24 @@
       "players": [
         {
           "rank": "1",
+          "name": "Wiktoria Makarewicz",
+          "team": "Metalkas Pałac Bydgoszcz",
+          "matches": 12,
+          "sets": 43,
+          "pts": 222,
+          "perSet": "5,16"
+        },
+        {
+          "rank": "2",
+          "name": "Iris Vos",
+          "team": "BKS ZGO Bielsko-Biała",
+          "matches": 12,
+          "sets": 47,
+          "pts": 216,
+          "perSet": "4,60"
+        },
+        {
+          "rank": "3",
           "name": "Karolina Drużkowska",
           "team": "Sokół & Hagric Mogilno",
           "matches": 12,
@@ -64,16 +82,7 @@
           "perSet": "4,76"
         },
         {
-          "rank": "2",
-          "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
-          "matches": 11,
-          "sets": 38,
-          "pts": 199,
-          "perSet": "5,24"
-        },
-        {
-          "rank": "3",
+          "rank": "4",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 11,
@@ -82,22 +91,13 @@
           "perSet": "4,02"
         },
         {
-          "rank": "4",
-          "name": "Iris Vos",
-          "team": "BKS ZGO Bielsko-Biała",
-          "matches": 11,
-          "sets": 42,
-          "pts": 192,
-          "perSet": "4,57"
-        },
-        {
           "rank": "5",
-          "name": "Aleksandra Adamczyk",
-          "team": "ITA TOOLS STAL Mielec",
-          "matches": 12,
-          "sets": 49,
-          "pts": 184,
-          "perSet": "3,76"
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
+          "matches": 11,
+          "sets": 44,
+          "pts": 189,
+          "perSet": "4,30"
         }
       ]
     },
@@ -109,6 +109,16 @@
       "players": [
         {
           "rank": "1",
+          "name": "Wiktoria Makarewicz",
+          "team": "Metalkas Pałac Bydgoszcz",
+          "matches": 12,
+          "sets": 43,
+          "att": 437,
+          "attack": 196,
+          "eff": "30,66%"
+        },
+        {
+          "rank": "2",
           "name": "Karolina Drużkowska",
           "team": "Sokół & Hagric Mogilno",
           "matches": 12,
@@ -118,17 +128,27 @@
           "eff": "24,68%"
         },
         {
-          "rank": "2",
-          "name": "Wiktoria Makarewicz",
-          "team": "Metalkas Pałac Bydgoszcz",
-          "matches": 11,
-          "sets": 38,
-          "att": 401,
-          "attack": 176,
-          "eff": "29,68%"
+          "rank": "3",
+          "name": "Iris Vos",
+          "team": "BKS ZGO Bielsko-Biała",
+          "matches": 12,
+          "sets": 47,
+          "att": 432,
+          "attack": 181,
+          "eff": "27,55%"
         },
         {
-          "rank": "3",
+          "rank": "4",
+          "name": "Oliwia Sieradzka",
+          "team": "LOTTO Chemik Police",
+          "matches": 11,
+          "sets": 44,
+          "att": 385,
+          "attack": 172,
+          "eff": "30,13%"
+        },
+        {
+          "rank": "5",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 11,
@@ -136,26 +156,6 @@
           "att": 505,
           "attack": 170,
           "eff": "20,20%"
-        },
-        {
-          "rank": "4",
-          "name": "Weronika Sobiczewska",
-          "team": "LOTTO Chemik Police",
-          "matches": 12,
-          "sets": 50,
-          "att": 469,
-          "attack": 167,
-          "eff": "23,88%"
-        },
-        {
-          "rank": "5",
-          "name": "Aleksandra Adamczyk",
-          "team": "ITA TOOLS STAL Mielec",
-          "matches": 12,
-          "sets": 49,
-          "att": 408,
-          "attack": 162,
-          "eff": "23,28%"
         }
       ]
     },
@@ -185,21 +185,21 @@
         },
         {
           "rank": "3",
+          "name": "Natalia Kecher",
+          "team": "UNI Opole",
+          "matches": 12,
+          "sets": 48,
+          "block": 42,
+          "perSet": "0,88"
+        },
+        {
+          "rank": "3",
           "name": "Natalia Dróżdż",
           "team": "#VolleyWrocław",
           "matches": 11,
           "sets": 48,
           "block": 42,
           "perSet": "0,88"
-        },
-        {
-          "rank": "4",
-          "name": "Natalia Kecher",
-          "team": "UNI Opole",
-          "matches": 11,
-          "sets": 45,
-          "block": 37,
-          "perSet": "0,82"
         },
         {
           "rank": "5",
@@ -229,6 +229,15 @@
         },
         {
           "rank": "2",
+          "name": "Natalia Mędrzyk",
+          "team": "LOTTO Chemik Police",
+          "matches": 11,
+          "sets": 42,
+          "ace": 16,
+          "perSet": "0,38"
+        },
+        {
+          "rank": "3",
           "name": "Antonia Stautz",
           "team": "#VolleyWrocław",
           "matches": 11,
@@ -237,31 +246,22 @@
           "perSet": "0,31"
         },
         {
-          "rank": "2",
-          "name": "Natalia Mędrzyk",
-          "team": "LOTTO Chemik Police",
-          "matches": 10,
-          "sets": 39,
+          "rank": "3",
+          "name": "Natalia Kecher",
+          "team": "UNI Opole",
+          "matches": 12,
+          "sets": 48,
           "ace": 15,
-          "perSet": "0,38"
+          "perSet": "0,31"
         },
         {
-          "rank": "4",
+          "rank": "5",
           "name": "Sandra Świętoń",
           "team": "Sokół & Hagric Mogilno",
           "matches": 12,
           "sets": 42,
           "ace": 14,
           "perSet": "0,33"
-        },
-        {
-          "rank": "4",
-          "name": "Gabriela Makarowska-Kulej",
-          "team": "#VolleyWrocław",
-          "matches": 11,
-          "sets": 46,
-          "ace": 14,
-          "perSet": "0,30"
         }
       ]
     },
@@ -351,10 +351,10 @@
           "rank": "3",
           "name": "Agata Nowak",
           "team": "LOTTO Chemik Police",
-          "matches": 11,
-          "sets": 44,
-          "digs": 179,
-          "perSet": "4,07"
+          "matches": 12,
+          "sets": 47,
+          "digs": 185,
+          "perSet": "3,94"
         },
         {
           "rank": "4",
