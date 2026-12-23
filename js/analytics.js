@@ -1,15 +1,15 @@
 (() => {
   const paths = {
-    "sec-table": "/tabela",
-    "sec-scorers": "/rankingi",
-    "sec-stats": "/porownania-zawodniczek",
-    "sec-schedule": "/terminarz",
-    "sec-cup": "/puchar-polski",
-    "sec-cev": "/liga-mistrzyn",
-    "sec-news": "/newsy",
-    "sec-transfers": "/transfery",
-    "sec-rules": "/regulamin",
-    "sec-lovb": "/lovb",
+    "sec-table": "/tabela/",
+    "sec-scorers": "/rankingi/",
+    "sec-stats": "/porownania-zawodniczek/",
+    "sec-schedule": "/terminarz/",
+    "sec-cup": "/puchar-polski/",
+    "sec-cev": "/liga-mistrzyn/",
+    "sec-news": "/newsy/",
+    "sec-transfers": "/transfery/",
+    "sec-rules": "/regulamin/",
+    "sec-lovb": "/lovb/",
   };
 
   document.querySelectorAll("nav.tabs button[data-tab]").forEach((button) => {

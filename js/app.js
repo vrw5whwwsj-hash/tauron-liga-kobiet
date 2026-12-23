@@ -261,12 +261,38 @@ function refresh() {
   const inj = (SEASON.injuries || []).map((i) => `<div class="card"><strong>${i.player}</strong> \u00b7 ${i.team}<p>${pick(i, "note", "noteEn", "noteTr")}</p><div class="muted">${t("updatedShort")} ${i.updated}</div></div>`).join("") || `<p class='muted'>${t("noInj")}</p>`;
   document.getElementById("injuries").innerHTML = inj;
 }
-function show(tab) {
+// Routing podstron SEO: każdy dział ma własny adres (generowany przez
+// scripts/build_subpages.py). show() aktualizuje adres przez history.pushState,
+// wejście bezpośrednie na podstronę otwiera właściwy dział, popstate obsługuje
+// przyciski wstecz/dalej.
+const TAB_PATHS = {
+  "sec-table": "/",
+  "sec-scorers": "/rankingi/",
+  "sec-stats": "/porownania-zawodniczek/",
+  "sec-schedule": "/terminarz/",
+  "sec-cup": "/puchar-polski/",
+  "sec-cev": "/liga-mistrzyn/",
+  "sec-news": "/newsy/",
+  "sec-lovb": "/lovb/",
+  "sec-transfers": "/transfery/",
+  "sec-rules": "/regulamin/"
+};
+const PATH_TABS = { "/tabela": "sec-table", "/tabela/": "sec-table" };
+Object.entries(TAB_PATHS).forEach(([tab, path]) => { PATH_TABS[path] = tab; });
+function tabFromPath() {
+  return PATH_TABS[location.pathname] || "sec-table";
+}
+function show(tab, skipNav) {
   document.querySelectorAll("section").forEach((s) => s.classList.toggle("active", s.id === tab));
   document.querySelectorAll("nav.tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
   if (tab === "sec-cev" && typeof renderCev === "function") renderCev();
   if (tab === "sec-schedule") renderSchedule();
+  if (!skipNav) {
+    const path = TAB_PATHS[tab] || "/";
+    if (location.pathname !== path) history.pushState({ tab }, "", path);
+  }
 }
+window.addEventListener("popstate", () => show(tabFromPath(), true));
 async function init() {
   LANG = detectLang();
   const bust = { cache: "no-store" };
@@ -286,6 +312,7 @@ async function init() {
   s.teams.forEach((x) => { TEAM[x.id] = x; });
   try { localStorage.removeItem("tlk-results"); localStorage.removeItem("tlk-cev"); } catch (e) {}
   document.querySelectorAll("nav.tabs button").forEach((b) => b.addEventListener("click", () => show(b.dataset.tab)));
+  show(tabFromPath(), true);
   document.querySelectorAll(".lang button").forEach((b) => {
     if (b.classList.contains("cev-sub")) return;
     b.addEventListener("click", () => setLang(b.dataset.lang));
