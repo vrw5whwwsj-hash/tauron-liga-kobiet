@@ -64,8 +64,14 @@ const TV_MAP = {
   r12m5: "Polsat Sport 1",
   r12m6: "Polsat Sport 1",
   r13m1: "Polsat Sport 1",
+  r13m2: "Polsat Sport 1",
   r13m3: "Polsat Sport 1",
-  r13m4: "Polsat Sport 1"
+  r13m4: "Polsat Sport 1",
+  r13m5: "Polsat Sport 1",
+  r13m6: "Polsat Sport 1",
+  r14m1: "Polsat Sport 1",
+  r14m2: "Polsat Sport 1",
+  r9m6: "Polsat Sport 1"
 };
 function tvLine(m) {
   const ch = (m && (m.tv || TV_MAP[m.id])) || "";
