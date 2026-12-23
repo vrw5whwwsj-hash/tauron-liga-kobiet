@@ -32,6 +32,29 @@ i `sitemap.xml` (wszystkie adresy z datą modyfikacji). Bez regeneracji
 Google widzi nieaktualną treść podstron (aplikacja po załadowaniu JS pokazuje
 świeże dane, więc użytkownicy różnicy nie widzą).
 
+## Tabele na telefonie (responsywność)
+
+Żadna tabela nie może wychodzić poza ekran telefonu (~390 px) ani rozpychać
+strony w poziomie; strona jako całość nigdy nie przewija się w poziomie.
+Zasady są zaimplementowane w `css/app.css` (media query `max-width: 620px`)
+i wymagają klas w markupie tabel rankingów — generują je `js/app.js`
+(`renderScorers`) oraz `scorers_html` w `scripts/build_subpages.py`:
+
+- komórka z nazwiskiem zawiera dodatkowo `<span class="p-club">KLUB</span>`
+  (na desktopie ukryty; na telefonie klub pokazuje się małą czcionką POD
+  nazwiskiem, a nazwisko nigdy się nie łamie),
+- kolumny pomocnicze mają klasy `c-club` (Klub), `c-m` (M), `c-sets` (Sety),
+  `c-n` (liczba przyjęć), `c-stuffavg` (Wyblok/set) — na telefonie są ukryte,
+  dzięki czemu tabele rankingów mieszczą się w szerokości ekranu,
+- tabela grupy LM CEV (`js/cev.js`) jest owinięta w `.table-scroll`,
+  a na telefonie CSS chowa kolumny RS i RP (8. i 10.),
+- pozostałe tabele są owinięte w `.table-scroll` (`overflow-x: auto`) —
+  gdyby któraś nie mieściła się w ekranie, przewija się tylko wewnątrz
+  własnego kontenera, nigdy cała strona.
+
+Przy dodawaniu nowego rankingu lub tabeli trzymaj się tych klas; po zmianie
+regeneruj podstrony jak zwykle.
+
 ## Jak działa nawigacja
 
 - `js/app.js` (`TAB_PATHS`, `show()`, `popstate`) aktualizuje adres przez

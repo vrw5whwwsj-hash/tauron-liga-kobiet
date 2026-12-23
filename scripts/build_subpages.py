@@ -188,12 +188,12 @@ def scorers_html(scorers):
         body = ""
         for p in (r.get("players") or [])[:5]:
             body += (f'<tr><td class="pos">{esc(p.get("rank", ""))}</td>'
-                     f'<td class="team">{esc(p.get("name", ""))}</td>'
-                     f'<td>{esc(p.get("team", ""))}</td><td>{esc(p.get("matches", "—"))}</td>'
-                     f'<td>{esc(p.get("sets", "—"))}</td><td><strong>{esc(getter(p))}</strong></td></tr>')
+                     f'<td class="team">{esc(p.get("name", ""))}<span class="p-club">{esc(p.get("team", ""))}</span></td>'
+                     f'<td class="c-club">{esc(p.get("team", ""))}</td><td class="c-m">{esc(p.get("matches", "—"))}</td>'
+                     f'<td class="c-sets">{esc(p.get("sets", "—"))}</td><td><strong>{esc(getter(p))}</strong></td></tr>')
         out += (f'<div class="card"><h2>{esc(r.get("title", ""))}</h2>'
                 '<div class="table-scroll"><table class="standings"><thead><tr>'
-                f"<th>#</th><th>Zawodniczka</th><th>Klub</th><th>M</th><th>Sety</th><th>{esc(label)}</th>"
+                f"<th>#</th><th>Zawodniczka</th><th class=\"c-club\">Klub</th><th class=\"c-m\">M</th><th class=\"c-sets\">Sety</th><th>{esc(label)}</th>"
                 f"</tr></thead><tbody>{body}</tbody></table></div></div>")
     return out
 

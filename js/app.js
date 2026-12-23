@@ -91,9 +91,9 @@ function renderScorers() {
     if (!players.length) { wrap.innerHTML = `<div class="note">${note}</div>`; return; }
     const body = players.map((p, i) => {
       const avg = p.sets ? (p.pts / p.sets).toFixed(2) : (p.avg || "\u2014");
-      return `<tr><td class="pos">${i + 1}</td><td class="team">${p.name}</td><td>${p.team}</td><td>${p.pos || ""}</td><td>${p.matches || 0}</td><td><strong>${p.pts}</strong></td><td>${avg}</td><td>${p.attack ?? "\u2014"}</td><td>${p.block ?? "\u2014"}</td><td>${p.ace ?? "\u2014"}</td></tr>`;
+      return `<tr><td class="pos">${i + 1}</td><td class="team">${p.name}<span class="p-club">${p.team || ""}</span></td><td class="c-club">${p.team}</td><td>${p.pos || ""}</td><td class="c-m">${p.matches || 0}</td><td><strong>${p.pts}</strong></td><td>${avg}</td><td>${p.attack ?? "\u2014"}</td><td>${p.block ?? "\u2014"}</td><td>${p.ace ?? "\u2014"}</td></tr>`;
     }).join("");
-    wrap.innerHTML = `<div class="table-scroll"><table class="standings"><thead><tr><th>#</th><th>${t("player")}</th><th>${t("club")}</th><th>${t("pos")}</th><th>${t("thM")}</th><th>${t("thPts")}</th><th>${t("avg")}</th><th>${t("attack")}</th><th>${t("block")}</th><th>${t("ace")}</th></tr></thead><tbody>${body}</tbody></table></div>`;
+    wrap.innerHTML = `<div class="table-scroll"><table class="standings"><thead><tr><th>#</th><th>${t("player")}</th><th class="c-club">${t("club")}</th><th>${t("pos")}</th><th class="c-m">${t("thM")}</th><th>${t("thPts")}</th><th>${t("avg")}</th><th>${t("attack")}</th><th>${t("block")}</th><th>${t("ace")}</th></tr></thead><tbody>${body}</tbody></table></div>`;
     return;
   }
   const setsLab = LANG === "en" ? "Sets" : LANG === "tr" ? "Set" : "Sety";
@@ -112,6 +112,12 @@ function renderScorers() {
       : kind === "receive" ? ["#", t("player"), t("club"), t("thM"), setsLab, nLab, "poz%", "perf%"]
       : kind === "dig" ? ["#", t("player"), t("club"), t("thM"), setsLab, digLab, t("avg")]
       : ["#", t("player"), t("club"), t("thM"), setsLab, t("thPts"), t("avg")];
+    // klasy kolumn: na telefonie CSS chowa c-club/c-m/c-sets/c-n/c-stuffavg,
+    // a klub pokazuje pod nazwiskiem (span.p-club) — patrz css/app.css
+    const cls = kind === "mvp" ? ["pos", "team", "c-club", ""]
+      : kind === "block" ? ["pos", "team", "c-club", "c-m", "c-sets", "", "", "", "c-stuffavg"]
+      : kind === "receive" ? ["pos", "team", "c-club", "c-m", "c-sets", "c-n", "", ""]
+      : ["pos", "team", "c-club", "c-m", "c-sets", "", ""];
     const limit = 5;
     const dash = "\u2014";
     const body = (r.players || []).slice(0, limit).map((p) => {
@@ -122,9 +128,9 @@ function renderScorers() {
         : kind === "receive" ? [p.rank, p.name, p.team, p.matches, p.sets, p.n, `<strong>${p.posPct}</strong>`, p.perf]
         : kind === "dig" ? [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.digs}</strong>`, p.perSet]
         : [p.rank, p.name, p.team, p.matches, p.sets, `<strong>${p.pts}</strong>`, p.perSet];
-      return `<tr>${cells.map((c, i) => `<td class="${i === 0 ? "pos" : i === 1 ? "team" : ""}">${c}</td>`).join("")}</tr>`;
+      return `<tr>${cells.map((c, i) => `<td class="${cls[i] || ""}">${i === 1 ? `${c}<span class="p-club">${p.team || ""}</span>` : c}</td>`).join("")}</tr>`;
     }).join("");
-    return `<div class="card"><h2>${title}</h2><div class="table-scroll"><table class="standings"><thead><tr>${head.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div></div>`;
+    return `<div class="card"><h2>${title}</h2><div class="table-scroll"><table class="standings"><thead><tr>${head.map((h, i) => `<th class="${cls[i] || ""}">${h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div></div>`;
   }).join("");
 }
 function renderRound(roundObj) {

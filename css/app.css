@@ -186,7 +186,9 @@ li { margin: 4px 0; }
 }
 
 /* ---------- Tabele jak drukowane zestawienia ---------- */
-.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+/* klub pod nazwiskiem — tylko na telefonie (patrz media query niżej) */
+.p-club { display: none; }
 table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 14px; }
 table.standings { font-size: 14.5px; }
 th, td { padding: 8px 5px; border-bottom: 1px solid var(--line); vertical-align: middle; }
@@ -223,6 +225,23 @@ table.standings tr:last-child td { border-bottom: 2px solid var(--rule); }
   /* ratio zostaje na szerszych ekranach — na telefonie liczy się czytelność */
   #sec-table table.standings th:nth-child(7), #sec-table table.standings td:nth-child(7),
   #sec-table table.standings th:nth-child(8), #sec-table table.standings td:nth-child(8) { display: none; }
+  /* Rankingi: na telefonie klub schodzi pod nazwisko (span.p-club), a kolumny
+     Klub/M/Sety i inne pomocnicze znikają — tabela mieści się w ekranie,
+     nazwiska zawodniczek nigdy nie łamią się w dwóch liniach. */
+  #scorers-wrap table.standings { font-size: 13px; }
+  #scorers-wrap th, #scorers-wrap td { padding: 6px 3px; }
+  #scorers-wrap td.team { white-space: nowrap; overflow-wrap: normal; }
+  #scorers-wrap .p-club {
+    display: block; white-space: normal; overflow-wrap: break-word;
+    font-size: 11px; line-height: 1.3; color: var(--muted); font-weight: 400;
+  }
+  #scorers-wrap .c-club, #scorers-wrap .c-m, #scorers-wrap .c-sets,
+  #scorers-wrap .c-n, #scorers-wrap .c-stuffavg { display: none; }
+  /* LM CEV: na telefonie bez kolumn stosunku setów i punktów (RS/RP) */
+  #sec-cev #cev-table th:nth-child(8), #sec-cev #cev-table td:nth-child(8),
+  #sec-cev #cev-table th:nth-child(10), #sec-cev #cev-table td:nth-child(10) { display: none; }
+  /* Transfery: długie źródła (URL) nie mogą rozpychać strony */
+  #sec-transfers small { overflow-wrap: anywhere; }
 }
 
 /* ---------- Mecze ---------- */

@@ -58,7 +58,7 @@ function renderCevGroup(gid) {
     return `<tr class="${cls}"><td class="pos">${i + 1}</td><td class="team">${x.short || x.name}</td><td>${x.played}</td><td>${x.w}</td><td>${x.l}</td><td>${x.pts}</td><td>${x.sw}:${x.sl}</td><td>${cevFmt(x.sw, x.sl)}</td><td>${x.pw}:${x.pl}</td><td>${cevFmt(x.pw, x.pl)}</td></tr>`;
   }).join("");
   const table = document.getElementById("cev-table");
-  if (table) table.innerHTML = `<table><thead><tr><th>#</th><th>Drużyna</th><th>M</th><th>Z</th><th>P</th><th>Pkt</th><th>Sety</th><th>RS</th><th>Pkt</th><th>RP</th></tr></thead><tbody>${body}</tbody></table>`;
+  if (table) table.innerHTML = `<div class="table-scroll"><table><thead><tr><th>#</th><th>Drużyna</th><th>M</th><th>Z</th><th>P</th><th>Pkt</th><th>Sety</th><th>RS</th><th>Pkt</th><th>RP</th></tr></thead><tbody>${body}</tbody></table></div>`;
   const list = document.getElementById("cev-matches");
   if (list) {
     list.innerHTML = cevPairs(g.teams).map((m) => {
