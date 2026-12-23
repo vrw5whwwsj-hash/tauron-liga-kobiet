@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-21T23:05:00+01:00",
-  "status": "12. kolejka zakończona: KS DevelopRes Rzeszów – ŁKS Commercecon Łódź 0:3 (22:25, 17:25, 13:25), MVP Oleksandra Milenko. Liderem na przerwę świąteczną PGE Budowlani Łódź (30 pkt), drugi ŁKS Commercecon Łódź (30 pkt), trzeci DevelopRes (29 pkt). UNI Opole na 7. miejscu (15 pkt). Rankingi indywidualne zaktualizowane po 12. kolejce.",
+  "updatedAt": "2026-12-23T20:00:00+01:00",
+  "status": "12. kolejka zakończona. Liderzy na przerwę świąteczną: PGE Budowlani Łódź i ŁKS Commercecon Łódź po 30 pkt, DevelopRes 29 pkt. 13. kolejka od 1 stycznia 2027 (dery Łodzi 2.01). Trwają mecze TAURON Pucharu Polski.",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -199,13 +199,13 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-21T21:10:00",
+    "lastChecked": "2026-12-23T20:00:00",
     "checkedBy": "unita",
     "sources": [
       "tauronligakobiet.pl",
       "polsatsport.pl",
       "siatka.org"
     ],
-    "notes": "12. kolejka w toku. BKS–Pałac potwierdzony. DevelopRes–ŁKS bez wyniku. Rankingi z PLS."
+    "notes": "12. kolejka kompletna z oficjalnej strony. Tabela potwierdzona. 13. kolejka zaplanowana. Newsy z 23.12 dodane."
   }
 }
