@@ -3,8 +3,8 @@
   "league": "TAURON Liga Kobiet",
   "organizer": "PLS SA",
   "officialSite": "https://www.tauronligakobiet.pl",
-  "updatedAt": "2026-12-23T20:00:00+01:00",
-  "status": "12. kolejka zakończona. Liderzy na przerwę świąteczną: PGE Budowlani Łódź i ŁKS Commercecon Łódź po 30 pkt, DevelopRes 29 pkt. 13. kolejka od 1 stycznia 2027 (dery Łodzi 2.01). Trwają mecze TAURON Pucharu Polski.",
+  "updatedAt": "2026-12-24T20:00:00+01:00",
+  "status": "12. kolejka zakończona. Liderzy na przerwę świąteczną: PGE Budowlani Łódź i ŁKS Commercecon Łódź po 30 pkt, DevelopRes 29 pkt. 13. kolejka od 1 stycznia 2027 (dery Łodzi 2.01 godz. 20:30). Trwają mecze TAURON Pucharu Polski (ćwierćfinały 29-30.12 i 6.01).",
   "championDefending": "PGE Budowlani Łódź",
   "previousSeason": {
     "champion": "PGE Budowlani Łódź",
@@ -199,13 +199,13 @@
     }
   ],
   "verification": {
-    "lastChecked": "2026-12-23T20:00:00",
+    "lastChecked": "2026-12-24T20:00:00",
     "checkedBy": "unita",
     "sources": [
       "tauronligakobiet.pl",
       "polsatsport.pl",
       "siatka.org"
     ],
-    "notes": "12. kolejka kompletna z oficjalnej strony. Tabela potwierdzona. 13. kolejka zaplanowana. Newsy z 23.12 dodane."
+    "notes": "12. kolejka kompletna z oficjalnej strony. Tabela potwierdzona. 13. kolejka z aktualnymi godzinami z kafelków ligi. Newsy z 24.12 (życzenia świąteczne, wywiad Bidias) dodane. Brak nowych wyników."
   }
 }
