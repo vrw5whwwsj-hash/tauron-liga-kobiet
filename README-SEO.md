@@ -32,6 +32,13 @@ i `sitemap.xml` (wszystkie adresy z datą modyfikacji). Bez regeneracji
 Google widzi nieaktualną treść podstron (aplikacja po załadowaniu JS pokazuje
 świeże dane, więc użytkownicy różnicy nie widzą).
 
+## Stopka i linki społecznościowe
+
+Stopka (`footer.paper-footer`) jest częścią szablonu `index.html` — generator
+kopiuje ją do wszystkich podstron przy regeneracji, więc zmiany w stopce
+(adres strony, X, link do Strony „Z ligowych hal" na Facebooku, licznik
+odwiedzin) wprowadzaj tylko w `index.html` i regeneruj podstrony jak zwykle.
+
 ## Tabele na telefonie (responsywność)
 
 Żadna tabela nie może wychodzić poza ekran telefonu (~390 px) ani rozpychać

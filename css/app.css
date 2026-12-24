@@ -292,6 +292,9 @@ footer.paper-footer {
   font: 700 11px var(--sans); letter-spacing: .09em; text-transform: uppercase;
 }
 footer.paper-footer a { color: var(--ink); text-decoration: none; }
+footer.paper-footer a.fb-link svg {
+  width: 13px; height: 13px; vertical-align: -2px; margin-right: 6px; fill: currentColor;
+}
 footer.paper-footer .footer-stats {
   flex-basis: 100%; justify-content: center; margin-top: 2px;
   font-size: 12px; letter-spacing: .04em; text-transform: none;
