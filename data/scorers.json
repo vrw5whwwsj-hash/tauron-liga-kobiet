@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-25",
   "phase": "auto",
-  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-21 (po meczu DevelopRes–ŁKS). Źródło: tauronligakobiet.pl",
-  "noteEn": "Official PLS rankings – auto update 2026-12-21 (after DevelopRes–ŁKS)",
+  "note": "Rankingi indywidualne PLS – automatyczna aktualizacja 2026-12-25. Źródło: tauronligakobiet.pl",
+  "noteEn": "Official PLS rankings – auto update 2026-12-25",
   "source": "https://www.tauronligakobiet.pl/statsRanking.html",
   "rankings": [
     {
@@ -278,7 +278,7 @@
           "matches": 10,
           "sets": 36,
           "n": "153",
-          "posPct": "60,78%",
+          "posPct": "60,13%",
           "perf": "33,99%"
         },
         {
@@ -298,11 +298,11 @@
           "matches": 11,
           "sets": 41,
           "n": "96",
-          "posPct": "57,29%",
+          "posPct": "56,25%",
           "perf": "30,21%"
         },
         {
-          "rank": "4",
+          "rank": "3",
           "name": "Julita Molenda",
           "team": "PGE Budowlani Łódź",
           "matches": 4,
@@ -313,13 +313,13 @@
         },
         {
           "rank": "5",
-          "name": "Pola Nowakowska",
-          "team": "ŁKS Commercecon Łódź",
-          "matches": 10,
-          "sets": 22,
-          "n": "119",
-          "posPct": "52,94%",
-          "perf": "30,25%"
+          "name": "Laura Jansen",
+          "team": "KS DevelopRes Rzeszów",
+          "matches": 7,
+          "sets": 18,
+          "n": "126",
+          "posPct": "52,38%",
+          "perf": "22,22%"
         }
       ]
     },
