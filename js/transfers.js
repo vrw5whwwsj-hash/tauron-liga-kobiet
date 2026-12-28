@@ -5,9 +5,9 @@
     tr: { "środkowa": "orta", "rozgrywająca": "pasör", "atakująca": "pasör çaprazı", "przyjmująca": "smaçör", "libero": "libero" }
   };
   const LBL = {
-    pl: { all: "Wszystkie", tlk: "Do TAURON Ligi Kobiet", foreign: "Do klubów zagranicznych", signed: "Podpisane umowy", rumors: "Plotki", empty: "Brak wpisów." },
-    en: { all: "All", tlk: "To TAURON Liga Kobiet", foreign: "To foreign clubs", signed: "Signed contracts", rumors: "Rumours", empty: "No entries." },
-    tr: { all: "Tümü", tlk: "TAURON Kadınlar Ligi'ne", foreign: "Yabancı kulüplere", signed: "İmzalanan sözleşmeler", rumors: "Söylentiler", empty: "Kayıt yok." }
+    pl: { all: "Wszystkie", tlk: "Do TAURON Ligi Kobiet", foreign: "Do klubów zagranicznych", signed: "Podpisane umowy", rumors: "Plotki", empty: "Brak wpisów.", season: "na sezon %s" },
+    en: { all: "All", tlk: "To TAURON Liga Kobiet", foreign: "To foreign clubs", signed: "Signed contracts", rumors: "Rumours", empty: "No entries.", season: "for the %s season" },
+    tr: { all: "Tümü", tlk: "TAURON Kadınlar Ligi'ne", foreign: "Yabancı kulüplere", signed: "İmzalanan sözleşmeler", rumors: "Söylentiler", empty: "Kayıt yok.", season: "%s sezonu için" }
   };
   // 12 klubów TAURON Ligi Kobiet (nazwy jak w data/season.json i tabeli) — klasyfikacja po klubie docelowym
   const TLK = [
@@ -37,6 +37,13 @@
     if(!pos) return "";
     const p = POS[lang()];
     return (p && p[pos]) || pos;
+  }
+  // Dopisek sezonu — tylko przy rekordach z polem season (ruchy na sezon
+  // inny niż bieżący, wprost nazwany w naszym wpisie źródłowym).
+  function seasonNote(it){
+    if(!it || !it.season) return "";
+    const tpl = LBL[lang()].season || LBL.pl.season;
+    return " · " + tpl.replace("%s", it.season);
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -72,7 +79,7 @@
     const rumor = state.tab === "rumors";
     return `<div class="tr-row">
       <span class="tr-ava${rumor ? " tr-dash" : ""}">${esc(initials(it.player))}</span>
-      <span class="tr-who"><strong class="tr-name">${esc(it.player)}</strong><span class="tr-pos">${esc(posLabel(it.pos))}</span></span>
+      <span class="tr-who"><strong class="tr-name">${esc(it.player)}</strong><span class="tr-pos">${esc(posLabel(it.pos) + seasonNote(it))}</span></span>
       <span class="tr-move"><span class="tr-from">${esc(it.from || "?")}</span> <span class="tr-arrow">»</span> <strong class="tr-to${rumor ? " tr-dashbox" : ""}">${esc(it.to || "?")}</strong></span>
     </div>`;
   }

@@ -348,9 +348,13 @@ def tr_initials(name):
 def tr_row(it, rumor=False):
     ava_cls = "tr-ava tr-dash" if rumor else "tr-ava"
     to_cls = "tr-to tr-dashbox" if rumor else "tr-to"
+    # Dopisek sezonu tylko przy rekordach z polem season (jak w js/transfers.js).
+    pos_txt = it.get("pos", "")
+    if it.get("season"):
+        pos_txt = f'{pos_txt} · na sezon {it["season"]}'
     return (f'<div class="tr-row"><span class="{ava_cls}">{esc(tr_initials(it.get("player", "")))}</span>'
             f'<span class="tr-who"><strong class="tr-name">{esc(it.get("player", ""))}</strong>'
-            f'<span class="tr-pos">{esc(it.get("pos", ""))}</span></span>'
+            f'<span class="tr-pos">{esc(pos_txt)}</span></span>'
             f'<span class="tr-move"><span class="tr-from">{esc(it.get("from", ""))}</span> '
             f'<span class="tr-arrow">»</span> <strong class="{to_cls}">{esc(it.get("to", ""))}</strong></span></div>')
 
