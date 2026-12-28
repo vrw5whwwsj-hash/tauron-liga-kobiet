@@ -141,6 +141,7 @@ p, li { font-size: 16px; line-height: 1.55; color: var(--ink); }
 ul, ol { padding-left: 22px; margin: 8px 0; }
 li { margin: 4px 0; }
 .muted { color: var(--muted); font-size: 13.5px; }
+.tr-scope { font-style: italic; font-size: 17px; margin: -4px 0 10px; }
 .note {
   background: transparent; border: 0; border-left: 3px solid var(--accent);
   padding: 4px 0 4px 12px; border-radius: 0;
