@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "player": "Aleksandra Rasińska",
+      "pos": "atakująca",
+      "from": "MOYA Radomka Radom",
+      "to": "CSM Volei Alba Blaj",
+      "date": "2026-12-22",
+      "bio": null,
+      "source": null
+    },
     {
       "player": "Julia Lecko",
       "pos": "środkowa",
@@ -1241,6 +1250,29 @@
       "date": "2026-04",
       "bio": null,
       "source": "https://www.facebook.com/photo/?fbid=4078528335617026&set=pcb.10165291123556340"
+    }
+  ],
+  "rumors": [
+    {
+      "player": "Jovana Dangubić",
+      "pos": "przyjmująca",
+      "from": "Galatasaray",
+      "to": "ŁKS Commercecon Łódź",
+      "date": "2026-12-26"
+    },
+    {
+      "player": "Paulina Damaske",
+      "pos": "przyjmująca",
+      "from": "BKS ZGO Bielsko-Biała",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2026-12-26"
+    },
+    {
+      "player": "Magdalena Stysiak",
+      "pos": "atakująca",
+      "from": "Osasco",
+      "to": "Europa",
+      "date": "2026-12-25"
     }
   ]
 }

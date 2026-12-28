@@ -67,7 +67,7 @@ PAGES = [
      "LOVB (League One Volleyball) 2026/27: wyniki, tabele konferencji i najbliższe mecze. Polki i byłe Wilczyce z UNI Opole w lidze: Aleksandra Szczygłowska, Uxue Guereca, Hanna Hellvig, Jenni Nogueras."),
     ("/transfery/", "sec-transfers",
      "Transfery TAURON Ligi Kobiet 2026/27 — Z Ligowych Hal",
-     "Oficjalne transfery TAURON Ligi Kobiet 2026/27: kto przyszedł, kto odszedł, ostatni klub i metryczka zawodniczek."),
+     "Transfery TAURON Ligi Kobiet 2026/27: podpisane umowy oraz plotki i doniesienia — kto przyszedł, kto odszedł, do TAURON Ligi i do klubów zagranicznych."),
     ("/regulamin/", "sec-rules",
      "Regulamin i punktacja TAURON Ligi Kobiet — Z Ligowych Hal",
      "Punktacja i zasady kolejności w tabeli TAURON Ligi Kobiet: 3/2/1/0 punktów, tie-breaki i system rozgrywek (12 drużyn, 22 kolejki, play-off 1–8)."),
@@ -336,13 +336,42 @@ def news_html(news, limit=15):
 
 
 # ---------- transfery ----------
+def tr_initials(name):
+    parts = [p for p in str(name or "?").split() if p]
+    if not parts:
+        return "?"
+    if len(parts) == 1:
+        return parts[0][:2].upper()
+    return (parts[0][0] + parts[-1][0]).upper()
+
+
+def tr_row(it, rumor=False):
+    ava_cls = "tr-ava tr-dash" if rumor else "tr-ava"
+    to_cls = "tr-to tr-dashbox" if rumor else "tr-to"
+    return (f'<div class="tr-row"><span class="{ava_cls}">{esc(tr_initials(it.get("player", "")))}</span>'
+            f'<span class="tr-who"><strong class="tr-name">{esc(it.get("player", ""))}</strong>'
+            f'<span class="tr-pos">{esc(it.get("pos", ""))}</span></span>'
+            f'<span class="tr-move"><span class="tr-from">{esc(it.get("from", ""))}</span> '
+            f'<span class="tr-arrow">»</span> <strong class="{to_cls}">{esc(it.get("to", ""))}</strong></span></div>')
+
+
 def transfers_html(transfers):
-    out = ""
-    for it in transfers.get("items", []):
-        out += (f'<article class="card"><div class="muted">{esc(it.get("date", ""))}</div>'
-                f'<h3>{esc(it.get("player", ""))} ({esc(it.get("pos", ""))})</h3>'
-                f'<p>{esc(it.get("from", ""))} → <strong>{esc(it.get("to", ""))}</strong></p>'
-                f'<p>{esc((it.get("bio") or "")[:300])}</p></article>')
+    # Statyczny odpowiednik domyślnego widoku js/transfers.js (zakładka
+    # „Podpisane umowy”, filtr „Wszystkie”); po załadowaniu JS aplikacja
+    # przejmuje renderowanie (zakładki i filtry działają bez przeładowania).
+    items = sorted(transfers.get("items", []),
+                   key=lambda it: it.get("date", ""), reverse=True)
+    rumors = transfers.get("rumors", [])
+    out = ('<div class="tr-filters" role="group">'
+           '<button type="button" class="tr-pill active" data-tr-filter="all">Wszystkie</button>'
+           '<button type="button" class="tr-pill" data-tr-filter="tlk">Do TAURON Ligi Kobiet</button>'
+           '<button type="button" class="tr-pill" data-tr-filter="foreign">Do klubów zagranicznych</button></div>'
+           '<div class="tr-tabs">'
+           f'<button type="button" class="tr-tab active" data-tr-tab="signed">Podpisane umowy <span class="tr-count">{len(items)}</span></button>'
+           f'<button type="button" class="tr-tab" data-tr-tab="rumors">Plotki <span class="tr-count">{len(rumors)}</span></button></div>'
+           '<div class="tr-list">'
+           + "".join(tr_row(it) for it in items)
+           + "</div>")
     return out
 
 
