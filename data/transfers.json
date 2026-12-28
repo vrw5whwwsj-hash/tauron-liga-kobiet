@@ -2,6 +2,15 @@
   "updated": "2026-12-28",
   "items": [
     {
+      "player": "Sarah Franklin",
+      "pos": "przyjmująca",
+      "from": "Zeren Spor",
+      "to": "Galatasaray Daikin",
+      "date": "2026-12-28",
+      "bio": null,
+      "source": null
+    },
+    {
       "player": "Gabriela Ponikowska",
       "pos": "środkowa",
       "from": "BESKID MEDIA MKS Imielin",
@@ -1297,13 +1306,6 @@
       "pos": "atakująca",
       "from": "Osasco",
       "to": "Europa",
-      "date": "2026-12-25"
-    },
-    {
-      "player": "Sarah Franklin",
-      "pos": "przyjmująca",
-      "from": "Zeren Spor",
-      "to": "Galatasaray Daikin",
       "date": "2026-12-25"
     },
     {
