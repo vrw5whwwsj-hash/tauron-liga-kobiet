@@ -1263,18 +1263,32 @@
   ],
   "rumors": [
     {
+      "player": "Merit Adigwe",
+      "pos": "atakująca",
+      "from": "Imoco Conegliano",
+      "to": "Beşiktaş",
+      "date": "2026-12-27"
+    },
+    {
       "player": "Katarina Dangubić",
       "pos": "przyjmująca",
       "from": "VakıfBank",
       "to": "ŁKS Commercecon Łódź",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
+    },
+    {
+      "player": "Julita Piasecka",
+      "pos": "przyjmująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "SAGA Hisamitsu Springs",
+      "date": "2026-12-27"
     },
     {
       "player": "Paulina Damaske",
       "pos": "przyjmująca",
       "from": "Il Bisonte Firenze",
       "to": "KS DevelopRes Rzeszów",
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     {
       "player": "Magdalena Stysiak",
@@ -1282,6 +1296,27 @@
       "from": "Osasco",
       "to": "Europa",
       "date": "2026-12-25"
+    },
+    {
+      "player": "Sarah Franklin",
+      "pos": "przyjmująca",
+      "from": "Zeren Spor",
+      "to": "Galatasaray Daikin",
+      "date": "2026-12-25"
+    },
+    {
+      "player": "Indy Baijens",
+      "pos": "środkowa",
+      "from": "Türk Hava Yolları",
+      "to": "Galatasaray Daikin",
+      "date": "2026-12-23"
+    },
+    {
+      "player": "Taylor Mims",
+      "pos": "atakująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "kierunek nieznany",
+      "date": "2026-12-16"
     }
   ]
 }
