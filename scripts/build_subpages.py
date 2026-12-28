@@ -355,10 +355,51 @@ def tr_row(it, rumor=False):
             f'<span class="tr-arrow">»</span> <strong class="{to_cls}">{esc(it.get("to", ""))}</strong></span></div>')
 
 
+# Lustrzana kopia klasyfikacji z js/transfers.js (isTLK) — liczniki zakładek
+# liczone tą samą funkcją klasyfikującą, w obrębie aktywnego filtra.
+TR_TLK = ["PGE Budowlani Łódź", "ŁKS Commercecon Łódź", "KS DevelopRes Rzeszów",
+          "LOTTO Chemik Police", "MOYA Radomka Radom", "Metalkas Pałac Bydgoszcz",
+          "UNI Opole", "NETLAND MKS Kalisz", "BKS ZGO Bielsko-Biała",
+          "ITA TOOLS Stal Mielec", "Sokół & Hagric Mogilno", "#VolleyWrocław"]
+TR_TLK_TOKENS = ["developres", "commercecon", "budowlani łódź", "chemik police",
+                 "radomka radom", "pałac bydgoszcz", "uni opole", "mks kalisz",
+                 "bks zgo", "stal mielec", "hagric mogilno", "volleywrocław"]
+
+
+def tr_norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+TR_TLK_NORM = [tr_norm(x) for x in TR_TLK]
+TR_TLK_TOKENS_NORM = [tr_norm(x) for x in TR_TLK_TOKENS]
+
+
+def tr_is_tlk(club):
+    n = tr_norm(club)
+    if not n:
+        return False
+    if n in TR_TLK_NORM:
+        return True
+    return any(tok in n for tok in TR_TLK_TOKENS_NORM)
+
+
+def tr_count(rows, filt):
+    # Odpowiednik countFor() z js/transfers.js.
+    if filt == "tlk":
+        return sum(1 for it in rows if tr_is_tlk(it.get("to")))
+    if filt == "foreign":
+        return sum(1 for it in rows if not tr_is_tlk(it.get("to")))
+    return len(rows)
+
+
 def transfers_html(transfers):
     # Statyczny odpowiednik domyślnego widoku js/transfers.js (zakładka
     # „Podpisane umowy”, filtr „Wszystkie”); po załadowaniu JS aplikacja
-    # przejmuje renderowanie (zakładki i filtry działają bez przeładowania).
+    # przejmuje renderowanie (zakładki i filtry działają bez przeładowania,
+    # a liczniki przelicza countFor() z js/transfers.js dla aktywnego filtra).
     items = sorted(transfers.get("items", []),
                    key=lambda it: it.get("date", ""), reverse=True)
     rumors = transfers.get("rumors", [])
@@ -367,8 +408,8 @@ def transfers_html(transfers):
            '<button type="button" class="tr-pill" data-tr-filter="tlk">Do TAURON Ligi Kobiet</button>'
            '<button type="button" class="tr-pill" data-tr-filter="foreign">Do klubów zagranicznych</button></div>'
            '<div class="tr-tabs">'
-           f'<button type="button" class="tr-tab active" data-tr-tab="signed">Podpisane umowy <span class="tr-count">{len(items)}</span></button>'
-           f'<button type="button" class="tr-tab" data-tr-tab="rumors">Plotki <span class="tr-count">{len(rumors)}</span></button></div>'
+           f'<button type="button" class="tr-tab active" data-tr-tab="signed">Podpisane umowy <span class="tr-count">{tr_count(items, "all")}</span></button>'
+           f'<button type="button" class="tr-tab" data-tr-tab="rumors">Plotki <span class="tr-count">{tr_count(rumors, "all")}</span></button></div>'
            '<div class="tr-list">'
            + "".join(tr_row(it) for it in items)
            + "</div>")

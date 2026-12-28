@@ -60,6 +60,14 @@
     if(state.filter === "foreign") return list.filter(it => !isTLK(it.to));
     return list;
   }
+  // Liczniki zakładek liczone w obrębie AKTYWNEGO filtra kierunkowego —
+  // ta sama klasyfikacja isTLK, której używa lista (bez filtra = wszystkie).
+  function countFor(src){
+    const list = src || [];
+    if(state.filter === "tlk") return list.filter(it => isTLK(it.to)).length;
+    if(state.filter === "foreign") return list.filter(it => !isTLK(it.to)).length;
+    return list.length;
+  }
   function rowHtml(it){
     const rumor = state.tab === "rumors";
     return `<div class="tr-row">
@@ -71,8 +79,8 @@
   function render(){
     const wrap = document.getElementById("transfers-wrap");
     if(!wrap) return;
-    const signedN = (DATA.items || []).length;
-    const rumorsN = (DATA.rumors || []).length;
+    const signedN = countFor(DATA.items);
+    const rumorsN = countFor(DATA.rumors);
     const list = currentList();
     wrap.innerHTML = `
       <div class="tr-filters" role="group">
