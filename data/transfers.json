@@ -1281,6 +1281,22 @@
   ],
   "rumors": [
     {
+      "player": "Magdalena Stysiak",
+      "pos": "atakująca",
+      "from": "Osasco",
+      "to": "Galatasaray Daikin",
+      "date": "2026-12-31",
+      "season": "2027/28"
+    },
+    {
+      "player": "Magdalena Stysiak",
+      "pos": "atakująca",
+      "from": "Osasco",
+      "to": "Savino Del Bene Scandicci",
+      "date": "2026-12-31",
+      "season": "2027/28"
+    },
+    {
       "player": "Julita Piasecka",
       "pos": "przyjmująca",
       "from": "KS DevelopRes Rzeszów",
@@ -1344,13 +1360,6 @@
       "to": "KS DevelopRes Rzeszów",
       "date": "2026-12-27",
       "season": "2027/28"
-    },
-    {
-      "player": "Magdalena Stysiak",
-      "pos": "atakująca",
-      "from": "Osasco",
-      "to": "Europa",
-      "date": "2026-12-25"
     },
     {
       "player": "Indy Baijens",
