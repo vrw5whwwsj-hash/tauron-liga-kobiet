@@ -15,6 +15,7 @@ Od 23.12.2026 każdy dział strony ma własny adres i statyczną podstronę:
 | `/lovb/` | LOVB — League One Volleyball |
 | `/transfery/` | Transfery |
 | `/regulamin/` | Regulamin i punktacja |
+| `/podcast/` | Podcast „Behind the Net” (poza menu; link z bloku na pierwszej stronie) |
 
 ## Regeneracja (WAŻNE przy każdej zmianie danych)
 

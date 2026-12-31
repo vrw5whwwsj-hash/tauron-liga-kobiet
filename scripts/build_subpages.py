@@ -71,6 +71,9 @@ PAGES = [
     ("/regulamin/", "sec-rules",
      "Regulamin i punktacja TAURON Ligi Kobiet — Z Ligowych Hal",
      "Punktacja i zasady kolejności w tabeli TAURON Ligi Kobiet: 3/2/1/0 punktów, tie-breaki i system rozgrywek (12 drużyn, 22 kolejki, play-off 1–8)."),
+    ("/podcast/", "sec-podcast",
+     "Podcast „Behind the Net” Bartłomieja Dąbrowskiego — Z Ligowych Hal",
+     "„Behind the Net” — podcast Bartłomieja Dąbrowskiego, trenera UNI Opole: rozmowy z ludźmi siatkówki o drodze na szczyt, presji i kulisach karier. Odtwarzacz YouTube, odcinek #01 z Dawidem Michorem — premiera 4 stycznia 2027."),
 ]
 
 
@@ -609,6 +612,7 @@ def main():
         "sec-lovb": lovb_fragments(lovb),
         "sec-transfers": {"transfers-wrap": transfers_html(transfers)},
         "sec-rules": {},
+        "sec-podcast": {},
     }
 
     # strona główna: statyczna treść pierwszej strony (JS nadpisze po załadowaniu)

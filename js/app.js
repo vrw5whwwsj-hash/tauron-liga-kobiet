@@ -281,7 +281,8 @@ const TAB_PATHS = {
   "sec-news": "/newsy/",
   "sec-lovb": "/lovb/",
   "sec-transfers": "/transfery/",
-  "sec-rules": "/regulamin/"
+  "sec-rules": "/regulamin/",
+  "sec-podcast": "/podcast/"
 };
 const PATH_TABS = { "/tabela": "sec-table", "/tabela/": "sec-table" };
 Object.entries(TAB_PATHS).forEach(([tab, path]) => { PATH_TABS[path] = tab; });

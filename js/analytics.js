@@ -10,6 +10,7 @@
     "sec-transfers": "/transfery/",
     "sec-rules": "/regulamin/",
     "sec-lovb": "/lovb/",
+    "sec-podcast": "/podcast/",
   };
 
   document.querySelectorAll("nav.tabs button[data-tab]").forEach((button) => {

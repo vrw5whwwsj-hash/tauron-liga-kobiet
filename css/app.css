@@ -380,3 +380,22 @@ footer.paper-footer .footer-stats {
 @media (max-width: 620px) {
   .tr-move { flex: 1 1 100%; text-align: left; padding-left: 46px; }
 }
+
+/* Podcast „Behind the Net” — responsywny odtwarzacz YouTube 16:9 */
+.pod-embed {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 10px 0;
+  background: #17130c;
+  overflow: hidden;
+}
+.pod-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
