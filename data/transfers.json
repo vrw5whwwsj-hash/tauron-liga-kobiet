@@ -1281,6 +1281,27 @@
   ],
   "rumors": [
     {
+      "player": "Julita Piasecka",
+      "pos": "przyjmująca",
+      "from": "KS DevelopRes Rzeszów",
+      "to": "Igor Gorgonzola Novara",
+      "date": "2026-12-31"
+    },
+    {
+      "player": "Martyna Czyrniańska",
+      "pos": "przyjmująca",
+      "from": "Kuzeyboru",
+      "to": "Igor Gorgonzola Novara",
+      "date": "2026-12-31"
+    },
+    {
+      "player": "Zuzanna Górecka",
+      "pos": "przyjmująca",
+      "from": "Nilüfer",
+      "to": "Igor Gorgonzola Novara",
+      "date": "2026-12-31"
+    },
+    {
       "player": "Martyna Czyrniańska",
       "pos": "przyjmująca",
       "from": "Kuzeyboru",
@@ -1314,13 +1335,6 @@
       "pos": "przyjmująca",
       "from": "VakıfBank",
       "to": "ŁKS Commercecon Łódź",
-      "date": "2026-12-27"
-    },
-    {
-      "player": "Julita Piasecka",
-      "pos": "przyjmująca",
-      "from": "KS DevelopRes Rzeszów",
-      "to": "SAGA Hisamitsu Springs",
       "date": "2026-12-27"
     },
     {
