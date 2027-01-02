@@ -1281,6 +1281,13 @@
   ],
   "rumors": [
     {
+      "player": "Julia Szczurowska",
+      "pos": "atakująca",
+      "from": "Kuzeyboru",
+      "to": "KS DevelopRes Rzeszów",
+      "date": "2027-01-02"
+    },
+    {
       "player": "Aleksandra Rasińska",
       "pos": "atakująca",
       "from": "Alba Blaj",
@@ -1338,13 +1345,6 @@
       "pos": "przyjmująca",
       "from": "Kuzeyboru",
       "to": "PGE Budowlani Łódź",
-      "date": "2026-12-28"
-    },
-    {
-      "player": "Julia Szczurowska",
-      "pos": "atakująca",
-      "from": "Kuzeyboru",
-      "to": "KS DevelopRes Rzeszów",
       "date": "2026-12-28"
     },
     {
